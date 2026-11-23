@@ -1,0 +1,15 @@
+offence_category,offence_type,severity_weight
+Violent,Homicide,7000
+Violent,Robbery,580
+Violent,Assault - Level 1,45
+Violent,Assault - Level 2 (Weapon),260
+Violent,Sexual Assault,400
+Violent,Uttering Threats,30
+Property,Break and Enter,150
+Property,Theft of Motor Vehicle,120
+Property,Theft from Vehicle,25
+Property,Shoplifting,15
+Property,Mischief,20
+Property,Fraud,55
+Other,Weapons Offence,90
+Other,Disturbing the Peace,5

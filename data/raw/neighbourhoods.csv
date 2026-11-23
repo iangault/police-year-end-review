@@ -1,0 +1,32 @@
+neighbourhood_id,neighbourhood,district,population,centroid_lat,centroid_lon
+N01,Exchange Quarter,D1 Downtown,4200,49.90003,-97.13456
+N02,Portage Centre,D1 Downtown,9800,49.90421,-97.14391
+N03,Broadway West,D1 Downtown,12110,49.90269,-97.13769
+N04,Central Park North,D1 Downtown,8630,49.89809,-97.13261
+N05,Rail Yards,D1 Downtown,410,49.91538,-97.16012
+N06,Assiniboine Bend,D2 West,13540,49.89463,-97.25395
+N07,Tuxford Heights,D2 West,7530,49.88307,-97.26073
+N08,Sturgeon Creek,D2 West,13220,49.86555,-97.20376
+N09,Westwood Flats,D2 West,10140,49.88199,-97.21697
+N10,Kirkfield Park,D2 West,8400,49.90033,-97.24993
+N11,St. Aldric,D2 West,22720,49.89524,-97.22154
+N12,Inkster Gardens,D3 North,20740,49.94558,-97.13732
+N13,Selkirk Mews,D3 North,13270,49.95423,-97.13469
+N14,Mynarski North,D3 North,8370,49.93846,-97.15286
+N15,Burrows Central,D3 North,18550,49.9441,-97.14073
+N16,Luxton Ridge,D3 North,9410,49.92572,-97.13491
+N17,Point Douglas East,D3 North,19880,49.93563,-97.20305
+N18,St. Brenna,D3 North,7810,49.92467,-97.14507
+N19,Elmwood South,D4 East,15960,49.91444,-97.05424
+N20,Transcona Village,D4 East,9710,49.88907,-97.05436
+N21,Regent Park,D4 East,11560,49.90809,-97.05761
+N22,Kildonan Shores,D4 East,10830,49.90214,-97.05283
+N23,Mission Gardens,D4 East,10980,49.89819,-97.04902
+N24,St. Corbin,D4 East,17130,49.90732,-97.07235
+N25,Fort Rouge Flats,D5 South,17000,49.8419,-97.14186
+N26,Pembina Strip,D5 South,19520,49.83651,-97.16539
+N27,Waverley Heights,D5 South,11420,49.82464,-97.16061
+N28,Richmond Lakes,D5 South,11380,49.83475,-97.15071
+N29,St Vital Park,D5 South,13830,49.83994,-97.12733
+N30,Bridgwater Trails,D5 South,15640,49.83328,-97.1696
+N31,Linden Woods East,D5 South,19640,49.8349,-97.16462
