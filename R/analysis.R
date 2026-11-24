@@ -50,7 +50,11 @@ calls_for_service_work <- calls_for_service |>
          # 1 hour instead of becoming NA.
          received_datetime = force_tz(received_datetime, "America/Winnipeg",
                                       roll_dst = "post"),
-         date_processed = as_date(received_datetime))
+         # Date-only key for the Power BI Date table relationship
+         received_date = as_date(received_datetime))
+
+
+### Check for dates -----
 
 calls_for_service |> 
   mutate(pattern = str_replace_all(received_datetime, "[0-9]", "9")) |> 
@@ -60,8 +64,8 @@ calls_for_service$received_datetime[is.na(calls_for_service_work$received_dateti
   head(20)
 
 calls_for_service_work |> 
-  count(date_processed) |> 
-  ggplot(aes(date_processed, n)) + 
+  count(received_date) |>
+  ggplot(aes(received_date, n)) +
   geom_line()
 
 sum(is.na(calls_for_service_work$received_datetime))
@@ -134,7 +138,6 @@ glimpse(crime_incidents)
 # key = incident_id
 
 crime_incidents_work <- crime_incidents |> 
-  select(-occurrence_datetime, -record_updated) |> 
   rename(centroid_lat = lat, centroid_lon = lon) |> 
   mutate(neighbourhood = clean_neighbourhood(neighbourhood),
          cleared = case_when(
@@ -150,7 +153,65 @@ crime_incidents_work <- crime_incidents |>
                                "assault - level 1")        ~ "Assault - Level 1",
            .default = offence_type
          )) 
-  
+### Dates -----
+
+# Raw formats: "Ymd HMS", "Ymd HMS" with T/Z, and day-first "dmY HM"
+crime_incidents |>
+  mutate(pattern = str_replace_all(occurrence_datetime, "[0-9]", "9")) |>
+  count(pattern, sort = TRUE)
+
+crime_incidents_work <- crime_incidents_work |>
+  mutate(
+    occurrence_clean = parse_date_time(
+      str_remove(occurrence_datetime, "Z$"),   # Z values are local time, so drop the Z
+      orders = c("Ymd HMS", "dmY HM")          # day-first only, no mdY
+    ),
+    occurrence_clean = force_tz(occurrence_clean, "America/Winnipeg",
+                                roll_dst = "post"),
+    occurrence_flag = case_when(
+      is.na(occurrence_clean) ~ "unparseable",
+      !between(as_date(occurrence_clean),
+               ymd("2023-01-01"), ymd("2025-12-31")) ~ "out_of_scope",
+      .default = "ok"
+    )
+  )
+
+# Audit: rows that will be removed
+crime_incidents_work |> count(occurrence_flag)
+
+crime_incidents_work |>
+  filter(occurrence_flag != "ok") |>
+  select(incident_id, occurrence_datetime, occurrence_clean, occurrence_flag)
+
+# Keep usable rows; replace the raw text column with the cleaned datetime
+# (original values stay in crime_incidents)
+crime_incidents_work <- crime_incidents_work |>
+  filter(occurrence_flag == "ok") |>
+  select(-occurrence_flag, -occurrence_datetime) |>
+  rename(occurrence_datetime = occurrence_clean) |>
+  # Date-only key for the Power BI Date table relationship
+  mutate(occurrence_date = as_date(occurrence_datetime),
+         .after = occurrence_datetime)
+
+range(crime_incidents_work$occurrence_datetime)
+
+# Report updated
+
+crime_incidents_work |> 
+  group_by(incident_id) |> 
+  count(record_updated, sort = TRUE) |> 
+  pull(n) |> 
+  table() 
+
+crime_incidents_work <- crime_incidents_work |> 
+  distinct() |> 
+  group_by(incident_id) |> 
+  arrange(desc(record_updated), .by_group = TRUE) |>
+  slice(1) |> 
+  ungroup()
+
+# Categories
+
 crime_incidents_work |> 
   anti_join(neighbourhoods, by = "district") |> 
   count(district, sort = TRUE) |> 
@@ -163,6 +224,7 @@ crime_incidents_work |>
 
 plot_bar(crime_incidents_work)
 
+
 glimpse(crime_incidents_work)
 
 # Severity ----
@@ -173,13 +235,17 @@ glimpse(severity_weights)
 # 3. Export ---------------------------------------------------------------
 str(calls_for_service_work)
 
-# Write datetime as local text (no "Z") so Power BI doesn't shift it to UTC
+# Datetimes cleaned in section 2; here they are only written as local text
+# (no "Z") so Power BI doesn't shift them to UTC.
+# na = "" so Power Query reads missing values as null, not the text "NA".
 calls_for_service_work |>
   mutate(received_datetime = format(received_datetime, "%Y-%m-%d %H:%M:%S")) |>
-  write_csv("data/processed/calls_for_service.csv")
-write_csv(crime_incidents_work, "data/processed/crime_incidents.csv")
-write_csv(neighbourhoods, "data/processed/neighbourhoods.csv")
-write_csv(severity_weights, "data/processed/severity_weights.csv")
+  write_csv("data/processed/calls_for_service.csv", na = "")
+crime_incidents_work |>
+  mutate(occurrence_datetime = format(occurrence_datetime, "%Y-%m-%d %H:%M:%S")) |>
+  write_csv("data/processed/crime_incidents.csv", na = "")
+write_csv(neighbourhoods, "data/processed/neighbourhoods.csv", na = "")
+write_csv(severity_weights, "data/processed/severity_weights.csv", na = "")
 
 # 4. Reproducibility ------------------------------------------------------
 
