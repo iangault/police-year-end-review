@@ -102,6 +102,42 @@ unique(calls_for_service_work$dispatched)
 unique(calls_for_service_work$priority)
 
 
+# Response Time
+
+summary(calls_for_service_work$response_minutes)
+
+hist(calls_for_service_work$response_minutes, breaks = 100)
+
+names(calls_for_service_work)
+
+calls_for_service_work |>
+  group_by(across(-response_minutes)) |> 
+  duplicated() |> 
+  sum()
+# So they are unique IDs
+
+check <- calls_for_service_work |> 
+  mutate(check = ifelse(response_minutes < 0, "error", "good"))
+  
+summary(check$response_minutes[check$response_minutes == "error"])  
+
+check |> 
+  filter(!is.na(check)) |> 
+  group_by(priority, check) |> 
+  summarize(min = min(response_minutes, na.rm = TRUE),
+            med = median(response_minutes, na.rm = TRUE),
+            max = max(response_minutes, na.rm = TRUE))
+# the neg time median are in line with pos time medians based on priority
+# rationale for flipping the sign
+
+calls_for_service_work <- calls_for_service_work |> 
+  mutate(response_minutes = abs(response_minutes))
+
+calls_for_service_work |>
+  filter(is.na(response_minutes)) |> 
+  distinct(priority, disposition)
+# All NAs are sensible
+
 # Neigbourhod ----
 # DataExplorer::create_report(neighbourhoods)
 glimpse(neighbourhoods)

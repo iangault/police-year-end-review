@@ -48,7 +48,7 @@ CFS0000046,2023-01-01 22:04:00,Domestic,2,FALSE,Phone Resolution,,Inkster Garden
 CFS0000047,2023-01-01 23:05:13,Disturbance,3,TRUE,Report Taken,34.9,St Aldric,D2 West,2023-01-01
 CFS0000048,2023-01-01 23:30:55,Disturbance,3,TRUE,Gone on Arrival,27.6,Luxton Ridge,D3 North,2023-01-01
 CFS0000049,2023-01-01 23:53:43,Weapons,1,TRUE,Report Taken,8.4,Inkster Gardens,D3 North,2023-01-01
-CFS0000050,2023-01-02 00:32:41,Traffic Complaint,4,TRUE,Advised,-30.1,Portage Centre,D1 Downtown,2023-01-02
+CFS0000050,2023-01-02 00:32:41,Traffic Complaint,4,TRUE,Advised,30.1,Portage Centre,D1 Downtown,2023-01-02
 CFS0000051,2023-01-02 00:53:03,Unknown Trouble,2,FALSE,Phone Resolution,,Elmwood South,D4 East,2023-01-02
 CFS0000052,2023-01-02 00:56:00,Suspicious Person,3,FALSE,Phone Resolution,,Point Douglas East,D3 North,2023-01-02
 CFS0000053,2023-01-02 01:27:22,Theft,4,TRUE,Report Taken,22,Broadway West,D1 Downtown,2023-01-02
@@ -776,7 +776,7 @@ CFS0000774,2023-01-15 07:21:11,Noise,5,FALSE,Phone Resolution,,Sturgeon Creek,D2
 CFS0000775,2023-01-15 08:01:32,Assault,1,TRUE,Report Taken,7.5,Central Park North,D1 Downtown,2023-01-15
 CFS0000776,2023-01-15 08:16:08,Theft,4,TRUE,Arrest,33.2,Inkster Gardens,D3 North,2023-01-15
 CFS0000777,2023-01-15 08:17:52,Theft,4,TRUE,Advised,69.1,Fort Rouge Flats,D5 South,2023-01-15
-CFS0000778,2023-01-15 08:44:55,Disturbance,3,TRUE,Advised,-36.7,St Corbin,D4 East,2023-01-15
+CFS0000778,2023-01-15 08:44:55,Disturbance,3,TRUE,Advised,36.7,St Corbin,D4 East,2023-01-15
 CFS0000779,2023-01-15 08:53:51,Disturbance,3,TRUE,Advised,22.8,Regent Park,D4 East,2023-01-15
 CFS0000780,2023-01-15 09:40:55,Traffic Complaint,4,FALSE,Phone Resolution,,Point Douglas East,D3 North,2023-01-15
 CFS0000781,2023-01-15 09:44:30,Traffic Complaint,4,TRUE,Report Taken,32,St Corbin,D4 East,2023-01-15
@@ -1679,7 +1679,7 @@ CFS0001677,2023-01-31 09:49:57,Assault,1,TRUE,Advised,7,Mission Gardens,D4 East,
 CFS0001678,2023-01-31 09:57:51,Assault,1,TRUE,Report Taken,17.5,Point Douglas East,D3 North,2023-01-31
 CFS0001679,2023-01-31 10:32:16,Disturbance,3,TRUE,Gone on Arrival,31.9,St Aldric,D2 West,2023-01-31
 CFS0001680,2023-01-31 10:47:16,Traffic Complaint,4,TRUE,Arrest,125.2,St Brenna,D3 North,2023-01-31
-CFS0001681,2023-01-31 11:59:00,Theft,4,TRUE,Advised,-29.7,Central Park North,D1 Downtown,2023-01-31
+CFS0001681,2023-01-31 11:59:00,Theft,4,TRUE,Advised,29.7,Central Park North,D1 Downtown,2023-01-31
 CFS0001682,2023-01-31 13:24:11,Disturbance,3,TRUE,Report Taken,7.2,Selkirk Mews,D3 North,2023-01-31
 CFS0001683,2023-01-31 14:02:40,Traffic Complaint,4,TRUE,Assisted,23.9,Exchange Quarter,D1 Downtown,2023-01-31
 CFS0001684,2023-01-31 14:48:49,Theft,4,TRUE,Report Taken,51.1,Inkster Gardens,D3 North,2023-01-31
@@ -1954,9 +1954,9 @@ CFS0001952,2023-02-05 07:48:25,Theft,4,TRUE,Arrest,28.8,Portage Centre,D1 Downto
 CFS0001953,2023-02-05 07:49:47,Disturbance,3,TRUE,Gone on Arrival,29.4,Kirkfield Park,D2 West,2023-02-05
 CFS0001954,2023-02-05 08:17:10,Unknown Trouble,2,TRUE,Advised,11.1,Kildonan Shores,D4 East,2023-02-05
 CFS0001955,2023-02-05 08:27:19,Unknown Trouble,2,TRUE,Advised,6.2,Central Park North,D1 Downtown,2023-02-05
-CFS0001956,2023-02-05 08:29:00,Assault,1,TRUE,Advised,-4.9,St Brenna,D3 North,2023-02-05
+CFS0001956,2023-02-05 08:29:00,Assault,1,TRUE,Advised,4.9,St Brenna,D3 North,2023-02-05
 CFS0001957,2023-02-05 08:45:58,Disturbance,3,TRUE,Arrest,50.3,Point Douglas East,D3 North,2023-02-05
-CFS0001958,2023-02-05 09:19:41,Disturbance,3,TRUE,Gone on Arrival,-28.7,Broadway West,D1 Downtown,2023-02-05
+CFS0001958,2023-02-05 09:19:41,Disturbance,3,TRUE,Gone on Arrival,28.7,Broadway West,D1 Downtown,2023-02-05
 CFS0001959,2023-02-05 13:23:39,Theft,4,TRUE,Report Taken,18.7,Point Douglas East,D3 North,2023-02-05
 CFS0001960,2023-02-05 13:27:58,Unknown Trouble,2,TRUE,Assisted,19.9,St Corbin,D4 East,2023-02-05
 CFS0001961,2023-02-05 14:04:18,Assault,1,FALSE,Phone Resolution,,Selkirk Mews,D3 North,2023-02-05
@@ -1996,12 +1996,12 @@ CFS0001994,2023-02-06 05:38:46,Assault,1,FALSE,Phone Resolution,,Point Douglas E
 CFS0001995,2023-02-06 05:43:23,Unknown Trouble,2,FALSE,Phone Resolution,,Central Park North,D1 Downtown,2023-02-06
 CFS0001996,2023-02-06 05:50:12,Traffic Complaint,4,TRUE,Advised,45.2,Point Douglas East,D3 North,2023-02-06
 CFS0001997,2023-02-06 06:55:23,Suspicious Person,3,TRUE,Report Taken,28.4,Pembina Strip,D5 South,2023-02-06
-CFS0001998,2023-02-06 07:09:00,Disturbance,3,TRUE,Assisted,-19.1,Inkster Gardens,D3 North,2023-02-06
+CFS0001998,2023-02-06 07:09:00,Disturbance,3,TRUE,Assisted,19.1,Inkster Gardens,D3 North,2023-02-06
 CFS0001999,2023-02-06 08:23:07,Domestic,2,TRUE,Arrest,8.4,Fort Rouge Flats,D5 South,2023-02-06
 CFS0002000,2023-02-06 08:30:31,Weapons,1,TRUE,Assisted,7.8,Pembina Strip,D5 South,2023-02-06
 CFS0002001,2023-02-06 08:42:14,Missing Person,2,TRUE,Advised,7.6,Kirkfield Park,D2 West,2023-02-06
 CFS0002002,2023-02-06 10:02:02,Unknown Trouble,2,TRUE,Assisted,16.1,Fort Rouge Flats,D5 South,2023-02-06
-CFS0002003,2023-02-06 10:04:25,Alarm,4,TRUE,Advised,-61.3,Elmwood South,D4 East,2023-02-06
+CFS0002003,2023-02-06 10:04:25,Alarm,4,TRUE,Advised,61.3,Elmwood South,D4 East,2023-02-06
 CFS0002004,2023-02-06 10:17:16,Noise,5,FALSE,Phone Resolution,,Central Park North,D1 Downtown,2023-02-06
 CFS0002005,2023-02-06 10:28:26,Disturbance,3,TRUE,Gone on Arrival,15.9,Point Douglas East,D3 North,2023-02-06
 CFS0002006,2023-02-06 10:45:24,Traffic Complaint,4,TRUE,Gone on Arrival,60.4,Selkirk Mews,D3 North,2023-02-06
@@ -2073,7 +2073,7 @@ CFS0002071,2023-02-07 12:19:12,Theft,4,TRUE,Advised,28.8,Selkirk Mews,D3 North,2
 CFS0002072,2023-02-07 12:45:55,Noise,5,FALSE,Phone Resolution,,Burrows Central,D3 North,2023-02-07
 CFS0002073,2023-02-07 13:34:10,Disturbance,3,FALSE,Phone Resolution,,Pembina Strip,D5 South,2023-02-07
 CFS0002074,2023-02-07 13:52:49,Noise,5,FALSE,Phone Resolution,,Point Douglas East,D3 North,2023-02-07
-CFS0002075,2023-02-07 14:02:42,Unknown Trouble,2,TRUE,Report Taken,-27.7,St Corbin,D4 East,2023-02-07
+CFS0002075,2023-02-07 14:02:42,Unknown Trouble,2,TRUE,Report Taken,27.7,St Corbin,D4 East,2023-02-07
 CFS0002076,2023-02-07 14:14:06,Assault,1,TRUE,Assisted,8,Kildonan Shores,D4 East,2023-02-07
 CFS0002077,2023-02-07 14:42:12,Noise,5,TRUE,Report Taken,80.5,Point Douglas East,D3 North,2023-02-07
 CFS0002078,2023-02-07 14:52:13,Disturbance,3,TRUE,Assisted,16,Point Douglas East,D3 North,2023-02-07
@@ -2646,7 +2646,7 @@ CFS0002644,2023-02-18 02:04:30,Missing Person,2,TRUE,Arrest,9.3,Fort Rouge Flats
 CFS0002645,2023-02-18 02:05:38,Domestic,2,TRUE,Report Taken,9.9,Central Park North,D1 Downtown,2023-02-18
 CFS0002646,2023-02-18 02:26:56,Suspicious Person,3,TRUE,Advised,62.5,Point Douglas East,D3 North,2023-02-18
 CFS0002647,2023-02-18 02:35:00,Domestic,2,TRUE,Advised,9.8,St Aldric,D2 West,2023-02-18
-CFS0002648,2023-02-18 02:45:51,Mental Health,2,TRUE,Assisted,-21.1,Kildonan Shores,D4 East,2023-02-18
+CFS0002648,2023-02-18 02:45:51,Mental Health,2,TRUE,Assisted,21.1,Kildonan Shores,D4 East,2023-02-18
 CFS0002649,2023-02-18 02:48:46,Suspicious Person,3,TRUE,Advised,20.4,Fort Rouge Flats,D5 South,2023-02-18
 CFS0002650,2023-02-18 02:50:35,Theft,4,TRUE,Advised,46.3,Sturgeon Creek,D2 West,2023-02-18
 CFS0002651,2023-02-18 02:55:00,Theft,4,TRUE,Advised,23,Central Park North,D1 Downtown,2023-02-18
@@ -2848,7 +2848,7 @@ CFS0002846,2023-02-21 13:39:39,Unknown Trouble,2,TRUE,Advised,9.4,Central Park N
 CFS0002847,2023-02-21 14:08:01,Domestic,2,FALSE,Phone Resolution,,Pembina Strip,D5 South,2023-02-21
 CFS0002848,2023-02-21 14:51:13,Suspicious Person,3,TRUE,Assisted,19.7,Kildonan Shores,D4 East,2023-02-21
 CFS0002849,2023-02-21 14:59:54,Mental Health,2,TRUE,Report Taken,16.9,Elmwood South,D4 East,2023-02-21
-CFS0002850,2023-02-21 15:13:00,Disturbance,3,TRUE,Assisted,-40.4,Inkster Gardens,D3 North,2023-02-21
+CFS0002850,2023-02-21 15:13:00,Disturbance,3,TRUE,Assisted,40.4,Inkster Gardens,D3 North,2023-02-21
 CFS0002851,2023-02-21 15:44:28,Disturbance,3,TRUE,Gone on Arrival,18.6,Portage Centre,D1 Downtown,2023-02-21
 CFS0002852,2023-02-21 17:08:41,Noise,5,FALSE,Phone Resolution,,Burrows Central,D3 North,2023-02-21
 CFS0002853,2023-02-21 17:36:00,Suspicious Person,3,TRUE,Report Taken,17,Fort Rouge Flats,D5 South,2023-02-21
@@ -3889,7 +3889,7 @@ CFS0003887,2023-03-11 18:44:35,Missing Person,2,TRUE,Assisted,7.1,Rail Yards,D1 
 CFS0003888,2023-03-11 19:17:34,Traffic Complaint,4,TRUE,Advised,124.3,Pembina Strip,D5 South,2023-03-11
 CFS0003889,2023-03-11 19:42:00,Disturbance,3,TRUE,Arrest,47.9,St Aldric,D2 West,2023-03-11
 CFS0003890,2023-03-11 20:47:14,Theft,4,FALSE,Phone Resolution,,Inkster Gardens,D3 North,2023-03-11
-CFS0003891,2023-03-11 22:50:35,Disturbance,3,TRUE,Assisted,-54.6,Point Douglas East,D3 North,2023-03-11
+CFS0003891,2023-03-11 22:50:35,Disturbance,3,TRUE,Assisted,54.6,Point Douglas East,D3 North,2023-03-11
 CFS0003892,2023-03-11 22:54:46,Noise,5,TRUE,Arrest,105.2,Elmwood South,D4 East,2023-03-11
 CFS0003893,2023-03-11 23:16:43,Theft,4,TRUE,Report Taken,48.4,Linden Woods East,D5 South,2023-03-11
 CFS0003894,2023-03-11 23:45:24,Assault,1,TRUE,Arrest,6.9,Central Park North,D1 Downtown,2023-03-11
@@ -4062,7 +4062,7 @@ CFS0004060,2023-03-14 17:26:27,Suspicious Person,3,TRUE,Advised,7904.7,Luxton Ri
 CFS0004061,2023-03-14 17:51:50,Assault,1,TRUE,Gone on Arrival,9.9,Portage Centre,D1 Downtown,2023-03-14
 CFS0004062,2023-03-14 18:23:00,Traffic Complaint,4,FALSE,Phone Resolution,,Westwood Flats,D2 West,2023-03-14
 CFS0004063,2023-03-14 18:56:04,Domestic,2,TRUE,Assisted,17.4,Sturgeon Creek,D2 West,2023-03-14
-CFS0004064,2023-03-14 18:57:55,Weapons,1,TRUE,Advised,-6.3,Selkirk Mews,D3 North,2023-03-14
+CFS0004064,2023-03-14 18:57:55,Weapons,1,TRUE,Advised,6.3,Selkirk Mews,D3 North,2023-03-14
 CFS0004065,2023-03-14 19:03:12,Suspicious Person,3,TRUE,Report Taken,49.4,Pembina Strip,D5 South,2023-03-14
 CFS0004066,2023-03-14 19:42:59,Unknown Trouble,2,FALSE,Phone Resolution,,Pembina Strip,D5 South,2023-03-14
 CFS0004067,2023-03-14 20:00:26,Alarm,4,TRUE,Report Taken,123.2,Fort Rouge Flats,D5 South,2023-03-14
@@ -4336,7 +4336,7 @@ CFS0004334,2023-03-19 03:45:18,Alarm,4,TRUE,Arrest,27.4,St Aldric,D2 West,2023-0
 CFS0004335,2023-03-19 03:46:51,Traffic Complaint,4,TRUE,Assisted,37.1,Assiniboine Bend,D2 West,2023-03-19
 CFS0004336,2023-03-19 04:08:00,Suspicious Person,3,FALSE,Phone Resolution,,Burrows Central,D3 North,2023-03-19
 CFS0004337,2023-03-19 04:27:34,Assault,1,TRUE,Report Taken,7.4,Pembina Strip,D5 South,2023-03-19
-CFS0004338,2023-03-19 04:56:35,Traffic Complaint,4,TRUE,Assisted,-37.8,Central Park North,D1 Downtown,2023-03-19
+CFS0004338,2023-03-19 04:56:35,Traffic Complaint,4,TRUE,Assisted,37.8,Central Park North,D1 Downtown,2023-03-19
 CFS0004339,2023-03-19 05:15:31,Domestic,2,TRUE,Report Taken,5.2,Selkirk Mews,D3 North,2023-03-19
 CFS0004340,2023-03-19 05:48:00,Disturbance,3,TRUE,Assisted,19.6,Burrows Central,D3 North,2023-03-19
 CFS0004341,2023-03-19 05:59:51,Missing Person,2,TRUE,Advised,9.1,Transcona Village,D4 East,2023-03-19
@@ -4546,7 +4546,7 @@ CFS0004544,2023-03-23 00:06:12,Theft,4,TRUE,Advised,23.9,Portage Centre,D1 Downt
 CFS0004545,2023-03-23 01:14:52,Alarm,4,TRUE,Report Taken,36.8,Inkster Gardens,D3 North,2023-03-23
 CFS0004546,2023-03-23 02:16:55,Theft,4,TRUE,Assisted,24.7,Transcona Village,D4 East,2023-03-23
 CFS0004547,2023-03-23 02:35:19,Disturbance,3,TRUE,Gone on Arrival,24.1,Exchange Quarter,D1 Downtown,2023-03-23
-CFS0004548,2023-03-23 03:14:28,Suspicious Person,3,TRUE,Advised,-22.8,Westwood Flats,D2 West,2023-03-23
+CFS0004548,2023-03-23 03:14:28,Suspicious Person,3,TRUE,Advised,22.8,Westwood Flats,D2 West,2023-03-23
 CFS0004549,2023-03-23 04:14:06,Assault,1,TRUE,Advised,4.9,Linden Woods East,D5 South,2023-03-23
 CFS0004550,2023-03-23 04:25:46,Traffic Complaint,4,TRUE,Arrest,53.4,Central Park North,D1 Downtown,2023-03-23
 CFS0004551,2023-03-23 06:04:12,Noise,5,TRUE,Report Taken,126.8,Bridgwater Trails,D5 South,2023-03-23
@@ -5494,7 +5494,7 @@ CFS0005492,2023-04-07 05:58:47,Noise,5,FALSE,Phone Resolution,,Exchange Quarter,
 CFS0005493,2023-04-07 06:07:55,Unknown Trouble,2,TRUE,Arrest,17.1,Exchange Quarter,D1 Downtown,2023-04-07
 CFS0005494,2023-04-07 06:35:02,Noise,5,TRUE,Report Taken,99.2,Portage Centre,D1 Downtown,2023-04-07
 CFS0005495,2023-04-07 06:36:26,Missing Person,2,TRUE,Report Taken,3.7,Regent Park,D4 East,2023-04-07
-CFS0005496,2023-04-07 06:57:14,Domestic,2,TRUE,Assisted,-5.5,Exchange Quarter,D1 Downtown,2023-04-07
+CFS0005496,2023-04-07 06:57:14,Domestic,2,TRUE,Assisted,5.5,Exchange Quarter,D1 Downtown,2023-04-07
 CFS0005497,2023-04-07 07:46:21,Alarm,4,TRUE,Advised,38.1,Waverley Heights,D5 South,2023-04-07
 CFS0005498,2023-04-07 07:56:49,Noise,5,FALSE,Phone Resolution,,Fort Rouge Flats,D5 South,2023-04-07
 CFS0005499,2023-04-07 08:17:00,Missing Person,2,TRUE,Advised,12.9,Broadway West,D1 Downtown,2023-04-07
@@ -5942,7 +5942,7 @@ CFS0005940,2023-04-14 07:12:58,Assault,1,TRUE,Advised,16.5,Kildonan Shores,D4 Ea
 CFS0005941,2023-04-14 07:27:24,Unknown Trouble,2,TRUE,Report Taken,7.3,Exchange Quarter,D1 Downtown,2023-04-14
 CFS0005942,2023-04-14 07:29:36,Traffic Complaint,4,TRUE,Report Taken,31.6,Portage Centre,D1 Downtown,2023-04-14
 CFS0005943,2023-04-14 07:41:21,Alarm,4,TRUE,Assisted,123.6,Sturgeon Creek,D2 West,2023-04-14
-CFS0005944,2023-04-14 07:59:32,Suspicious Person,3,TRUE,Arrest,-35.1,Sturgeon Creek,D2 West,2023-04-14
+CFS0005944,2023-04-14 07:59:32,Suspicious Person,3,TRUE,Arrest,35.1,Sturgeon Creek,D2 West,2023-04-14
 CFS0005945,2023-04-14 08:12:25,Alarm,4,TRUE,Assisted,59.1,Burrows Central,D3 North,2023-04-14
 CFS0005946,2023-04-14 08:53:58,Traffic Complaint,4,FALSE,Phone Resolution,,Burrows Central,D3 North,2023-04-14
 CFS0005947,2023-04-14 09:00:38,Domestic,2,TRUE,Report Taken,6.3,St Corbin,D4 East,2023-04-14
@@ -6113,7 +6113,7 @@ CFS0006111,2023-04-16 22:57:46,Theft,4,FALSE,Phone Resolution,,Portage Centre,D1
 CFS0006112,2023-04-16 23:32:19,Disturbance,3,TRUE,Gone on Arrival,25.4,Point Douglas East,D3 North,2023-04-16
 CFS0006113,2023-04-17 00:13:07,Traffic Complaint,4,TRUE,Assisted,78.3,Inkster Gardens,D3 North,2023-04-17
 CFS0006114,2023-04-17 00:21:03,Theft,4,TRUE,Advised,82.7,Sturgeon Creek,D2 West,2023-04-17
-CFS0006115,2023-04-17 00:57:00,Disturbance,3,TRUE,Report Taken,-45.1,Inkster Gardens,D3 North,2023-04-17
+CFS0006115,2023-04-17 00:57:00,Disturbance,3,TRUE,Report Taken,45.1,Inkster Gardens,D3 North,2023-04-17
 CFS0006116,2023-04-17 01:07:00,Assault,1,TRUE,Report Taken,6.4,Exchange Quarter,D1 Downtown,2023-04-17
 CFS0006117,2023-04-17 01:38:00,Domestic,2,TRUE,Assisted,6.6,Kirkfield Park,D2 West,2023-04-17
 CFS0006118,2023-04-17 01:39:49,Unknown Trouble,2,TRUE,Advised,8.9,St Brenna,D3 North,2023-04-17
@@ -6481,7 +6481,7 @@ CFS0006479,2023-04-22 13:24:38,Assault,1,TRUE,Report Taken,6.8,Assiniboine Bend,
 CFS0006480,2023-04-22 14:09:27,Suspicious Person,3,TRUE,Report Taken,19,Regent Park,D4 East,2023-04-22
 CFS0006481,2023-04-22 14:45:46,Theft,4,TRUE,Report Taken,16.4,Broadway West,D1 Downtown,2023-04-22
 CFS0006482,2023-04-22 14:49:22,Unknown Trouble,2,TRUE,Report Taken,27.9,Broadway West,D1 Downtown,2023-04-22
-CFS0006483,2023-04-22 14:57:40,Traffic Complaint,4,TRUE,Assisted,-32.7,Point Douglas East,D3 North,2023-04-22
+CFS0006483,2023-04-22 14:57:40,Traffic Complaint,4,TRUE,Assisted,32.7,Point Douglas East,D3 North,2023-04-22
 CFS0006484,2023-04-22 15:44:03,Assault,1,TRUE,Advised,3.4,Exchange Quarter,D1 Downtown,2023-04-22
 CFS0006485,2023-04-22 16:01:59,Alarm,4,TRUE,Advised,40.1,Richmond Lakes,D5 South,2023-04-22
 CFS0006486,2023-04-22 16:31:48,Mental Health,2,TRUE,Advised,14.8,Waverley Heights,D5 South,2023-04-22
@@ -6520,7 +6520,7 @@ CFS0006518,2023-04-23 04:50:03,Traffic Complaint,4,FALSE,Phone Resolution,,Fort 
 CFS0006519,2023-04-23 05:08:45,Suspicious Person,3,TRUE,Assisted,22.5,Exchange Quarter,D1 Downtown,2023-04-23
 CFS0006520,2023-04-23 06:00:37,Theft,4,TRUE,Advised,72.1,Kildonan Shores,D4 East,2023-04-23
 CFS0006521,2023-04-23 06:48:10,Disturbance,3,TRUE,Report Taken,12.8,Portage Centre,D1 Downtown,2023-04-23
-CFS0006522,2023-04-23 07:14:13,Unknown Trouble,2,TRUE,Report Taken,-9,Exchange Quarter,D1 Downtown,2023-04-23
+CFS0006522,2023-04-23 07:14:13,Unknown Trouble,2,TRUE,Report Taken,9,Exchange Quarter,D1 Downtown,2023-04-23
 CFS0006523,2023-04-23 07:31:18,Mental Health,2,TRUE,Advised,7.3,Inkster Gardens,D3 North,2023-04-23
 CFS0006524,2023-04-23 08:12:00,Traffic Complaint,4,TRUE,Arrest,61.4,Broadway West,D1 Downtown,2023-04-23
 CFS0006525,2023-04-23 08:13:06,Suspicious Person,3,TRUE,Assisted,25.7,Richmond Lakes,D5 South,2023-04-23
@@ -7949,7 +7949,7 @@ CFS0007947,2023-05-15 00:40:00,Traffic Complaint,4,TRUE,Gone on Arrival,26.4,Exc
 CFS0007948,2023-05-15 01:31:11,Theft,4,TRUE,Report Taken,19.2,Exchange Quarter,D1 Downtown,2023-05-15
 CFS0007949,2023-05-15 01:39:11,Suspicious Person,3,TRUE,Advised,29.9,Mission Gardens,D4 East,2023-05-15
 CFS0007950,2023-05-15 02:17:48,Theft,4,TRUE,Advised,30.9,Central Park North,D1 Downtown,2023-05-15
-CFS0007951,2023-05-15 02:23:06,Disturbance,3,TRUE,Report Taken,-120.8,Kildonan Shores,D4 East,2023-05-15
+CFS0007951,2023-05-15 02:23:06,Disturbance,3,TRUE,Report Taken,120.8,Kildonan Shores,D4 East,2023-05-15
 CFS0007952,2023-05-15 03:05:24,Disturbance,3,TRUE,Advised,42.2,Fort Rouge Flats,D5 South,2023-05-15
 CFS0007953,2023-05-15 03:45:43,Unknown Trouble,2,TRUE,Advised,5.3,Portage Centre,D1 Downtown,2023-05-15
 CFS0007954,2023-05-15 03:55:03,Noise,5,TRUE,Gone on Arrival,133.6,Portage Centre,D1 Downtown,2023-05-15
@@ -8022,7 +8022,7 @@ CFS0008020,2023-05-16 08:50:12,Mental Health,2,TRUE,Arrest,12.5,Elmwood South,D4
 CFS0008021,2023-05-16 09:38:13,Suspicious Person,3,TRUE,Assisted,40.6,Broadway West,D1 Downtown,2023-05-16
 CFS0008022,2023-05-16 09:43:10,Alarm,4,TRUE,Advised,105.7,Elmwood South,D4 East,2023-05-16
 CFS0008023,2023-05-16 09:46:20,Suspicious Person,3,TRUE,Advised,10.3,Regent Park,D4 East,2023-05-16
-CFS0008024,2023-05-16 09:48:45,Disturbance,3,TRUE,Advised,-22.4,Selkirk Mews,D3 North,2023-05-16
+CFS0008024,2023-05-16 09:48:45,Disturbance,3,TRUE,Advised,22.4,Selkirk Mews,D3 North,2023-05-16
 CFS0008025,2023-05-16 10:03:23,Alarm,4,FALSE,Phone Resolution,,Mynarski North,D3 North,2023-05-16
 CFS0008026,2023-05-16 10:05:41,Assault,1,TRUE,Advised,6,Portage Centre,D1 Downtown,2023-05-16
 CFS0008027,2023-05-16 10:28:00,Suspicious Person,3,TRUE,Advised,34.9,Burrows Central,D3 North,2023-05-16
@@ -8298,7 +8298,7 @@ CFS0008296,2023-05-20 12:57:25,Noise,5,TRUE,Gone on Arrival,164.7,Inkster Garden
 CFS0008297,2023-05-20 13:03:12,Traffic Complaint,4,TRUE,Advised,74.5,Burrows Central,D3 North,2023-05-20
 CFS0008298,2023-05-20 13:53:34,Theft,4,TRUE,Report Taken,26.8,Inkster Gardens,D3 North,2023-05-20
 CFS0008299,2023-05-20 14:22:25,Missing Person,2,TRUE,Report Taken,12.5,Inkster Gardens,D3 North,2023-05-20
-CFS0008300,2023-05-20 14:28:40,Disturbance,3,TRUE,Arrest,-15.4,Mynarski North,D3 North,2023-05-20
+CFS0008300,2023-05-20 14:28:40,Disturbance,3,TRUE,Arrest,15.4,Mynarski North,D3 North,2023-05-20
 CFS0008301,2023-05-20 14:56:16,Traffic Complaint,4,TRUE,Assisted,79.5,St Corbin,D4 East,2023-05-20
 CFS0008302,2023-05-20 15:56:29,Theft,4,TRUE,Report Taken,23.6,Portage Centre,D1 Downtown,2023-05-20
 CFS0008303,2023-05-20 16:54:30,Alarm,4,TRUE,Assisted,111.9,Westwood Flats,D2 West,2023-05-20
@@ -8338,7 +8338,7 @@ CFS0008336,2023-05-21 06:07:43,Suspicious Person,3,TRUE,Assisted,20.7,Portage Ce
 CFS0008337,2023-05-21 06:11:42,Disturbance,3,TRUE,Report Taken,33,Linden Woods East,D5 South,2023-05-21
 CFS0008338,2023-05-21 06:20:49,Noise,5,FALSE,Phone Resolution,,Regent Park,D4 East,2023-05-21
 CFS0008339,2023-05-21 06:32:43,Missing Person,2,FALSE,Phone Resolution,,Broadway West,D1 Downtown,2023-05-21
-CFS0008340,2023-05-21 06:48:23,Mental Health,2,TRUE,Advised,-21.5,Bridgwater Trails,D5 South,2023-05-21
+CFS0008340,2023-05-21 06:48:23,Mental Health,2,TRUE,Advised,21.5,Bridgwater Trails,D5 South,2023-05-21
 CFS0008341,2023-05-21 07:05:26,Theft,4,TRUE,Assisted,67.8,Exchange Quarter,D1 Downtown,2023-05-21
 CFS0008342,2023-05-21 07:09:33,Assault,1,TRUE,Assisted,12.8,Rail Yards,D1 Downtown,2023-05-21
 CFS0008343,2023-05-21 08:03:47,Alarm,4,TRUE,Gone on Arrival,107,Burrows Central,D3 North,2023-05-21
@@ -8607,7 +8607,7 @@ CFS0008605,2023-05-25 06:29:14,Noise,5,TRUE,Advised,84.4,Luxton Ridge,D3 North,2
 CFS0008606,2023-05-25 06:38:15,Unknown Trouble,2,TRUE,Advised,8.6,Inkster Gardens,D3 North,2023-05-25
 CFS0008607,2023-05-25 06:56:19,Alarm,4,FALSE,Phone Resolution,,Selkirk Mews,D3 North,2023-05-25
 CFS0008608,2023-05-25 07:38:43,Traffic Complaint,4,TRUE,Advised,24.6,Central Park North,D1 Downtown,2023-05-25
-CFS0008609,2023-05-25 07:39:52,Alarm,4,TRUE,Advised,-52.8,Westwood Flats,D2 West,2023-05-25
+CFS0008609,2023-05-25 07:39:52,Alarm,4,TRUE,Advised,52.8,Westwood Flats,D2 West,2023-05-25
 CFS0008610,2023-05-25 07:45:25,Domestic,2,TRUE,Report Taken,9.2,Exchange Quarter,D1 Downtown,2023-05-25
 CFS0008611,2023-05-25 09:20:28,Domestic,2,FALSE,Phone Resolution,,Point Douglas East,D3 North,2023-05-25
 CFS0008612,2023-05-25 09:24:11,Disturbance,3,TRUE,Arrest,25.4,Sturgeon Creek,D2 West,2023-05-25
@@ -8736,7 +8736,7 @@ CFS0008734,2023-05-27 01:20:21,Assault,1,TRUE,Advised,9.8,Inkster Gardens,D3 Nor
 CFS0008735,2023-05-27 01:37:01,Traffic Complaint,4,TRUE,Report Taken,40.2,Exchange Quarter,D1 Downtown,2023-05-27
 CFS0008736,2023-05-27 01:57:06,Suspicious Person,3,TRUE,Arrest,14.8,St Brenna,D3 North,2023-05-27
 CFS0008737,2023-05-27 02:18:17,Traffic Complaint,4,TRUE,Report Taken,43.1,Assiniboine Bend,D2 West,2023-05-27
-CFS0008738,2023-05-27 02:42:59,Disturbance,3,TRUE,Report Taken,-30.1,Tuxford Heights,D2 West,2023-05-27
+CFS0008738,2023-05-27 02:42:59,Disturbance,3,TRUE,Report Taken,30.1,Tuxford Heights,D2 West,2023-05-27
 CFS0008739,2023-05-27 03:00:03,Disturbance,3,TRUE,Advised,20.2,Inkster Gardens,D3 North,2023-05-27
 CFS0008740,2023-05-27 03:10:12,Missing Person,2,TRUE,Advised,11.7,Burrows Central,D3 North,2023-05-27
 CFS0008741,2023-05-27 03:33:46,Domestic,2,TRUE,Advised,16.2,Central Park North,D1 Downtown,2023-05-27
@@ -8929,7 +8929,7 @@ CFS0008927,2023-05-29 18:55:35,Theft,4,TRUE,Advised,69.6,Fort Rouge Flats,D5 Sou
 CFS0008928,2023-05-29 19:05:32,Mental Health,2,TRUE,Report Taken,15.2,Mission Gardens,D4 East,2023-05-29
 CFS0008929,2023-05-29 20:37:10,Assault,1,TRUE,Assisted,13.3,Burrows Central,D3 North,2023-05-29
 CFS0008930,2023-05-29 21:09:08,Traffic Complaint,4,TRUE,Advised,81.8,Kildonan Shores,D4 East,2023-05-29
-CFS0008931,2023-05-29 21:48:52,Disturbance,3,TRUE,Report Taken,-25.6,Kildonan Shores,D4 East,2023-05-29
+CFS0008931,2023-05-29 21:48:52,Disturbance,3,TRUE,Report Taken,25.6,Kildonan Shores,D4 East,2023-05-29
 CFS0008932,2023-05-29 22:05:23,Noise,5,TRUE,Advised,45.1,Pembina Strip,D5 South,2023-05-29
 CFS0008933,2023-05-29 22:15:11,Disturbance,3,TRUE,Advised,19.9,Broadway West,D1 Downtown,2023-05-29
 CFS0008934,2023-05-29 22:16:51,Alarm,4,TRUE,Advised,70.8,Kirkfield Park,D2 West,2023-05-29
@@ -8949,7 +8949,7 @@ CFS0008947,2023-05-30 01:03:00,Domestic,2,TRUE,Report Taken,17.3,St Corbin,D4 Ea
 CFS0008948,2023-05-30 01:05:09,Mental Health,2,FALSE,Phone Resolution,,St Vital Park,D5 South,2023-05-30
 CFS0008949,2023-05-30 01:09:04,Weapons,1,TRUE,Assisted,3.1,Sturgeon Creek,D2 West,2023-05-30
 CFS0008950,2023-05-30 01:09:24,Suspicious Person,3,TRUE,Assisted,14.4,Linden Woods East,D5 South,2023-05-30
-CFS0008951,2023-05-30 01:26:29,Theft,4,TRUE,Assisted,-72.4,Kildonan Shores,D4 East,2023-05-30
+CFS0008951,2023-05-30 01:26:29,Theft,4,TRUE,Assisted,72.4,Kildonan Shores,D4 East,2023-05-30
 CFS0008952,2023-05-30 01:45:54,Theft,4,TRUE,Assisted,64.4,Point Douglas East,D3 North,2023-05-30
 CFS0008953,2023-05-30 02:19:00,Unknown Trouble,2,TRUE,Advised,9.1,Broadway West,D1 Downtown,2023-05-30
 CFS0008954,2023-05-30 02:41:37,Disturbance,3,TRUE,Advised,9.7,St Aldric,D2 West,2023-05-30
@@ -8984,7 +8984,7 @@ CFS0008982,2023-05-30 12:13:12,Unknown Trouble,2,TRUE,Report Taken,8.7,Broadway 
 CFS0008983,2023-05-30 12:30:45,Disturbance,3,TRUE,Report Taken,35.6,Exchange Quarter,D1 Downtown,2023-05-30
 CFS0008984,2023-05-30 13:05:28,Domestic,2,TRUE,Advised,34.4,Richmond Lakes,D5 South,2023-05-30
 CFS0008985,2023-05-30 13:05:32,Traffic Complaint,4,TRUE,Report Taken,30.6,St Aldric,D2 West,2023-05-30
-CFS0008986,2023-05-30 13:08:13,Assault,1,TRUE,Advised,-5,Regent Park,D4 East,2023-05-30
+CFS0008986,2023-05-30 13:08:13,Assault,1,TRUE,Advised,5,Regent Park,D4 East,2023-05-30
 CFS0008987,2023-05-30 13:17:12,Traffic Complaint,4,TRUE,Advised,36.9,Point Douglas East,D3 North,2023-05-30
 CFS0008988,2023-05-30 13:23:20,Disturbance,3,TRUE,Arrest,10.8,Central Park North,D1 Downtown,2023-05-30
 CFS0008989,2023-05-30 13:42:09,Traffic Complaint,4,TRUE,Gone on Arrival,24.1,Central Park North,D1 Downtown,2023-05-30
@@ -9051,7 +9051,7 @@ CFS0009049,2023-05-31 08:10:27,Missing Person,2,TRUE,Report Taken,19.9,Sturgeon 
 CFS0009050,2023-05-31 08:11:45,Noise,5,FALSE,Phone Resolution,,Point Douglas East,D3 North,2023-05-31
 CFS0009051,2023-05-31 08:37:54,Suspicious Person,3,TRUE,Gone on Arrival,9.9,Portage Centre,D1 Downtown,2023-05-31
 CFS0009052,2023-05-31 08:39:49,Unknown Trouble,2,TRUE,Gone on Arrival,9.2,Portage Centre,D1 Downtown,2023-05-31
-CFS0009053,2023-05-31 09:24:04,Disturbance,3,TRUE,Advised,-27.8,Assiniboine Bend,D2 West,2023-05-31
+CFS0009053,2023-05-31 09:24:04,Disturbance,3,TRUE,Advised,27.8,Assiniboine Bend,D2 West,2023-05-31
 CFS0009054,2023-05-31 09:40:33,Theft,4,TRUE,Report Taken,58.1,Selkirk Mews,D3 North,2023-05-31
 CFS0009055,2023-05-31 09:54:23,Theft,4,TRUE,Gone on Arrival,142.5,Point Douglas East,D3 North,2023-05-31
 CFS0009056,2023-05-31 10:39:26,Unknown Trouble,2,TRUE,Arrest,22.3,St Aldric,D2 West,2023-05-31
@@ -9146,7 +9146,7 @@ CFS0009144,2023-06-01 20:31:30,Disturbance,3,TRUE,Report Taken,19.9,Assiniboine 
 CFS0009145,2023-06-01 21:30:28,Theft,4,TRUE,Gone on Arrival,29.7,Broadway West,D1 Downtown,2023-06-01
 CFS0009146,2023-06-01 21:40:16,Disturbance,3,TRUE,Gone on Arrival,8.6,Pembina Strip,D5 South,2023-06-01
 CFS0009147,2023-06-01 21:51:57,Missing Person,2,TRUE,Advised,3.1,Transcona Village,D4 East,2023-06-01
-CFS0009148,2023-06-01 23:02:27,Mental Health,2,TRUE,Report Taken,-7.9,Elmwood South,D4 East,2023-06-01
+CFS0009148,2023-06-01 23:02:27,Mental Health,2,TRUE,Report Taken,7.9,Elmwood South,D4 East,2023-06-01
 CFS0009149,2023-06-01 23:22:31,Mental Health,2,TRUE,Advised,10.4,Elmwood South,D4 East,2023-06-01
 CFS0009150,2023-06-01 23:27:19,Mental Health,2,TRUE,Advised,9.5,Inkster Gardens,D3 North,2023-06-01
 CFS0009151,2023-06-01 23:39:28,Domestic,2,TRUE,Report Taken,22.6,Inkster Gardens,D3 North,2023-06-01
@@ -10333,7 +10333,7 @@ CFS0010331,2023-06-19 02:33:36,Disturbance,3,FALSE,Phone Resolution,,Portage Cen
 CFS0010332,2023-06-19 02:39:33,Missing Person,2,TRUE,Advised,13.9,Fort Rouge Flats,D5 South,2023-06-19
 CFS0010333,2023-06-19 02:44:00,Alarm,4,TRUE,Gone on Arrival,46.5,Burrows Central,D3 North,2023-06-19
 CFS0010334,2023-06-19 03:06:00,Missing Person,2,FALSE,Phone Resolution,,Broadway West,D1 Downtown,2023-06-19
-CFS0010335,2023-06-19 04:15:11,Missing Person,2,TRUE,Advised,-9,Exchange Quarter,D1 Downtown,2023-06-19
+CFS0010335,2023-06-19 04:15:11,Missing Person,2,TRUE,Advised,9,Exchange Quarter,D1 Downtown,2023-06-19
 CFS0010336,2023-06-19 04:26:49,Noise,5,TRUE,Arrest,108.6,Exchange Quarter,D1 Downtown,2023-06-19
 CFS0010337,2023-06-19 04:28:23,Theft,4,TRUE,Advised,69.7,Exchange Quarter,D1 Downtown,2023-06-19
 CFS0010338,2023-06-19 04:43:00,Noise,5,TRUE,Advised,94.3,Elmwood South,D4 East,2023-06-19
@@ -10424,7 +10424,7 @@ CFS0010422,2023-06-20 10:24:55,Theft,4,TRUE,Assisted,43.6,Point Douglas East,D3 
 CFS0010423,2023-06-20 10:36:04,Mental Health,2,TRUE,Advised,12.6,Elmwood South,D4 East,2023-06-20
 CFS0010424,2023-06-20 11:35:33,Unknown Trouble,2,TRUE,Report Taken,18.4,Kildonan Shores,D4 East,2023-06-20
 CFS0010425,2023-06-20 11:46:12,Missing Person,2,TRUE,Advised,15.5,Burrows Central,D3 North,2023-06-20
-CFS0010426,2023-06-20 12:01:46,Domestic,2,TRUE,Assisted,-14.6,Exchange Quarter,D1 Downtown,2023-06-20
+CFS0010426,2023-06-20 12:01:46,Domestic,2,TRUE,Assisted,14.6,Exchange Quarter,D1 Downtown,2023-06-20
 CFS0010427,2023-06-20 12:42:31,Theft,4,FALSE,Phone Resolution,,Exchange Quarter,D1 Downtown,2023-06-20
 CFS0010428,2023-06-20 12:46:21,Traffic Complaint,4,TRUE,Report Taken,45.5,Elmwood South,D4 East,2023-06-20
 CFS0010429,2023-06-20 13:31:01,Theft,4,TRUE,Gone on Arrival,34.5,Burrows Central,D3 North,2023-06-20
@@ -12228,7 +12228,7 @@ CFS0012226,2023-07-16 05:49:34,Theft,4,FALSE,Phone Resolution,,Waverley Heights,
 CFS0012227,2023-07-16 05:53:01,Theft,4,TRUE,Gone on Arrival,114.6,Fort Rouge Flats,D5 South,2023-07-16
 CFS0012228,2023-07-16 05:59:10,Mental Health,2,TRUE,Assisted,5.1,Transcona Village,D4 East,2023-07-16
 CFS0012229,2023-07-16 06:06:03,Suspicious Person,3,TRUE,Report Taken,31.1,Point Douglas East,D3 North,2023-07-16
-CFS0012230,2023-07-16 06:41:18,Disturbance,3,TRUE,Report Taken,-28.3,Kildonan Shores,D4 East,2023-07-16
+CFS0012230,2023-07-16 06:41:18,Disturbance,3,TRUE,Report Taken,28.3,Kildonan Shores,D4 East,2023-07-16
 CFS0012231,2023-07-16 06:52:10,Disturbance,3,TRUE,Advised,12.7,Burrows Central,D3 North,2023-07-16
 CFS0012232,2023-07-16 07:24:30,Mental Health,2,TRUE,Gone on Arrival,2.9,Broadway West,D1 Downtown,2023-07-16
 CFS0012233,2023-07-16 07:57:32,Assault,1,FALSE,Phone Resolution,,Broadway West,D1 Downtown,2023-07-16
@@ -12870,7 +12870,7 @@ CFS0012868,2023-07-25 05:00:25,Unknown Trouble,2,TRUE,Arrest,14.8,Point Douglas 
 CFS0012869,2023-07-25 05:34:00,Assault,1,TRUE,Advised,8.5,St Corbin,D4 East,2023-07-25
 CFS0012870,2023-07-25 05:35:23,Domestic,2,TRUE,Report Taken,25.7,Pembina Strip,D5 South,2023-07-25
 CFS0012871,2023-07-25 05:53:43,Unknown Trouble,2,TRUE,Report Taken,9.4,Pembina Strip,D5 South,2023-07-25
-CFS0012872,2023-07-25 05:57:06,Disturbance,3,TRUE,Gone on Arrival,-31,Portage Centre,D1 Downtown,2023-07-25
+CFS0012872,2023-07-25 05:57:06,Disturbance,3,TRUE,Gone on Arrival,31,Portage Centre,D1 Downtown,2023-07-25
 CFS0012873,2023-07-25 05:57:35,Assault,1,TRUE,Gone on Arrival,2,Assiniboine Bend,D2 West,2023-07-25
 CFS0012874,2023-07-25 06:00:07,Disturbance,3,TRUE,Report Taken,42,St Corbin,D4 East,2023-07-25
 CFS0012875,2023-07-25 06:59:33,Theft,4,TRUE,Report Taken,30.9,Assiniboine Bend,D2 West,2023-07-25
@@ -12961,7 +12961,7 @@ CFS0012959,2023-07-26 11:27:24,Domestic,2,TRUE,Assisted,4.9,Portage Centre,D1 Do
 CFS0012960,2023-07-26 11:49:55,Mental Health,2,TRUE,Report Taken,16.5,Bridgwater Trails,D5 South,2023-07-26
 CFS0012961,2023-07-26 12:01:18,Missing Person,2,TRUE,Gone on Arrival,10.5,Portage Centre,D1 Downtown,2023-07-26
 CFS0012962,2023-07-26 12:05:00,Unknown Trouble,2,TRUE,Advised,10.4,Portage Centre,D1 Downtown,2023-07-26
-CFS0012963,2023-07-26 12:46:07,Disturbance,3,TRUE,Advised,-11.2,St Vital Park,D5 South,2023-07-26
+CFS0012963,2023-07-26 12:46:07,Disturbance,3,TRUE,Advised,11.2,St Vital Park,D5 South,2023-07-26
 CFS0012964,2023-07-26 12:47:54,Traffic Complaint,4,TRUE,Gone on Arrival,53,Exchange Quarter,D1 Downtown,2023-07-26
 CFS0012965,2023-07-26 13:00:39,Disturbance,3,TRUE,Gone on Arrival,54.4,Selkirk Mews,D3 North,2023-07-26
 CFS0012966,2023-07-26 13:04:55,Assault,1,TRUE,Assisted,3.7,Point Douglas East,D3 North,2023-07-26
@@ -13031,7 +13031,7 @@ CFS0013029,2023-07-27 12:37:20,Weapons,1,FALSE,Phone Resolution,,Sturgeon Creek,
 CFS0013030,2023-07-27 12:42:24,Suspicious Person,3,TRUE,Assisted,22.1,Central Park North,D1 Downtown,2023-07-27
 CFS0013031,2023-07-27 12:51:41,Theft,4,FALSE,Phone Resolution,,Burrows Central,D3 North,2023-07-27
 CFS0013032,2023-07-27 13:06:14,Disturbance,3,TRUE,Arrest,49.6,St Corbin,D4 East,2023-07-27
-CFS0013033,2023-07-27 13:22:45,Alarm,4,TRUE,Advised,-35.4,Inkster Gardens,D3 North,2023-07-27
+CFS0013033,2023-07-27 13:22:45,Alarm,4,TRUE,Advised,35.4,Inkster Gardens,D3 North,2023-07-27
 CFS0013034,2023-07-27 13:37:55,Domestic,2,TRUE,Report Taken,14.5,St Vital Park,D5 South,2023-07-27
 CFS0013035,2023-07-27 13:42:00,Disturbance,3,TRUE,Advised,8.4,Inkster Gardens,D3 North,2023-07-27
 CFS0013036,2023-07-27 13:42:26,Assault,1,FALSE,Phone Resolution,,Portage Centre,D1 Downtown,2023-07-27
@@ -13759,7 +13759,7 @@ CFS0013757,2023-08-05 23:34:48,Theft,4,FALSE,Phone Resolution,,Sturgeon Creek,D2
 CFS0013758,2023-08-06 00:22:05,Suspicious Person,3,TRUE,Report Taken,32.3,Kildonan Shores,D4 East,2023-08-06
 CFS0013759,2023-08-06 00:23:10,Noise,5,FALSE,Phone Resolution,,Fort Rouge Flats,D5 South,2023-08-06
 CFS0013760,2023-08-06 00:44:43,Unknown Trouble,2,TRUE,Advised,8.8,Point Douglas East,D3 North,2023-08-06
-CFS0013761,2023-08-06 01:48:02,Disturbance,3,TRUE,Report Taken,-32,Portage Centre,D1 Downtown,2023-08-06
+CFS0013761,2023-08-06 01:48:02,Disturbance,3,TRUE,Report Taken,32,Portage Centre,D1 Downtown,2023-08-06
 CFS0013762,2023-08-06 02:34:27,Suspicious Person,3,TRUE,Report Taken,36.9,Pembina Strip,D5 South,2023-08-06
 CFS0013763,2023-08-06 03:25:12,Suspicious Person,3,TRUE,Advised,9.6,Elmwood South,D4 East,2023-08-06
 CFS0013764,2023-08-06 03:45:28,Suspicious Person,3,TRUE,Assisted,150.6,Burrows Central,D3 North,2023-08-06
@@ -13814,7 +13814,7 @@ CFS0013812,2023-08-06 21:20:29,Mental Health,2,FALSE,Phone Resolution,,Selkirk M
 CFS0013813,2023-08-06 21:46:16,Domestic,2,TRUE,Report Taken,12.8,Burrows Central,D3 North,2023-08-06
 CFS0013814,2023-08-06 22:20:46,Assault,1,TRUE,Advised,5.8,Broadway West,D1 Downtown,2023-08-06
 CFS0013815,2023-08-06 22:24:09,Mental Health,2,TRUE,Gone on Arrival,16.5,Elmwood South,D4 East,2023-08-06
-CFS0013816,2023-08-06 22:57:22,Traffic Complaint,4,TRUE,Advised,-36.6,St Corbin,D4 East,2023-08-06
+CFS0013816,2023-08-06 22:57:22,Traffic Complaint,4,TRUE,Advised,36.6,St Corbin,D4 East,2023-08-06
 CFS0013817,2023-08-06 22:59:20,Noise,5,TRUE,Advised,52.7,Exchange Quarter,D1 Downtown,2023-08-06
 CFS0013818,2023-08-06 23:00:00,Disturbance,3,FALSE,Phone Resolution,,Assiniboine Bend,D2 West,2023-08-06
 CFS0013819,2023-08-07 00:10:26,Noise,5,FALSE,Phone Resolution,,Pembina Strip,D5 South,2023-08-07
@@ -14743,7 +14743,7 @@ CFS0014741,2023-08-21 17:50:02,Alarm,4,FALSE,Phone Resolution,,Richmond Lakes,D5
 CFS0014742,2023-08-21 19:09:00,Mental Health,2,TRUE,Advised,10.2,Point Douglas East,D3 North,2023-08-21
 CFS0014743,2023-08-21 19:29:19,Domestic,2,TRUE,Advised,23.5,St Brenna,D3 North,2023-08-21
 CFS0014744,2023-08-21 19:39:00,Disturbance,3,TRUE,Assisted,20.1,Regent Park,D4 East,2023-08-21
-CFS0014745,2023-08-21 19:39:44,Mental Health,2,TRUE,Gone on Arrival,-12.6,Portage Centre,D1 Downtown,2023-08-21
+CFS0014745,2023-08-21 19:39:44,Mental Health,2,TRUE,Gone on Arrival,12.6,Portage Centre,D1 Downtown,2023-08-21
 CFS0014746,2023-08-21 19:45:04,Missing Person,2,TRUE,Arrest,8.4,Pembina Strip,D5 South,2023-08-21
 CFS0014747,2023-08-21 20:05:56,Unknown Trouble,2,TRUE,Report Taken,6.3,Kildonan Shores,D4 East,2023-08-21
 CFS0014748,2023-08-21 20:17:34,Traffic Complaint,4,TRUE,Report Taken,39.5,Broadway West,D1 Downtown,2023-08-21
@@ -15052,7 +15052,7 @@ CFS0015050,2023-08-26 14:30:28,Theft,4,TRUE,Advised,21.8,Central Park North,D1 D
 CFS0015051,2023-08-26 14:36:11,Disturbance,3,TRUE,Gone on Arrival,38.3,Exchange Quarter,D1 Downtown,2023-08-26
 CFS0015052,2023-08-26 14:51:56,Disturbance,3,TRUE,Advised,36,Inkster Gardens,D3 North,2023-08-26
 CFS0015053,2023-08-26 15:00:37,Mental Health,2,TRUE,Report Taken,7.3,Mission Gardens,D4 East,2023-08-26
-CFS0015054,2023-08-26 15:42:01,Theft,4,TRUE,Gone on Arrival,-41.6,Fort Rouge Flats,D5 South,2023-08-26
+CFS0015054,2023-08-26 15:42:01,Theft,4,TRUE,Gone on Arrival,41.6,Fort Rouge Flats,D5 South,2023-08-26
 CFS0015055,2023-08-26 15:52:36,Disturbance,3,TRUE,Gone on Arrival,23.6,Regent Park,D4 East,2023-08-26
 CFS0015056,2023-08-26 16:15:38,Unknown Trouble,2,TRUE,Assisted,13.2,Point Douglas East,D3 North,2023-08-26
 CFS0015057,2023-08-26 16:25:48,Suspicious Person,3,TRUE,Advised,33.8,Sturgeon Creek,D2 West,2023-08-26
@@ -15196,7 +15196,7 @@ CFS0015194,2023-08-28 08:40:08,Missing Person,2,TRUE,Advised,11.5,St Aldric,D2 W
 CFS0015195,2023-08-28 08:59:13,Disturbance,3,TRUE,Report Taken,14.5,Portage Centre,D1 Downtown,2023-08-28
 CFS0015196,2023-08-28 09:08:18,Theft,4,FALSE,Phone Resolution,,Assiniboine Bend,D2 West,2023-08-28
 CFS0015197,2023-08-28 09:25:44,Noise,5,FALSE,Phone Resolution,,Linden Woods East,D5 South,2023-08-28
-CFS0015198,2023-08-28 10:13:19,Mental Health,2,TRUE,Report Taken,-22.1,Point Douglas East,D3 North,2023-08-28
+CFS0015198,2023-08-28 10:13:19,Mental Health,2,TRUE,Report Taken,22.1,Point Douglas East,D3 North,2023-08-28
 CFS0015199,2023-08-28 10:20:00,Disturbance,3,TRUE,Report Taken,23.8,Fort Rouge Flats,D5 South,2023-08-28
 CFS0015200,2023-08-28 10:48:30,Suspicious Person,3,TRUE,Report Taken,15.7,Inkster Gardens,D3 North,2023-08-28
 CFS0015201,2023-08-28 10:51:32,Theft,4,TRUE,Advised,58.5,Sturgeon Creek,D2 West,2023-08-28
@@ -15343,7 +15343,7 @@ CFS0015341,2023-08-30 18:31:52,Theft,4,FALSE,Phone Resolution,,Pembina Strip,D5 
 CFS0015342,2023-08-30 18:40:49,Traffic Complaint,4,FALSE,Phone Resolution,,Point Douglas East,D3 North,2023-08-30
 CFS0015343,2023-08-30 19:34:18,Unknown Trouble,2,TRUE,Arrest,4,Selkirk Mews,D3 North,2023-08-30
 CFS0015344,2023-08-30 19:59:36,Alarm,4,FALSE,Phone Resolution,,St Brenna,D3 North,2023-08-30
-CFS0015345,2023-08-30 20:06:55,Disturbance,3,TRUE,Gone on Arrival,-43.5,Point Douglas East,D3 North,2023-08-30
+CFS0015345,2023-08-30 20:06:55,Disturbance,3,TRUE,Gone on Arrival,43.5,Point Douglas East,D3 North,2023-08-30
 CFS0015346,2023-08-30 20:10:45,Weapons,1,TRUE,Report Taken,6.5,Pembina Strip,D5 South,2023-08-30
 CFS0015347,2023-08-30 20:12:21,Alarm,4,TRUE,Gone on Arrival,32.7,Portage Centre,D1 Downtown,2023-08-30
 CFS0015348,2023-08-30 20:13:05,Suspicious Person,3,TRUE,Advised,28.9,Exchange Quarter,D1 Downtown,2023-08-30
@@ -15565,7 +15565,7 @@ CFS0015563,2023-09-02 23:20:36,Noise,5,FALSE,Phone Resolution,,St Corbin,D4 East
 CFS0015564,2023-09-02 23:33:20,Theft,4,FALSE,Phone Resolution,,Transcona Village,D4 East,2023-09-02
 CFS0015565,2023-09-02 23:36:06,Alarm,4,TRUE,Report Taken,72.2,Inkster Gardens,D3 North,2023-09-02
 CFS0015566,2023-09-02 23:38:59,Disturbance,3,TRUE,Arrest,28.7,Fort Rouge Flats,D5 South,2023-09-02
-CFS0015567,2023-09-03 00:00:16,Disturbance,3,TRUE,Gone on Arrival,-35.7,Inkster Gardens,D3 North,2023-09-03
+CFS0015567,2023-09-03 00:00:16,Disturbance,3,TRUE,Gone on Arrival,35.7,Inkster Gardens,D3 North,2023-09-03
 CFS0015568,2023-09-03 00:24:00,Noise,5,FALSE,Phone Resolution,,Mission Gardens,D4 East,2023-09-03
 CFS0015569,2023-09-03 00:38:14,Theft,4,TRUE,Assisted,56.7,Richmond Lakes,D5 South,2023-09-03
 CFS0015570,2023-09-03 00:42:12,Mental Health,2,TRUE,Assisted,4.8,Regent Park,D4 East,2023-09-03
@@ -15581,7 +15581,7 @@ CFS0015579,2023-09-03 04:46:25,Suspicious Person,3,TRUE,Advised,40.3,Burrows Cen
 CFS0015580,2023-09-03 04:51:07,Traffic Complaint,4,TRUE,Advised,59,Exchange Quarter,D1 Downtown,2023-09-03
 CFS0015581,2023-09-03 05:04:59,Disturbance,3,TRUE,Report Taken,9,Inkster Gardens,D3 North,2023-09-03
 CFS0015582,2023-09-03 05:21:43,Theft,4,TRUE,Arrest,36.6,Linden Woods East,D5 South,2023-09-03
-CFS0015583,2023-09-03 05:54:23,Assault,1,TRUE,Gone on Arrival,-3.9,Richmond Lakes,D5 South,2023-09-03
+CFS0015583,2023-09-03 05:54:23,Assault,1,TRUE,Gone on Arrival,3.9,Richmond Lakes,D5 South,2023-09-03
 CFS0015584,2023-09-03 05:58:00,Noise,5,TRUE,Assisted,97.5,Elmwood South,D4 East,2023-09-03
 CFS0015585,2023-09-03 06:04:44,Mental Health,2,TRUE,Arrest,6.8,St Corbin,D4 East,2023-09-03
 CFS0015586,2023-09-03 06:53:55,Disturbance,3,TRUE,Advised,39.2,St Corbin,D4 East,2023-09-03
@@ -16264,7 +16264,7 @@ CFS0016262,2023-09-13 06:27:07,Weapons,1,TRUE,Gone on Arrival,8,Bridgwater Trail
 CFS0016263,2023-09-13 06:40:31,Mental Health,2,TRUE,Advised,6.4,Exchange Quarter,D1 Downtown,2023-09-13
 CFS0016264,2023-09-13 06:47:41,Disturbance,3,TRUE,Report Taken,27.7,Portage Centre,D1 Downtown,2023-09-13
 CFS0016265,2023-09-13 07:01:30,Unknown Trouble,2,TRUE,Assisted,2.3,Broadway West,D1 Downtown,2023-09-13
-CFS0016266,2023-09-13 07:04:00,Disturbance,3,TRUE,Advised,-44.4,St Corbin,D4 East,2023-09-13
+CFS0016266,2023-09-13 07:04:00,Disturbance,3,TRUE,Advised,44.4,St Corbin,D4 East,2023-09-13
 CFS0016267,2023-09-13 07:20:35,Disturbance,3,TRUE,Assisted,15.3,Broadway West,D1 Downtown,2023-09-13
 CFS0016268,2023-09-13 07:26:47,Disturbance,3,TRUE,Advised,12.4,Central Park North,D1 Downtown,2023-09-13
 CFS0016269,2023-09-13 07:54:22,Domestic,2,TRUE,Advised,3.5,Exchange Quarter,D1 Downtown,2023-09-13
@@ -16363,7 +16363,7 @@ CFS0016361,2023-09-14 11:01:24,Traffic Complaint,4,TRUE,Report Taken,57.1,Burrow
 CFS0016362,2023-09-14 12:00:41,Disturbance,3,TRUE,Gone on Arrival,33.9,Pembina Strip,D5 South,2023-09-14
 CFS0016363,2023-09-14 12:48:00,Noise,5,TRUE,Gone on Arrival,57.9,Point Douglas East,D3 North,2023-09-14
 CFS0016364,2023-09-14 12:59:00,Alarm,4,FALSE,Phone Resolution,,Broadway West,D1 Downtown,2023-09-14
-CFS0016365,2023-09-14 13:24:06,Alarm,4,TRUE,Assisted,-29.2,Point Douglas East,D3 North,2023-09-14
+CFS0016365,2023-09-14 13:24:06,Alarm,4,TRUE,Assisted,29.2,Point Douglas East,D3 North,2023-09-14
 CFS0016366,2023-09-14 13:27:20,Noise,5,FALSE,Phone Resolution,,Burrows Central,D3 North,2023-09-14
 CFS0016367,2023-09-14 14:16:11,Mental Health,2,TRUE,Gone on Arrival,2.4,Portage Centre,D1 Downtown,2023-09-14
 CFS0016368,2023-09-14 14:31:23,Unknown Trouble,2,TRUE,Advised,15.9,Transcona Village,D4 East,2023-09-14
@@ -16451,7 +16451,7 @@ CFS0016449,2023-09-15 14:46:39,Suspicious Person,3,TRUE,Assisted,30,Broadway Wes
 CFS0016450,2023-09-15 15:32:47,Mental Health,2,TRUE,Gone on Arrival,15.2,Luxton Ridge,D3 North,2023-09-15
 CFS0016451,2023-09-15 15:39:18,Disturbance,3,TRUE,Advised,44.4,Point Douglas East,D3 North,2023-09-15
 CFS0016452,2023-09-15 16:02:17,Weapons,1,TRUE,Assisted,9.6,Tuxford Heights,D2 West,2023-09-15
-CFS0016453,2023-09-15 16:18:54,Domestic,2,TRUE,Report Taken,-22.2,Richmond Lakes,D5 South,2023-09-15
+CFS0016453,2023-09-15 16:18:54,Domestic,2,TRUE,Report Taken,22.2,Richmond Lakes,D5 South,2023-09-15
 CFS0016454,2023-09-15 17:01:32,Weapons,1,FALSE,Phone Resolution,,Point Douglas East,D3 North,2023-09-15
 CFS0016455,2023-09-15 17:10:00,Domestic,2,TRUE,Report Taken,9.1,Point Douglas East,D3 North,2023-09-15
 CFS0016456,2023-09-15 17:17:07,Suspicious Person,3,TRUE,Gone on Arrival,17.2,Point Douglas East,D3 North,2023-09-15
@@ -17388,7 +17388,7 @@ CFS0017386,2023-09-29 10:28:01,Alarm,4,TRUE,Report Taken,60.1,Exchange Quarter,D
 CFS0017387,2023-09-29 11:06:36,Traffic Complaint,4,TRUE,Assisted,78.5,Sturgeon Creek,D2 West,2023-09-29
 CFS0017388,2023-09-29 11:30:05,Noise,5,TRUE,Report Taken,29.8,Exchange Quarter,D1 Downtown,2023-09-29
 CFS0017389,2023-09-29 11:52:38,Theft,4,TRUE,Advised,52.6,Burrows Central,D3 North,2023-09-29
-CFS0017390,2023-09-29 12:31:05,Disturbance,3,TRUE,Gone on Arrival,-32.7,Fort Rouge Flats,D5 South,2023-09-29
+CFS0017390,2023-09-29 12:31:05,Disturbance,3,TRUE,Gone on Arrival,32.7,Fort Rouge Flats,D5 South,2023-09-29
 CFS0017391,2023-09-29 12:32:41,Mental Health,2,FALSE,Phone Resolution,,Portage Centre,D1 Downtown,2023-09-29
 CFS0017392,2023-09-29 13:09:40,Missing Person,2,TRUE,Advised,10,Point Douglas East,D3 North,2023-09-29
 CFS0017393,2023-09-29 13:20:23,Theft,4,FALSE,Phone Resolution,,Broadway West,D1 Downtown,2023-09-29
@@ -17560,7 +17560,7 @@ CFS0017558,2023-10-02 00:05:57,Theft,4,TRUE,Arrest,23.1,Broadway West,D1 Downtow
 CFS0017559,2023-10-02 00:30:57,Disturbance,3,TRUE,Report Taken,12.7,Portage Centre,D1 Downtown,2023-10-02
 CFS0017560,2023-10-02 00:43:00,Unknown Trouble,2,TRUE,Arrest,10,Portage Centre,D1 Downtown,2023-10-02
 CFS0017561,2023-10-02 01:18:03,Disturbance,3,TRUE,Assisted,25.9,Inkster Gardens,D3 North,2023-10-02
-CFS0017562,2023-10-02 01:24:00,Disturbance,3,TRUE,Gone on Arrival,-71.2,St Aldric,D2 West,2023-10-02
+CFS0017562,2023-10-02 01:24:00,Disturbance,3,TRUE,Gone on Arrival,71.2,St Aldric,D2 West,2023-10-02
 CFS0017563,2023-10-02 01:59:20,Suspicious Person,3,TRUE,Advised,23.2,Pembina Strip,D5 South,2023-10-02
 CFS0017564,2023-10-02 02:21:16,Disturbance,3,TRUE,Advised,26.8,Inkster Gardens,D3 North,2023-10-02
 CFS0017565,2023-10-02 02:29:14,Suspicious Person,3,TRUE,Gone on Arrival,66.1,Elmwood South,D4 East,2023-10-02
@@ -17721,7 +17721,7 @@ CFS0017719,2023-10-04 11:18:40,Unknown Trouble,2,TRUE,Advised,9.2,Fort Rouge Fla
 CFS0017720,2023-10-04 11:23:00,Domestic,2,TRUE,Advised,15.7,Exchange Quarter,D1 Downtown,2023-10-04
 CFS0017721,2023-10-04 12:12:29,Alarm,4,TRUE,Arrest,78.2,Pembina Strip,D5 South,2023-10-04
 CFS0017722,2023-10-04 12:54:05,Traffic Complaint,4,TRUE,Report Taken,83.8,Elmwood South,D4 East,2023-10-04
-CFS0017723,2023-10-04 12:59:04,Domestic,2,TRUE,Advised,-4.3,Portage Centre,D1 Downtown,2023-10-04
+CFS0017723,2023-10-04 12:59:04,Domestic,2,TRUE,Advised,4.3,Portage Centre,D1 Downtown,2023-10-04
 CFS0017724,2023-10-04 12:59:40,Traffic Complaint,4,FALSE,Phone Resolution,,Broadway West,D1 Downtown,2023-10-04
 CFS0017725,2023-10-04 13:21:34,Disturbance,3,TRUE,Assisted,16.3,Mission Gardens,D4 East,2023-10-04
 CFS0017726,2023-10-04 13:30:00,Unknown Trouble,2,TRUE,Report Taken,12,St Aldric,D2 West,2023-10-04
@@ -17790,7 +17790,7 @@ CFS0017788,2023-10-05 15:15:48,Noise,5,FALSE,Phone Resolution,,Transcona Village
 CFS0017789,2023-10-05 15:17:06,Mental Health,2,TRUE,Report Taken,30.1,Exchange Quarter,D1 Downtown,2023-10-05
 CFS0017790,2023-10-05 15:55:12,Domestic,2,TRUE,Advised,8.4,Mission Gardens,D4 East,2023-10-05
 CFS0017791,2023-10-05 16:18:50,Suspicious Person,3,FALSE,Phone Resolution,,Broadway West,D1 Downtown,2023-10-05
-CFS0017792,2023-10-05 16:41:28,Theft,4,TRUE,Assisted,-28.9,Transcona Village,D4 East,2023-10-05
+CFS0017792,2023-10-05 16:41:28,Theft,4,TRUE,Assisted,28.9,Transcona Village,D4 East,2023-10-05
 CFS0017793,2023-10-05 16:50:45,Disturbance,3,TRUE,Assisted,49.5,Fort Rouge Flats,D5 South,2023-10-05
 CFS0017794,2023-10-05 17:01:07,Traffic Complaint,4,TRUE,Advised,26.8,Central Park North,D1 Downtown,2023-10-05
 CFS0017795,2023-10-05 17:09:44,Mental Health,2,TRUE,Report Taken,18.2,Luxton Ridge,D3 North,2023-10-05
@@ -18496,7 +18496,7 @@ CFS0018494,2023-10-16 10:06:42,Alarm,4,TRUE,Advised,96.2,Point Douglas East,D3 N
 CFS0018495,2023-10-16 10:25:29,Mental Health,2,TRUE,Arrest,6.3,Regent Park,D4 East,2023-10-16
 CFS0018496,2023-10-16 10:26:01,Noise,5,TRUE,Report Taken,116,Exchange Quarter,D1 Downtown,2023-10-16
 CFS0018497,2023-10-16 11:48:39,Disturbance,3,TRUE,Report Taken,10.2,Linden Woods East,D5 South,2023-10-16
-CFS0018498,2023-10-16 12:09:31,Unknown Trouble,2,TRUE,Arrest,-7.4,Mission Gardens,D4 East,2023-10-16
+CFS0018498,2023-10-16 12:09:31,Unknown Trouble,2,TRUE,Arrest,7.4,Mission Gardens,D4 East,2023-10-16
 CFS0018499,2023-10-16 13:47:41,Domestic,2,TRUE,Advised,6.2,Pembina Strip,D5 South,2023-10-16
 CFS0018500,2023-10-16 14:09:57,Disturbance,3,TRUE,Arrest,34.1,Point Douglas East,D3 North,2023-10-16
 CFS0018501,2023-10-16 14:57:24,Suspicious Person,3,TRUE,Gone on Arrival,15.8,Portage Centre,D1 Downtown,2023-10-16
@@ -19261,7 +19261,7 @@ CFS0019259,2023-10-28 19:43:05,Disturbance,3,TRUE,Gone on Arrival,50.3,St Aldric
 CFS0019260,2023-10-28 19:55:32,Suspicious Person,3,TRUE,Advised,53.8,Burrows Central,D3 North,2023-10-28
 CFS0019261,2023-10-28 19:59:11,Traffic Complaint,4,TRUE,Report Taken,58.7,St Corbin,D4 East,2023-10-28
 CFS0019262,2023-10-28 20:52:00,Mental Health,2,TRUE,Gone on Arrival,3.3,Broadway West,D1 Downtown,2023-10-28
-CFS0019263,2023-10-28 21:07:05,Disturbance,3,TRUE,Arrest,-36.3,Point Douglas East,D3 North,2023-10-28
+CFS0019263,2023-10-28 21:07:05,Disturbance,3,TRUE,Arrest,36.3,Point Douglas East,D3 North,2023-10-28
 CFS0019264,2023-10-28 21:37:30,Assault,1,TRUE,Report Taken,6.5,Broadway West,D1 Downtown,2023-10-28
 CFS0019265,2023-10-28 22:25:28,Disturbance,3,TRUE,Assisted,18.6,Burrows Central,D3 North,2023-10-28
 CFS0019266,2023-10-28 22:40:50,Traffic Complaint,4,FALSE,Phone Resolution,,Point Douglas East,D3 North,2023-10-28
@@ -19488,7 +19488,7 @@ CFS0019486,2023-11-01 18:32:07,Theft,4,TRUE,Advised,48.7,St Vital Park,D5 South,
 CFS0019487,2023-11-01 19:00:18,Disturbance,3,TRUE,Advised,18.9,Point Douglas East,D3 North,2023-11-01
 CFS0019488,2023-11-01 19:01:20,Missing Person,2,FALSE,Phone Resolution,,Point Douglas East,D3 North,2023-11-01
 CFS0019489,2023-11-01 19:10:12,Assault,1,TRUE,Advised,7.7,St Vital Park,D5 South,2023-11-01
-CFS0019490,2023-11-01 19:13:41,Unknown Trouble,2,TRUE,Report Taken,-7.4,St Corbin,D4 East,2023-11-01
+CFS0019490,2023-11-01 19:13:41,Unknown Trouble,2,TRUE,Report Taken,7.4,St Corbin,D4 East,2023-11-01
 CFS0019491,2023-11-01 19:21:08,Disturbance,3,TRUE,Assisted,33.4,St Vital Park,D5 South,2023-11-01
 CFS0019492,2023-11-01 19:54:30,Traffic Complaint,4,FALSE,Phone Resolution,,Exchange Quarter,D1 Downtown,2023-11-01
 CFS0019493,2023-11-01 20:11:08,Missing Person,2,TRUE,Report Taken,10.8,Portage Centre,D1 Downtown,2023-11-01
@@ -20720,7 +20720,7 @@ CFS0020718,2023-11-23 05:31:04,Theft,4,TRUE,Advised,39.7,St Corbin,D4 East,2023-
 CFS0020719,2023-11-23 05:34:00,Mental Health,2,TRUE,Advised,13,Portage Centre,D1 Downtown,2023-11-23
 CFS0020720,2023-11-23 05:50:30,Domestic,2,TRUE,Report Taken,18.1,Exchange Quarter,D1 Downtown,2023-11-23
 CFS0020721,2023-11-23 06:29:02,Theft,4,TRUE,Advised,76.1,Central Park North,D1 Downtown,2023-11-23
-CFS0020722,2023-11-23 06:41:25,Traffic Complaint,4,TRUE,Gone on Arrival,-34.4,Fort Rouge Flats,D5 South,2023-11-23
+CFS0020722,2023-11-23 06:41:25,Traffic Complaint,4,TRUE,Gone on Arrival,34.4,Fort Rouge Flats,D5 South,2023-11-23
 CFS0020723,2023-11-23 07:06:20,Disturbance,3,FALSE,Phone Resolution,,Elmwood South,D4 East,2023-11-23
 CFS0020724,2023-11-23 07:30:36,Missing Person,2,TRUE,Report Taken,9.2,Point Douglas East,D3 North,2023-11-23
 CFS0020725,2023-11-23 07:55:44,Alarm,4,TRUE,Report Taken,76.4,Elmwood South,D4 East,2023-11-23
@@ -21499,7 +21499,7 @@ CFS0021497,2023-12-07 03:10:51,Suspicious Person,3,TRUE,Advised,7.7,Exchange Qua
 CFS0021498,2023-12-07 03:14:47,Assault,1,TRUE,Report Taken,7.2,Pembina Strip,D5 South,2023-12-07
 CFS0021499,2023-12-07 03:32:12,Domestic,2,TRUE,Report Taken,6.7,Broadway West,D1 Downtown,2023-12-07
 CFS0021500,2023-12-07 04:02:38,Assault,1,TRUE,Advised,12.5,Waverley Heights,D5 South,2023-12-07
-CFS0021501,2023-12-07 04:13:51,Suspicious Person,3,TRUE,Gone on Arrival,-14.8,Portage Centre,D1 Downtown,2023-12-07
+CFS0021501,2023-12-07 04:13:51,Suspicious Person,3,TRUE,Gone on Arrival,14.8,Portage Centre,D1 Downtown,2023-12-07
 CFS0021502,2023-12-07 04:33:00,Traffic Complaint,4,FALSE,Phone Resolution,,Linden Woods East,D5 South,2023-12-07
 CFS0021503,2023-12-07 05:06:33,Mental Health,2,FALSE,Phone Resolution,,Selkirk Mews,D3 North,2023-12-07
 CFS0021504,2023-12-07 05:20:28,Unknown Trouble,2,TRUE,Advised,18,Exchange Quarter,D1 Downtown,2023-12-07
@@ -21959,7 +21959,7 @@ CFS0021957,2023-12-15 00:54:07,Disturbance,3,TRUE,Advised,15.8,Central Park Nort
 CFS0021958,2023-12-15 01:06:34,Traffic Complaint,4,TRUE,Assisted,44.8,Luxton Ridge,D3 North,2023-12-15
 CFS0021959,2023-12-15 01:11:09,Weapons,1,TRUE,Report Taken,7.1,Rail Yards,D1 Downtown,2023-12-15
 CFS0021960,2023-12-15 02:01:03,Missing Person,2,FALSE,Phone Resolution,,Fort Rouge Flats,D5 South,2023-12-15
-CFS0021961,2023-12-15 02:28:28,Missing Person,2,TRUE,Report Taken,-8.4,Selkirk Mews,D3 North,2023-12-15
+CFS0021961,2023-12-15 02:28:28,Missing Person,2,TRUE,Report Taken,8.4,Selkirk Mews,D3 North,2023-12-15
 CFS0021962,2023-12-15 02:28:36,Weapons,1,TRUE,Advised,12.6,Point Douglas East,D3 North,2023-12-15
 CFS0021963,2023-12-15 02:50:36,Disturbance,3,TRUE,Assisted,29.8,Elmwood South,D4 East,2023-12-15
 CFS0021964,2023-12-15 03:18:25,Disturbance,3,TRUE,Report Taken,19.8,Inkster Gardens,D3 North,2023-12-15
@@ -22368,7 +22368,7 @@ CFS0022366,2023-12-21 23:15:09,Domestic,2,TRUE,Advised,22.8,Central Park North,D
 CFS0022367,2023-12-21 23:33:52,Suspicious Person,3,TRUE,Report Taken,30.2,Westwood Flats,D2 West,2023-12-21
 CFS0022368,2023-12-21 23:50:38,Mental Health,2,TRUE,Assisted,8.7,Transcona Village,D4 East,2023-12-21
 CFS0022369,2023-12-22 00:16:19,Disturbance,3,TRUE,Advised,23,St Corbin,D4 East,2023-12-22
-CFS0022370,2023-12-22 01:20:52,Mental Health,2,TRUE,Advised,-15.1,Portage Centre,D1 Downtown,2023-12-22
+CFS0022370,2023-12-22 01:20:52,Mental Health,2,TRUE,Advised,15.1,Portage Centre,D1 Downtown,2023-12-22
 CFS0022371,2023-12-22 01:25:00,Assault,1,TRUE,Gone on Arrival,5.2,Exchange Quarter,D1 Downtown,2023-12-22
 CFS0022372,2023-12-22 01:29:00,Traffic Complaint,4,TRUE,Assisted,63.2,Mission Gardens,D4 East,2023-12-22
 CFS0022373,2023-12-22 01:32:06,Disturbance,3,TRUE,Arrest,33,Kildonan Shores,D4 East,2023-12-22
@@ -22902,7 +22902,7 @@ CFS0022900,2023-12-31 06:36:04,Alarm,4,TRUE,Report Taken,33.7,Elmwood South,D4 E
 CFS0022901,2023-12-31 06:40:38,Noise,5,TRUE,Assisted,52.2,Kirkfield Park,D2 West,2023-12-31
 CFS0022902,2023-12-31 07:06:10,Domestic,2,TRUE,Report Taken,26.2,Bridgwater Trails,D5 South,2023-12-31
 CFS0022903,2023-12-31 07:48:14,Assault,1,TRUE,Report Taken,16.2,Assiniboine Bend,D2 West,2023-12-31
-CFS0022904,2023-12-31 07:50:17,Missing Person,2,TRUE,Assisted,-4.3,Broadway West,D1 Downtown,2023-12-31
+CFS0022904,2023-12-31 07:50:17,Missing Person,2,TRUE,Assisted,4.3,Broadway West,D1 Downtown,2023-12-31
 CFS0022905,2023-12-31 07:56:30,Traffic Complaint,4,TRUE,Report Taken,71.8,Elmwood South,D4 East,2023-12-31
 CFS0022906,2023-12-31 08:06:03,Mental Health,2,TRUE,Advised,25.7,Inkster Gardens,D3 North,2023-12-31
 CFS0022907,2023-12-31 08:10:12,Traffic Complaint,4,FALSE,Phone Resolution,,Portage Centre,D1 Downtown,2023-12-31
@@ -24857,7 +24857,7 @@ CFS0024855,2024-02-03 21:49:49,Mental Health,2,TRUE,Report Taken,23.1,Broadway W
 CFS0024856,2024-02-03 21:50:21,Missing Person,2,TRUE,Assisted,12.1,Regent Park,D4 East,2024-02-03
 CFS0024857,2024-02-03 22:03:28,Suspicious Person,3,TRUE,Gone on Arrival,67.6,St Brenna,D3 North,2024-02-03
 CFS0024858,2024-02-03 22:20:57,Mental Health,2,TRUE,Assisted,6.3,Pembina Strip,D5 South,2024-02-03
-CFS0024859,2024-02-03 22:43:54,Theft,4,TRUE,Report Taken,-57.4,Burrows Central,D3 North,2024-02-03
+CFS0024859,2024-02-03 22:43:54,Theft,4,TRUE,Report Taken,57.4,Burrows Central,D3 North,2024-02-03
 CFS0024860,2024-02-03 23:21:48,Traffic Complaint,4,TRUE,Report Taken,56.7,Assiniboine Bend,D2 West,2024-02-03
 CFS0024861,2024-02-03 23:39:08,Assault,1,TRUE,Advised,11.1,Exchange Quarter,D1 Downtown,2024-02-03
 CFS0024862,2024-02-04 00:26:33,Suspicious Person,3,TRUE,Gone on Arrival,22.7,Elmwood South,D4 East,2024-02-04
@@ -25188,7 +25188,7 @@ CFS0025186,2024-02-10 03:04:46,Suspicious Person,3,TRUE,Advised,26.9,Broadway We
 CFS0025187,2024-02-10 03:27:55,Mental Health,2,TRUE,Advised,13.8,Inkster Gardens,D3 North,2024-02-10
 CFS0025188,2024-02-10 03:32:29,Domestic,2,TRUE,Report Taken,8.5,Point Douglas East,D3 North,2024-02-10
 CFS0025189,2024-02-10 03:39:08,Domestic,2,TRUE,Arrest,7.6,Mission Gardens,D4 East,2024-02-10
-CFS0025190,2024-02-10 04:08:23,Traffic Complaint,4,TRUE,Gone on Arrival,-199.3,Exchange Quarter,D1 Downtown,2024-02-10
+CFS0025190,2024-02-10 04:08:23,Traffic Complaint,4,TRUE,Gone on Arrival,199.3,Exchange Quarter,D1 Downtown,2024-02-10
 CFS0025191,2024-02-10 04:26:01,Theft,4,TRUE,Report Taken,54.5,Point Douglas East,D3 North,2024-02-10
 CFS0025192,2024-02-10 04:55:37,Weapons,1,FALSE,Phone Resolution,,Portage Centre,D1 Downtown,2024-02-10
 CFS0025193,2024-02-10 05:21:04,Noise,5,FALSE,Phone Resolution,,Exchange Quarter,D1 Downtown,2024-02-10
@@ -25263,7 +25263,7 @@ CFS0025261,2024-02-11 15:13:00,Disturbance,3,TRUE,Report Taken,11.7,Pembina Stri
 CFS0025262,2024-02-11 16:13:38,Weapons,1,TRUE,Gone on Arrival,6.5,Burrows Central,D3 North,2024-02-11
 CFS0025263,2024-02-11 16:15:00,Unknown Trouble,2,TRUE,Advised,5.1,Broadway West,D1 Downtown,2024-02-11
 CFS0025264,2024-02-11 16:22:56,Disturbance,3,TRUE,Advised,22.2,Kirkfield Park,D2 West,2024-02-11
-CFS0025265,2024-02-11 16:44:00,Alarm,4,TRUE,Advised,-70.2,Waverley Heights,D5 South,2024-02-11
+CFS0025265,2024-02-11 16:44:00,Alarm,4,TRUE,Advised,70.2,Waverley Heights,D5 South,2024-02-11
 CFS0025266,2024-02-11 17:38:52,Missing Person,2,TRUE,Advised,23.7,Exchange Quarter,D1 Downtown,2024-02-11
 CFS0025267,2024-02-11 18:59:09,Domestic,2,TRUE,Advised,21.8,Kirkfield Park,D2 West,2024-02-11
 CFS0025268,2024-02-11 19:26:25,Suspicious Person,3,TRUE,Advised,85.3,Elmwood South,D4 East,2024-02-11
@@ -25308,7 +25308,7 @@ CFS0025306,2024-02-12 13:49:07,Disturbance,3,TRUE,Gone on Arrival,13.1,Selkirk M
 CFS0025307,2024-02-12 14:20:23,Alarm,4,TRUE,Arrest,9.9,Inkster Gardens,D3 North,2024-02-12
 CFS0025308,2024-02-12 14:22:32,Disturbance,3,TRUE,Advised,16,Burrows Central,D3 North,2024-02-12
 CFS0025309,2024-02-12 15:27:20,Theft,4,TRUE,Report Taken,63.9,Linden Woods East,D5 South,2024-02-12
-CFS0025310,2024-02-12 15:49:29,Unknown Trouble,2,TRUE,Advised,-28.7,Rail Yards,D1 Downtown,2024-02-12
+CFS0025310,2024-02-12 15:49:29,Unknown Trouble,2,TRUE,Advised,28.7,Rail Yards,D1 Downtown,2024-02-12
 CFS0025311,2024-02-12 16:58:00,Alarm,4,TRUE,Advised,23.4,Pembina Strip,D5 South,2024-02-12
 CFS0025312,2024-02-12 17:03:05,Missing Person,2,TRUE,Assisted,10.6,Elmwood South,D4 East,2024-02-12
 CFS0025313,2024-02-12 17:08:00,Disturbance,3,FALSE,Phone Resolution,,Inkster Gardens,D3 North,2024-02-12
@@ -25367,7 +25367,7 @@ CFS0025365,2024-02-13 18:29:38,Domestic,2,TRUE,Advised,5.9,Fort Rouge Flats,D5 S
 CFS0025366,2024-02-13 18:32:56,Disturbance,3,TRUE,Report Taken,16.6,St Corbin,D4 East,2024-02-13
 CFS0025367,2024-02-13 18:42:08,Domestic,2,TRUE,Advised,13.5,St Vital Park,D5 South,2024-02-13
 CFS0025368,2024-02-13 18:55:13,Disturbance,3,FALSE,Phone Resolution,,Central Park North,D1 Downtown,2024-02-13
-CFS0025369,2024-02-13 18:59:58,Mental Health,2,TRUE,Advised,-7.5,Exchange Quarter,D1 Downtown,2024-02-13
+CFS0025369,2024-02-13 18:59:58,Mental Health,2,TRUE,Advised,7.5,Exchange Quarter,D1 Downtown,2024-02-13
 CFS0025370,2024-02-13 19:24:04,Alarm,4,TRUE,Report Taken,109,Assiniboine Bend,D2 West,2024-02-13
 CFS0025371,2024-02-13 19:54:31,Theft,4,TRUE,Assisted,24.7,Regent Park,D4 East,2024-02-13
 CFS0025372,2024-02-13 20:19:12,Theft,4,TRUE,Assisted,133.9,Fort Rouge Flats,D5 South,2024-02-13
@@ -25823,7 +25823,7 @@ CFS0025821,2024-02-21 20:54:15,Mental Health,2,TRUE,Gone on Arrival,24.6,Kildona
 CFS0025822,2024-02-21 21:44:00,Theft,4,TRUE,Gone on Arrival,26.6,Portage Centre,D1 Downtown,2024-02-21
 CFS0025823,2024-02-21 21:56:32,Missing Person,2,TRUE,Gone on Arrival,24.6,Burrows Central,D3 North,2024-02-21
 CFS0025824,2024-02-21 22:16:01,Disturbance,3,TRUE,Advised,25.2,St Brenna,D3 North,2024-02-21
-CFS0025825,2024-02-21 23:26:00,Theft,4,TRUE,Report Taken,-28.9,Richmond Lakes,D5 South,2024-02-21
+CFS0025825,2024-02-21 23:26:00,Theft,4,TRUE,Report Taken,28.9,Richmond Lakes,D5 South,2024-02-21
 CFS0025826,2024-02-21 23:56:30,Missing Person,2,TRUE,Report Taken,15.8,Elmwood South,D4 East,2024-02-21
 CFS0025827,2024-02-22 00:03:17,Traffic Complaint,4,TRUE,Arrest,51.6,Broadway West,D1 Downtown,2024-02-22
 CFS0025828,2024-02-22 00:57:32,Domestic,2,TRUE,Report Taken,12.8,Luxton Ridge,D3 North,2024-02-22
@@ -26026,7 +26026,7 @@ CFS0026024,2024-02-25 09:04:29,Theft,4,FALSE,Phone Resolution,,Burrows Central,D
 CFS0026025,2024-02-25 09:11:16,Suspicious Person,3,TRUE,Report Taken,15,Inkster Gardens,D3 North,2024-02-25
 CFS0026026,2024-02-25 09:28:00,Noise,5,TRUE,Report Taken,81,St Aldric,D2 West,2024-02-25
 CFS0026027,2024-02-25 10:51:00,Suspicious Person,3,TRUE,Assisted,19.1,Broadway West,D1 Downtown,2024-02-25
-CFS0026028,2024-02-25 11:07:33,Missing Person,2,TRUE,Assisted,-11.1,Inkster Gardens,D3 North,2024-02-25
+CFS0026028,2024-02-25 11:07:33,Missing Person,2,TRUE,Assisted,11.1,Inkster Gardens,D3 North,2024-02-25
 CFS0026029,2024-02-25 11:10:00,Suspicious Person,3,TRUE,Arrest,18.8,Portage Centre,D1 Downtown,2024-02-25
 CFS0026030,2024-02-25 11:12:10,Disturbance,3,TRUE,Assisted,26.3,Broadway West,D1 Downtown,2024-02-25
 CFS0026031,2024-02-25 11:14:10,Alarm,4,TRUE,Gone on Arrival,42.7,Point Douglas East,D3 North,2024-02-25
@@ -26270,7 +26270,7 @@ CFS0026268,2024-02-29 08:19:52,Noise,5,TRUE,Arrest,108.4,Sturgeon Creek,D2 West,
 CFS0026269,2024-02-29 08:26:00,Noise,5,TRUE,Report Taken,53.3,Portage Centre,D1 Downtown,2024-02-29
 CFS0026270,2024-02-29 08:52:29,Theft,4,TRUE,Advised,67.3,Linden Woods East,D5 South,2024-02-29
 CFS0026271,2024-02-29 09:09:00,Domestic,2,TRUE,Advised,3.9,Point Douglas East,D3 North,2024-02-29
-CFS0026272,2024-02-29 09:25:36,Assault,1,TRUE,Assisted,-6.4,Point Douglas East,D3 North,2024-02-29
+CFS0026272,2024-02-29 09:25:36,Assault,1,TRUE,Assisted,6.4,Point Douglas East,D3 North,2024-02-29
 CFS0026273,2024-02-29 09:51:44,Domestic,2,TRUE,Advised,24.5,Regent Park,D4 East,2024-02-29
 CFS0026274,2024-02-29 10:10:26,Unknown Trouble,2,TRUE,Advised,27.7,Fort Rouge Flats,D5 South,2024-02-29
 CFS0026275,2024-02-29 10:15:43,Unknown Trouble,2,FALSE,Phone Resolution,,Fort Rouge Flats,D5 South,2024-02-29
@@ -26433,7 +26433,7 @@ CFS0026431,2024-03-02 18:52:09,Disturbance,3,TRUE,Gone on Arrival,49.7,Point Dou
 CFS0026432,2024-03-02 19:06:29,Domestic,2,TRUE,Assisted,21.2,Portage Centre,D1 Downtown,2024-03-02
 CFS0026433,2024-03-02 19:07:01,Domestic,2,TRUE,Assisted,8.3,Mynarski North,D3 North,2024-03-02
 CFS0026434,2024-03-02 19:26:50,Domestic,2,TRUE,Report Taken,8.7,Point Douglas East,D3 North,2024-03-02
-CFS0026435,2024-03-02 19:34:56,Traffic Complaint,4,TRUE,Gone on Arrival,-39.4,Portage Centre,D1 Downtown,2024-03-02
+CFS0026435,2024-03-02 19:34:56,Traffic Complaint,4,TRUE,Gone on Arrival,39.4,Portage Centre,D1 Downtown,2024-03-02
 CFS0026436,2024-03-02 19:44:51,Domestic,2,TRUE,Assisted,8.7,Portage Centre,D1 Downtown,2024-03-02
 CFS0026437,2024-03-02 19:58:02,Theft,4,FALSE,Phone Resolution,,Westwood Flats,D2 West,2024-03-02
 CFS0026438,2024-03-02 20:09:52,Mental Health,2,TRUE,Gone on Arrival,11.8,Portage Centre,D1 Downtown,2024-03-02
@@ -26684,7 +26684,7 @@ CFS0026682,2024-03-07 01:42:21,Domestic,2,TRUE,Report Taken,38.2,Central Park No
 CFS0026683,2024-03-07 01:53:20,Alarm,4,FALSE,Phone Resolution,,St Vital Park,D5 South,2024-03-07
 CFS0026684,2024-03-07 02:50:39,Traffic Complaint,4,TRUE,Assisted,35.8,Fort Rouge Flats,D5 South,2024-03-07
 CFS0026685,2024-03-07 03:28:01,Mental Health,2,TRUE,Gone on Arrival,14.1,Luxton Ridge,D3 North,2024-03-07
-CFS0026686,2024-03-07 04:02:41,Unknown Trouble,2,TRUE,Arrest,-17.6,Mission Gardens,D4 East,2024-03-07
+CFS0026686,2024-03-07 04:02:41,Unknown Trouble,2,TRUE,Arrest,17.6,Mission Gardens,D4 East,2024-03-07
 CFS0026687,2024-03-07 05:58:06,Assault,1,TRUE,Arrest,5.4,Broadway West,D1 Downtown,2024-03-07
 CFS0026688,2024-03-07 06:07:34,Noise,5,FALSE,Phone Resolution,,Elmwood South,D4 East,2024-03-07
 CFS0026689,2024-03-07 06:19:31,Theft,4,TRUE,Report Taken,58.7,Fort Rouge Flats,D5 South,2024-03-07
@@ -26967,7 +26967,7 @@ CFS0026965,2024-03-12 11:55:13,Mental Health,2,TRUE,Advised,14.2,Transcona Villa
 CFS0026966,2024-03-12 11:55:24,Disturbance,3,TRUE,Gone on Arrival,43.2,St Brenna,D3 North,2024-03-12
 CFS0026967,2024-03-12 12:14:16,Disturbance,3,TRUE,Assisted,12.8,Mission Gardens,D4 East,2024-03-12
 CFS0026968,2024-03-12 12:43:08,Suspicious Person,3,TRUE,Advised,15.8,Portage Centre,D1 Downtown,2024-03-12
-CFS0026969,2024-03-12 13:53:10,Domestic,2,TRUE,Advised,-9.9,Pembina Strip,D5 South,2024-03-12
+CFS0026969,2024-03-12 13:53:10,Domestic,2,TRUE,Advised,9.9,Pembina Strip,D5 South,2024-03-12
 CFS0026970,2024-03-12 14:05:11,Disturbance,3,FALSE,Phone Resolution,,St Aldric,D2 West,2024-03-12
 CFS0026971,2024-03-12 14:12:00,Mental Health,2,TRUE,Advised,12.2,Burrows Central,D3 North,2024-03-12
 CFS0026972,2024-03-12 14:22:24,Alarm,4,TRUE,Report Taken,24,Broadway West,D1 Downtown,2024-03-12
@@ -27999,7 +27999,7 @@ CFS0027997,2024-03-28 17:57:35,Weapons,1,TRUE,Report Taken,5.8,Point Douglas Eas
 CFS0027998,2024-03-28 18:04:10,Suspicious Person,3,TRUE,Advised,38.1,Bridgwater Trails,D5 South,2024-03-28
 CFS0027999,2024-03-28 18:33:10,Domestic,2,TRUE,Report Taken,6.9,Broadway West,D1 Downtown,2024-03-28
 CFS0028000,2024-03-28 18:51:09,Disturbance,3,TRUE,Advised,16,Sturgeon Creek,D2 West,2024-03-28
-CFS0028001,2024-03-28 19:16:27,Missing Person,2,TRUE,Gone on Arrival,-7.2,Mission Gardens,D4 East,2024-03-28
+CFS0028001,2024-03-28 19:16:27,Missing Person,2,TRUE,Gone on Arrival,7.2,Mission Gardens,D4 East,2024-03-28
 CFS0028002,2024-03-28 20:08:12,Domestic,2,TRUE,Report Taken,10.9,Regent Park,D4 East,2024-03-28
 CFS0028003,2024-03-28 20:09:30,Mental Health,2,TRUE,Advised,5.9,St Aldric,D2 West,2024-03-28
 CFS0028004,2024-03-28 20:58:58,Traffic Complaint,4,TRUE,Advised,49.5,Point Douglas East,D3 North,2024-03-28
@@ -28660,7 +28660,7 @@ CFS0028658,2024-04-08 20:44:15,Disturbance,3,TRUE,Gone on Arrival,19.1,Portage C
 CFS0028659,2024-04-08 20:52:26,Domestic,2,TRUE,Advised,8.7,Inkster Gardens,D3 North,2024-04-08
 CFS0028660,2024-04-08 21:22:47,Mental Health,2,TRUE,Report Taken,28.2,Portage Centre,D1 Downtown,2024-04-08
 CFS0028661,2024-04-08 21:43:27,Suspicious Person,3,TRUE,Report Taken,23.5,Portage Centre,D1 Downtown,2024-04-08
-CFS0028662,2024-04-08 22:33:00,Theft,4,TRUE,Assisted,-40,Selkirk Mews,D3 North,2024-04-08
+CFS0028662,2024-04-08 22:33:00,Theft,4,TRUE,Assisted,40,Selkirk Mews,D3 North,2024-04-08
 CFS0028663,2024-04-08 22:33:32,Domestic,2,TRUE,Assisted,13.3,Fort Rouge Flats,D5 South,2024-04-08
 CFS0028664,2024-04-08 23:37:47,Domestic,2,TRUE,Assisted,9.7,St Vital Park,D5 South,2024-04-08
 CFS0028665,2024-04-08 23:48:13,Mental Health,2,TRUE,Assisted,17.2,St Corbin,D4 East,2024-04-08
@@ -28711,7 +28711,7 @@ CFS0028709,2024-04-09 16:10:00,Unknown Trouble,2,TRUE,Report Taken,11.6,Pembina 
 CFS0028710,2024-04-09 17:00:50,Theft,4,FALSE,Phone Resolution,,Mynarski North,D3 North,2024-04-09
 CFS0028711,2024-04-09 17:22:00,Domestic,2,FALSE,Phone Resolution,,Inkster Gardens,D3 North,2024-04-09
 CFS0028712,2024-04-09 17:26:00,Suspicious Person,3,TRUE,Gone on Arrival,64.2,St Vital Park,D5 South,2024-04-09
-CFS0028713,2024-04-09 17:47:09,Alarm,4,TRUE,Gone on Arrival,-40.7,Sturgeon Creek,D2 West,2024-04-09
+CFS0028713,2024-04-09 17:47:09,Alarm,4,TRUE,Gone on Arrival,40.7,Sturgeon Creek,D2 West,2024-04-09
 CFS0028714,2024-04-09 17:57:11,Domestic,2,TRUE,Report Taken,5.4,Regent Park,D4 East,2024-04-09
 CFS0028715,2024-04-09 18:21:06,Theft,4,TRUE,Advised,45.2,Exchange Quarter,D1 Downtown,2024-04-09
 CFS0028716,2024-04-09 18:28:25,Disturbance,3,TRUE,Report Taken,18.6,Assiniboine Bend,D2 West,2024-04-09
@@ -28739,7 +28739,7 @@ CFS0028737,2024-04-10 00:18:38,Disturbance,3,TRUE,Advised,28.8,Luxton Ridge,D3 N
 CFS0028738,2024-04-10 00:35:34,Suspicious Person,3,TRUE,Report Taken,25.2,Mission Gardens,D4 East,2024-04-10
 CFS0028739,2024-04-10 00:54:45,Traffic Complaint,4,TRUE,Arrest,24.7,St Corbin,D4 East,2024-04-10
 CFS0028740,2024-04-10 01:03:32,Mental Health,2,TRUE,Arrest,11.8,Portage Centre,D1 Downtown,2024-04-10
-CFS0028741,2024-04-10 01:04:09,Missing Person,2,TRUE,Report Taken,-8.4,Burrows Central,D3 North,2024-04-10
+CFS0028741,2024-04-10 01:04:09,Missing Person,2,TRUE,Report Taken,8.4,Burrows Central,D3 North,2024-04-10
 CFS0028742,2024-04-10 01:22:10,Suspicious Person,3,TRUE,Report Taken,15.4,St Vital Park,D5 South,2024-04-10
 CFS0028743,2024-04-10 01:34:27,Assault,1,TRUE,Assisted,10.9,Broadway West,D1 Downtown,2024-04-10
 CFS0028744,2024-04-10 03:01:00,Mental Health,2,TRUE,Advised,7.2,Exchange Quarter,D1 Downtown,2024-04-10
@@ -29184,7 +29184,7 @@ CFS0029182,2024-04-16 21:42:06,Missing Person,2,TRUE,Assisted,18.8,Point Douglas
 CFS0029183,2024-04-16 21:51:58,Traffic Complaint,4,TRUE,Report Taken,72,Mynarski North,D3 North,2024-04-16
 CFS0029184,2024-04-16 22:25:58,Mental Health,2,TRUE,Assisted,17.6,Burrows Central,D3 North,2024-04-16
 CFS0029185,2024-04-16 22:44:19,Assault,1,TRUE,Report Taken,5.5,Assiniboine Bend,D2 West,2024-04-16
-CFS0029186,2024-04-16 23:13:31,Disturbance,3,TRUE,Assisted,-23.6,Point Douglas East,D3 North,2024-04-16
+CFS0029186,2024-04-16 23:13:31,Disturbance,3,TRUE,Assisted,23.6,Point Douglas East,D3 North,2024-04-16
 CFS0029187,2024-04-16 23:29:57,Domestic,2,TRUE,Assisted,15.7,Luxton Ridge,D3 North,2024-04-16
 CFS0029188,2024-04-16 23:42:18,Domestic,2,TRUE,Advised,11.9,Exchange Quarter,D1 Downtown,2024-04-16
 CFS0029189,2024-04-16 23:57:49,Traffic Complaint,4,TRUE,Assisted,133,Richmond Lakes,D5 South,2024-04-16
@@ -29323,7 +29323,7 @@ CFS0029321,2024-04-19 03:00:56,Unknown Trouble,2,TRUE,Report Taken,5.9,Central P
 CFS0029322,2024-04-19 03:31:57,Domestic,2,TRUE,Assisted,23,Assiniboine Bend,D2 West,2024-04-19
 CFS0029323,2024-04-19 03:38:59,Domestic,2,TRUE,Report Taken,14.2,Point Douglas East,D3 North,2024-04-19
 CFS0029324,2024-04-19 03:50:36,Unknown Trouble,2,TRUE,Advised,6.7,St Aldric,D2 West,2024-04-19
-CFS0029325,2024-04-19 03:52:45,Domestic,2,TRUE,Report Taken,-22.4,Portage Centre,D1 Downtown,2024-04-19
+CFS0029325,2024-04-19 03:52:45,Domestic,2,TRUE,Report Taken,22.4,Portage Centre,D1 Downtown,2024-04-19
 CFS0029326,2024-04-19 04:09:13,Traffic Complaint,4,TRUE,Gone on Arrival,39.5,Bridgwater Trails,D5 South,2024-04-19
 CFS0029327,2024-04-19 05:37:11,Traffic Complaint,4,TRUE,Report Taken,98.6,Broadway West,D1 Downtown,2024-04-19
 CFS0029328,2024-04-19 05:48:27,Theft,4,TRUE,Assisted,29.5,Exchange Quarter,D1 Downtown,2024-04-19
@@ -29544,7 +29544,7 @@ CFS0029542,2024-04-22 16:44:00,Mental Health,2,TRUE,Arrest,12.6,Point Douglas Ea
 CFS0029543,2024-04-22 17:21:31,Domestic,2,TRUE,Advised,7.4,Mission Gardens,D4 East,2024-04-22
 CFS0029544,2024-04-22 17:36:41,Alarm,4,FALSE,Phone Resolution,,Portage Centre,D1 Downtown,2024-04-22
 CFS0029545,2024-04-22 17:45:24,Theft,4,TRUE,Advised,27.1,Luxton Ridge,D3 North,2024-04-22
-CFS0029546,2024-04-22 19:29:59,Unknown Trouble,2,TRUE,Report Taken,-5.7,Portage Centre,D1 Downtown,2024-04-22
+CFS0029546,2024-04-22 19:29:59,Unknown Trouble,2,TRUE,Report Taken,5.7,Portage Centre,D1 Downtown,2024-04-22
 CFS0029547,2024-04-22 20:21:29,Suspicious Person,3,TRUE,Advised,44.2,Richmond Lakes,D5 South,2024-04-22
 CFS0029548,2024-04-22 20:45:52,Unknown Trouble,2,TRUE,Gone on Arrival,2.9,Central Park North,D1 Downtown,2024-04-22
 CFS0029549,2024-04-22 20:49:00,Disturbance,3,TRUE,Gone on Arrival,14.3,Portage Centre,D1 Downtown,2024-04-22
@@ -29579,7 +29579,7 @@ CFS0029577,2024-04-23 05:17:26,Disturbance,3,TRUE,Arrest,13.3,Mynarski North,D3 
 CFS0029578,2024-04-23 05:17:00,Unknown Trouble,2,TRUE,Report Taken,8,Broadway West,D1 Downtown,2024-04-23
 CFS0029579,2024-04-23 05:36:41,Alarm,4,TRUE,Assisted,61.7,Point Douglas East,D3 North,2024-04-23
 CFS0029580,2024-04-23 05:48:37,Traffic Complaint,4,FALSE,Phone Resolution,,Westwood Flats,D2 West,2024-04-23
-CFS0029581,2024-04-23 06:30:06,Disturbance,3,TRUE,Advised,-43.9,Inkster Gardens,D3 North,2024-04-23
+CFS0029581,2024-04-23 06:30:06,Disturbance,3,TRUE,Advised,43.9,Inkster Gardens,D3 North,2024-04-23
 CFS0029582,2024-04-23 06:41:33,Suspicious Person,3,TRUE,Gone on Arrival,11,Exchange Quarter,D1 Downtown,2024-04-23
 CFS0029583,2024-04-23 07:21:16,Missing Person,2,FALSE,Phone Resolution,,Transcona Village,D4 East,2024-04-23
 CFS0029584,2024-04-23 07:29:32,Disturbance,3,TRUE,Gone on Arrival,28.6,Inkster Gardens,D3 North,2024-04-23
@@ -29616,7 +29616,7 @@ CFS0029614,2024-04-23 17:04:37,Disturbance,3,TRUE,Advised,32.2,Luxton Ridge,D3 N
 CFS0029615,2024-04-23 17:38:09,Traffic Complaint,4,TRUE,Advised,82.5,Assiniboine Bend,D2 West,2024-04-23
 CFS0029616,2024-04-23 17:45:00,Alarm,4,TRUE,Arrest,38.2,Burrows Central,D3 North,2024-04-23
 CFS0029617,2024-04-23 17:59:55,Unknown Trouble,2,TRUE,Report Taken,17.2,Portage Centre,D1 Downtown,2024-04-23
-CFS0029618,2024-04-23 18:24:29,Disturbance,3,TRUE,Gone on Arrival,-21.1,Inkster Gardens,D3 North,2024-04-23
+CFS0029618,2024-04-23 18:24:29,Disturbance,3,TRUE,Gone on Arrival,21.1,Inkster Gardens,D3 North,2024-04-23
 CFS0029619,2024-04-23 18:51:11,Assault,1,TRUE,Report Taken,9.2,Pembina Strip,D5 South,2024-04-23
 CFS0029620,2024-04-23 19:55:56,Suspicious Person,3,TRUE,Report Taken,25.2,Burrows Central,D3 North,2024-04-23
 CFS0029621,2024-04-23 20:15:33,Noise,5,FALSE,Phone Resolution,,Exchange Quarter,D1 Downtown,2024-04-23
@@ -30282,7 +30282,7 @@ CFS0030280,2024-05-03 12:56:29,Disturbance,3,TRUE,Gone on Arrival,22.4,Point Dou
 CFS0030281,2024-05-03 14:17:17,Noise,5,FALSE,Phone Resolution,,Elmwood South,D4 East,2024-05-03
 CFS0030282,2024-05-03 14:42:18,Unknown Trouble,2,TRUE,Assisted,17.6,Point Douglas East,D3 North,2024-05-03
 CFS0030283,2024-05-03 15:42:07,Assault,1,TRUE,Arrest,2.7,Central Park North,D1 Downtown,2024-05-03
-CFS0030284,2024-05-03 15:59:03,Traffic Complaint,4,TRUE,Gone on Arrival,-74.7,Exchange Quarter,D1 Downtown,2024-05-03
+CFS0030284,2024-05-03 15:59:03,Traffic Complaint,4,TRUE,Gone on Arrival,74.7,Exchange Quarter,D1 Downtown,2024-05-03
 CFS0030285,2024-05-03 16:08:15,Traffic Complaint,4,TRUE,Gone on Arrival,37,St Vital Park,D5 South,2024-05-03
 CFS0030286,2024-05-03 16:28:11,Mental Health,2,TRUE,Assisted,6.5,Broadway West,D1 Downtown,2024-05-03
 CFS0030287,2024-05-03 17:01:10,Noise,5,TRUE,Gone on Arrival,56.7,Pembina Strip,D5 South,2024-05-03
@@ -30526,7 +30526,7 @@ CFS0030524,2024-05-06 22:53:52,Disturbance,3,TRUE,Report Taken,59.3,Inkster Gard
 CFS0030525,2024-05-06 23:17:08,Alarm,4,TRUE,Advised,62.9,Mission Gardens,D4 East,2024-05-06
 CFS0030526,2024-05-07 00:06:46,Disturbance,3,TRUE,Advised,48.2,Inkster Gardens,D3 North,2024-05-07
 CFS0030527,2024-05-07 00:07:25,Unknown Trouble,2,FALSE,Phone Resolution,,Broadway West,D1 Downtown,2024-05-07
-CFS0030528,2024-05-07 00:11:18,Mental Health,2,TRUE,Report Taken,-19.3,Mynarski North,D3 North,2024-05-07
+CFS0030528,2024-05-07 00:11:18,Mental Health,2,TRUE,Report Taken,19.3,Mynarski North,D3 North,2024-05-07
 CFS0030529,2024-05-07 00:12:00,Alarm,4,TRUE,Arrest,82.8,Elmwood South,D4 East,2024-05-07
 CFS0030530,2024-05-07 00:44:26,Theft,4,TRUE,Gone on Arrival,20.4,Exchange Quarter,D1 Downtown,2024-05-07
 CFS0030531,2024-05-07 01:02:33,Mental Health,2,TRUE,Advised,6.9,Inkster Gardens,D3 North,2024-05-07
@@ -30587,7 +30587,7 @@ CFS0030585,2024-05-07 19:02:02,Noise,5,FALSE,Phone Resolution,,Luxton Ridge,D3 N
 CFS0030586,2024-05-07 19:03:38,Domestic,2,TRUE,Assisted,6.5,Kildonan Shores,D4 East,2024-05-07
 CFS0030587,2024-05-07 19:27:40,Domestic,2,TRUE,Report Taken,9.9,Elmwood South,D4 East,2024-05-07
 CFS0030588,2024-05-07 19:30:12,Missing Person,2,TRUE,Report Taken,20.7,Richmond Lakes,D5 South,2024-05-07
-CFS0030589,2024-05-07 19:38:25,Assault,1,TRUE,Assisted,-6.3,Rail Yards,D1 Downtown,2024-05-07
+CFS0030589,2024-05-07 19:38:25,Assault,1,TRUE,Assisted,6.3,Rail Yards,D1 Downtown,2024-05-07
 CFS0030590,2024-05-07 19:39:52,Assault,1,TRUE,Arrest,13.2,Mission Gardens,D4 East,2024-05-07
 CFS0030591,2024-05-07 19:59:00,Traffic Complaint,4,TRUE,Arrest,25.9,Burrows Central,D3 North,2024-05-07
 CFS0030592,2024-05-07 20:00:41,Disturbance,3,TRUE,Report Taken,42.1,Central Park North,D1 Downtown,2024-05-07
@@ -31481,7 +31481,7 @@ CFS0031479,2024-05-20 19:29:23,Domestic,2,TRUE,Report Taken,7.2,Exchange Quarter
 CFS0031480,2024-05-20 19:42:22,Theft,4,TRUE,Assisted,65.8,Linden Woods East,D5 South,2024-05-20
 CFS0031481,2024-05-20 19:52:37,Missing Person,2,TRUE,Report Taken,30.5,Elmwood South,D4 East,2024-05-20
 CFS0031482,2024-05-20 19:59:56,Domestic,2,FALSE,Phone Resolution,,Elmwood South,D4 East,2024-05-20
-CFS0031483,2024-05-20 20:13:32,Theft,4,TRUE,Arrest,-41.5,Inkster Gardens,D3 North,2024-05-20
+CFS0031483,2024-05-20 20:13:32,Theft,4,TRUE,Arrest,41.5,Inkster Gardens,D3 North,2024-05-20
 CFS0031484,2024-05-20 20:34:16,Unknown Trouble,2,TRUE,Advised,7.7,Portage Centre,D1 Downtown,2024-05-20
 CFS0031485,2024-05-20 21:37:31,Noise,5,TRUE,Report Taken,70,Tuxford Heights,D2 West,2024-05-20
 CFS0031486,2024-05-20 21:45:19,Traffic Complaint,4,TRUE,Advised,13.4,Regent Park,D4 East,2024-05-20
@@ -32739,7 +32739,7 @@ CFS0032737,2024-06-08 08:52:47,Disturbance,3,TRUE,Report Taken,28.8,Portage Cent
 CFS0032738,2024-06-08 09:09:33,Disturbance,3,TRUE,Assisted,51.6,Pembina Strip,D5 South,2024-06-08
 CFS0032739,2024-06-08 09:53:12,Traffic Complaint,4,FALSE,Phone Resolution,,Richmond Lakes,D5 South,2024-06-08
 CFS0032740,2024-06-08 10:25:05,Mental Health,2,TRUE,Advised,12.4,Mission Gardens,D4 East,2024-06-08
-CFS0032741,2024-06-08 11:23:05,Disturbance,3,TRUE,Advised,-20.8,St Vital Park,D5 South,2024-06-08
+CFS0032741,2024-06-08 11:23:05,Disturbance,3,TRUE,Advised,20.8,St Vital Park,D5 South,2024-06-08
 CFS0032742,2024-06-08 11:59:12,Unknown Trouble,2,FALSE,Phone Resolution,,Selkirk Mews,D3 North,2024-06-08
 CFS0032743,2024-06-08 12:55:04,Disturbance,3,TRUE,Advised,19.8,Central Park North,D1 Downtown,2024-06-08
 CFS0032744,2024-06-08 13:10:13,Disturbance,3,TRUE,Arrest,17.8,Point Douglas East,D3 North,2024-06-08
@@ -32936,7 +32936,7 @@ CFS0032934,2024-06-11 03:48:00,Alarm,4,TRUE,Advised,93,Assiniboine Bend,D2 West,
 CFS0032935,2024-06-11 04:25:08,Noise,5,FALSE,Phone Resolution,,Mynarski North,D3 North,2024-06-11
 CFS0032936,2024-06-11 04:53:58,Alarm,4,TRUE,Report Taken,35,Point Douglas East,D3 North,2024-06-11
 CFS0032937,2024-06-11 05:04:06,Disturbance,3,TRUE,Arrest,12.9,Inkster Gardens,D3 North,2024-06-11
-CFS0032938,2024-06-11 05:42:47,Assault,1,TRUE,Report Taken,-30.4,Central Park North,D1 Downtown,2024-06-11
+CFS0032938,2024-06-11 05:42:47,Assault,1,TRUE,Report Taken,30.4,Central Park North,D1 Downtown,2024-06-11
 CFS0032939,2024-06-11 06:22:56,Disturbance,3,TRUE,Assisted,15.7,Broadway West,D1 Downtown,2024-06-11
 CFS0032940,2024-06-11 06:25:32,Noise,5,TRUE,Arrest,100.6,Central Park North,D1 Downtown,2024-06-11
 CFS0032941,2024-06-11 06:38:23,Weapons,1,TRUE,Advised,11.7,St Vital Park,D5 South,2024-06-11
@@ -33251,7 +33251,7 @@ CFS0033249,2024-06-15 12:46:41,Disturbance,3,TRUE,Report Taken,82.2,Burrows Cent
 CFS0033250,2024-06-15 13:04:00,Noise,5,TRUE,Arrest,48.5,Transcona Village,D4 East,2024-06-15
 CFS0033251,2024-06-15 15:09:36,Suspicious Person,3,FALSE,Phone Resolution,,Burrows Central,D3 North,2024-06-15
 CFS0033252,2024-06-15 15:14:53,Disturbance,3,TRUE,Advised,36,Sturgeon Creek,D2 West,2024-06-15
-CFS0033253,2024-06-15 15:19:06,Traffic Complaint,4,TRUE,Advised,-31.1,Rail Yards,D1 Downtown,2024-06-15
+CFS0033253,2024-06-15 15:19:06,Traffic Complaint,4,TRUE,Advised,31.1,Rail Yards,D1 Downtown,2024-06-15
 CFS0033254,2024-06-15 15:23:21,Weapons,1,TRUE,Advised,11.5,Kirkfield Park,D2 West,2024-06-15
 CFS0033255,2024-06-15 15:33:10,Disturbance,3,TRUE,Report Taken,49,Richmond Lakes,D5 South,2024-06-15
 CFS0033256,2024-06-15 15:53:17,Disturbance,3,TRUE,Arrest,86,Inkster Gardens,D3 North,2024-06-15
@@ -33682,7 +33682,7 @@ CFS0033680,2024-06-21 20:31:04,Traffic Complaint,4,FALSE,Phone Resolution,,Porta
 CFS0033681,2024-06-21 20:45:19,Alarm,4,TRUE,Report Taken,22.8,Burrows Central,D3 North,2024-06-21
 CFS0033682,2024-06-21 21:50:12,Traffic Complaint,4,TRUE,Advised,66.1,Fort Rouge Flats,D5 South,2024-06-21
 CFS0033683,2024-06-21 22:37:03,Alarm,4,TRUE,Advised,61.6,Broadway West,D1 Downtown,2024-06-21
-CFS0033684,2024-06-21 22:49:39,Traffic Complaint,4,TRUE,Advised,-32.6,Pembina Strip,D5 South,2024-06-21
+CFS0033684,2024-06-21 22:49:39,Traffic Complaint,4,TRUE,Advised,32.6,Pembina Strip,D5 South,2024-06-21
 CFS0033685,2024-06-21 23:02:14,Assault,1,TRUE,Arrest,8.8,Central Park North,D1 Downtown,2024-06-21
 CFS0033686,2024-06-21 23:18:21,Assault,1,TRUE,Advised,2.9,Point Douglas East,D3 North,2024-06-21
 CFS0033687,2024-06-21 23:49:59,Alarm,4,TRUE,Report Taken,74,Elmwood South,D4 East,2024-06-21
@@ -34105,7 +34105,7 @@ CFS0034103,2024-06-27 22:47:17,Missing Person,2,TRUE,Gone on Arrival,7.5,St Aldr
 CFS0034104,2024-06-27 22:49:32,Theft,4,FALSE,Phone Resolution,,Pembina Strip,D5 South,2024-06-27
 CFS0034105,2024-06-28 00:37:02,Traffic Complaint,4,TRUE,Advised,59.6,Inkster Gardens,D3 North,2024-06-28
 CFS0034106,2024-06-28 01:08:00,Domestic,2,TRUE,Report Taken,6.3,Selkirk Mews,D3 North,2024-06-28
-CFS0034107,2024-06-28 01:47:48,Missing Person,2,TRUE,Advised,-17.9,Exchange Quarter,D1 Downtown,2024-06-28
+CFS0034107,2024-06-28 01:47:48,Missing Person,2,TRUE,Advised,17.9,Exchange Quarter,D1 Downtown,2024-06-28
 CFS0034108,2024-06-28 02:55:36,Traffic Complaint,4,TRUE,Report Taken,72.8,St Vital Park,D5 South,2024-06-28
 CFS0034109,2024-06-28 03:14:27,Disturbance,3,TRUE,Report Taken,81.6,Pembina Strip,D5 South,2024-06-28
 CFS0034110,2024-06-28 03:24:41,Noise,5,TRUE,Advised,190,Mission Gardens,D4 East,2024-06-28
@@ -34379,7 +34379,7 @@ CFS0034377,2024-07-01 22:22:53,Mental Health,2,TRUE,Arrest,4.8,Selkirk Mews,D3 N
 CFS0034378,2024-07-01 22:29:01,Noise,5,TRUE,Report Taken,74.8,Exchange Quarter,D1 Downtown,2024-07-01
 CFS0034379,2024-07-01 22:36:52,Unknown Trouble,2,TRUE,Gone on Arrival,12.8,Inkster Gardens,D3 North,2024-07-01
 CFS0034380,2024-07-01 22:38:00,Disturbance,3,TRUE,Assisted,13.3,Assiniboine Bend,D2 West,2024-07-01
-CFS0034381,2024-07-01 23:16:00,Domestic,2,TRUE,Advised,-21.4,Broadway West,D1 Downtown,2024-07-01
+CFS0034381,2024-07-01 23:16:00,Domestic,2,TRUE,Advised,21.4,Broadway West,D1 Downtown,2024-07-01
 CFS0034382,2024-07-01 23:23:31,Weapons,1,TRUE,Assisted,15.3,Kildonan Shores,D4 East,2024-07-01
 CFS0034383,2024-07-01 23:51:34,Domestic,2,TRUE,Advised,6.8,St Aldric,D2 West,2024-07-01
 CFS0034384,2024-07-02 00:17:59,Alarm,4,FALSE,Phone Resolution,,Point Douglas East,D3 North,2024-07-02
@@ -35191,7 +35191,7 @@ CFS0035189,2024-07-13 13:44:48,Disturbance,3,TRUE,Advised,46.1,Point Douglas Eas
 CFS0035190,2024-07-13 13:49:26,Traffic Complaint,4,FALSE,Phone Resolution,,Exchange Quarter,D1 Downtown,2024-07-13
 CFS0035191,2024-07-13 14:06:58,Suspicious Person,3,TRUE,Advised,18,St Vital Park,D5 South,2024-07-13
 CFS0035192,2024-07-13 14:24:00,Mental Health,2,TRUE,Assisted,20.3,Exchange Quarter,D1 Downtown,2024-07-13
-CFS0035193,2024-07-13 14:36:00,Unknown Trouble,2,TRUE,Advised,-43.4,Pembina Strip,D5 South,2024-07-13
+CFS0035193,2024-07-13 14:36:00,Unknown Trouble,2,TRUE,Advised,43.4,Pembina Strip,D5 South,2024-07-13
 CFS0035194,2024-07-13 14:57:16,Assault,1,TRUE,Advised,7.8,Central Park North,D1 Downtown,2024-07-13
 CFS0035195,2024-07-13 14:58:45,Mental Health,2,TRUE,Advised,5.8,Point Douglas East,D3 North,2024-07-13
 CFS0035196,2024-07-13 15:22:24,Theft,4,TRUE,Gone on Arrival,27.2,Exchange Quarter,D1 Downtown,2024-07-13
@@ -35556,7 +35556,7 @@ CFS0035554,2024-07-18 15:12:33,Weapons,1,FALSE,Phone Resolution,,Broadway West,D
 CFS0035555,2024-07-18 15:15:07,Disturbance,3,TRUE,Arrest,27.7,Sturgeon Creek,D2 West,2024-07-18
 CFS0035556,2024-07-18 15:17:00,Mental Health,2,TRUE,Advised,19.3,Pembina Strip,D5 South,2024-07-18
 CFS0035557,2024-07-18 15:24:27,Unknown Trouble,2,TRUE,Assisted,6.7,St Vital Park,D5 South,2024-07-18
-CFS0035558,2024-07-18 15:52:00,Suspicious Person,3,TRUE,Report Taken,-28.3,Exchange Quarter,D1 Downtown,2024-07-18
+CFS0035558,2024-07-18 15:52:00,Suspicious Person,3,TRUE,Report Taken,28.3,Exchange Quarter,D1 Downtown,2024-07-18
 CFS0035559,2024-07-18 16:27:50,Domestic,2,TRUE,Arrest,25.2,Inkster Gardens,D3 North,2024-07-18
 CFS0035560,2024-07-18 16:40:00,Unknown Trouble,2,TRUE,Assisted,3.3,Portage Centre,D1 Downtown,2024-07-18
 CFS0035561,2024-07-18 16:45:33,Disturbance,3,FALSE,Phone Resolution,,Luxton Ridge,D3 North,2024-07-18
@@ -35935,7 +35935,7 @@ CFS0035933,2024-07-24 05:47:15,Assault,1,TRUE,Advised,11.6,Broadway West,D1 Down
 CFS0035934,2024-07-24 05:52:20,Disturbance,3,TRUE,Assisted,6.8,Inkster Gardens,D3 North,2024-07-24
 CFS0035935,2024-07-24 06:36:00,Noise,5,TRUE,Assisted,114.3,Point Douglas East,D3 North,2024-07-24
 CFS0035936,2024-07-24 07:41:00,Alarm,4,TRUE,Report Taken,104,Portage Centre,D1 Downtown,2024-07-24
-CFS0035937,2024-07-24 07:55:17,Unknown Trouble,2,TRUE,Advised,-33.2,Luxton Ridge,D3 North,2024-07-24
+CFS0035937,2024-07-24 07:55:17,Unknown Trouble,2,TRUE,Advised,33.2,Luxton Ridge,D3 North,2024-07-24
 CFS0035938,2024-07-24 08:17:43,Suspicious Person,3,FALSE,Phone Resolution,,Central Park North,D1 Downtown,2024-07-24
 CFS0035939,2024-07-24 08:23:17,Noise,5,FALSE,Phone Resolution,,Inkster Gardens,D3 North,2024-07-24
 CFS0035940,2024-07-24 08:28:37,Disturbance,3,TRUE,Report Taken,34.6,Richmond Lakes,D5 South,2024-07-24
@@ -36659,7 +36659,7 @@ CFS0036657,2024-08-03 03:56:32,Domestic,2,TRUE,Report Taken,12.2,Burrows Central
 CFS0036658,2024-08-03 03:57:50,Suspicious Person,3,TRUE,Advised,8.8,Portage Centre,D1 Downtown,2024-08-03
 CFS0036659,2024-08-03 04:11:41,Missing Person,2,TRUE,Report Taken,16.2,Exchange Quarter,D1 Downtown,2024-08-03
 CFS0036660,2024-08-03 04:27:43,Theft,4,TRUE,Report Taken,46.1,Richmond Lakes,D5 South,2024-08-03
-CFS0036661,2024-08-03 04:30:31,Noise,5,TRUE,Advised,-57.7,Burrows Central,D3 North,2024-08-03
+CFS0036661,2024-08-03 04:30:31,Noise,5,TRUE,Advised,57.7,Burrows Central,D3 North,2024-08-03
 CFS0036662,2024-08-03 04:54:50,Domestic,2,TRUE,Gone on Arrival,14.6,Fort Rouge Flats,D5 South,2024-08-03
 CFS0036663,2024-08-03 05:09:35,Domestic,2,FALSE,Phone Resolution,,Exchange Quarter,D1 Downtown,2024-08-03
 CFS0036664,2024-08-03 05:29:28,Mental Health,2,TRUE,Arrest,3.5,Elmwood South,D4 East,2024-08-03
@@ -36907,7 +36907,7 @@ CFS0036905,2024-08-06 19:29:52,Disturbance,3,TRUE,Assisted,24.1,Portage Centre,D
 CFS0036906,2024-08-06 20:08:48,Disturbance,3,TRUE,Report Taken,24.8,Portage Centre,D1 Downtown,2024-08-06
 CFS0036907,2024-08-06 20:26:53,Assault,1,TRUE,Advised,4.9,Mynarski North,D3 North,2024-08-06
 CFS0036908,2024-08-06 20:35:22,Disturbance,3,TRUE,Report Taken,30.9,St Aldric,D2 West,2024-08-06
-CFS0036909,2024-08-06 20:38:44,Assault,1,TRUE,Report Taken,-8.2,Burrows Central,D3 North,2024-08-06
+CFS0036909,2024-08-06 20:38:44,Assault,1,TRUE,Report Taken,8.2,Burrows Central,D3 North,2024-08-06
 CFS0036910,2024-08-06 21:23:01,Disturbance,3,TRUE,Advised,38.8,Tuxford Heights,D2 West,2024-08-06
 CFS0036911,2024-08-06 22:11:41,Unknown Trouble,2,TRUE,Advised,8.6,Point Douglas East,D3 North,2024-08-06
 CFS0036912,2024-08-06 22:57:21,Domestic,2,TRUE,Advised,5.4,Fort Rouge Flats,D5 South,2024-08-06
@@ -36993,7 +36993,7 @@ CFS0036991,2024-08-08 01:27:38,Theft,4,FALSE,Phone Resolution,,Portage Centre,D1
 CFS0036992,2024-08-08 01:29:42,Disturbance,3,TRUE,Assisted,23,St Vital Park,D5 South,2024-08-08
 CFS0036993,2024-08-08 02:06:49,Noise,5,FALSE,Phone Resolution,,Point Douglas East,D3 North,2024-08-08
 CFS0036994,2024-08-08 02:58:22,Disturbance,3,TRUE,Report Taken,9.4,Fort Rouge Flats,D5 South,2024-08-08
-CFS0036995,2024-08-08 02:58:00,Noise,5,TRUE,Report Taken,-151,Pembina Strip,D5 South,2024-08-08
+CFS0036995,2024-08-08 02:58:00,Noise,5,TRUE,Report Taken,151,Pembina Strip,D5 South,2024-08-08
 CFS0036996,2024-08-08 03:17:30,Mental Health,2,TRUE,Report Taken,11.1,Waverley Heights,D5 South,2024-08-08
 CFS0036997,2024-08-08 03:24:14,Domestic,2,TRUE,Report Taken,13.7,Portage Centre,D1 Downtown,2024-08-08
 CFS0036998,2024-08-08 03:42:26,Theft,4,FALSE,Phone Resolution,,Burrows Central,D3 North,2024-08-08
@@ -37248,7 +37248,7 @@ CFS0037246,2024-08-11 02:48:00,Domestic,2,TRUE,Advised,23.5,Broadway West,D1 Dow
 CFS0037247,2024-08-11 02:54:58,Traffic Complaint,4,TRUE,Assisted,20.4,Exchange Quarter,D1 Downtown,2024-08-11
 CFS0037248,2024-08-11 03:24:23,Disturbance,3,TRUE,Advised,33.9,Portage Centre,D1 Downtown,2024-08-11
 CFS0037249,2024-08-11 03:33:09,Theft,4,TRUE,Arrest,54.6,St Aldric,D2 West,2024-08-11
-CFS0037250,2024-08-11 03:45:13,Unknown Trouble,2,TRUE,Report Taken,-10.3,Broadway West,D1 Downtown,2024-08-11
+CFS0037250,2024-08-11 03:45:13,Unknown Trouble,2,TRUE,Report Taken,10.3,Broadway West,D1 Downtown,2024-08-11
 CFS0037251,2024-08-11 03:59:38,Suspicious Person,3,TRUE,Report Taken,13.8,Portage Centre,D1 Downtown,2024-08-11
 CFS0037252,2024-08-11 04:09:52,Mental Health,2,TRUE,Arrest,10,Broadway West,D1 Downtown,2024-08-11
 CFS0037253,2024-08-11 04:20:56,Noise,5,TRUE,Gone on Arrival,92.9,Fort Rouge Flats,D5 South,2024-08-11
@@ -37321,7 +37321,7 @@ CFS0037319,2024-08-12 03:22:52,Theft,4,TRUE,Report Taken,36.4,Point Douglas East
 CFS0037320,2024-08-12 03:30:41,Disturbance,3,TRUE,Report Taken,36.1,Point Douglas East,D3 North,2024-08-12
 CFS0037321,2024-08-12 04:03:43,Alarm,4,FALSE,Phone Resolution,,Burrows Central,D3 North,2024-08-12
 CFS0037322,2024-08-12 04:36:44,Disturbance,3,TRUE,Advised,26,Burrows Central,D3 North,2024-08-12
-CFS0037323,2024-08-12 04:40:08,Theft,4,TRUE,Advised,-21.3,Portage Centre,D1 Downtown,2024-08-12
+CFS0037323,2024-08-12 04:40:08,Theft,4,TRUE,Advised,21.3,Portage Centre,D1 Downtown,2024-08-12
 CFS0037324,2024-08-12 05:04:47,Unknown Trouble,2,TRUE,Gone on Arrival,10.7,Transcona Village,D4 East,2024-08-12
 CFS0037325,2024-08-12 05:19:00,Assault,1,TRUE,Arrest,10,Broadway West,D1 Downtown,2024-08-12
 CFS0037326,2024-08-12 06:04:02,Weapons,1,FALSE,Phone Resolution,,Mission Gardens,D4 East,2024-08-12
@@ -37628,7 +37628,7 @@ CFS0037626,2024-08-16 04:58:09,Noise,5,TRUE,Report Taken,88.5,Portage Centre,D1 
 CFS0037627,2024-08-16 04:58:56,Disturbance,3,TRUE,Advised,15.4,Broadway West,D1 Downtown,2024-08-16
 CFS0037628,2024-08-16 05:12:05,Missing Person,2,TRUE,Advised,5.3,Exchange Quarter,D1 Downtown,2024-08-16
 CFS0037629,2024-08-16 05:22:06,Missing Person,2,TRUE,Report Taken,1608.7,St Brenna,D3 North,2024-08-16
-CFS0037630,2024-08-16 05:38:42,Suspicious Person,3,TRUE,Assisted,-79.3,Westwood Flats,D2 West,2024-08-16
+CFS0037630,2024-08-16 05:38:42,Suspicious Person,3,TRUE,Assisted,79.3,Westwood Flats,D2 West,2024-08-16
 CFS0037631,2024-08-16 06:02:10,Traffic Complaint,4,TRUE,Gone on Arrival,63,Pembina Strip,D5 South,2024-08-16
 CFS0037632,2024-08-16 06:23:00,Theft,4,TRUE,Advised,98.5,Elmwood South,D4 East,2024-08-16
 CFS0037633,2024-08-16 06:45:00,Unknown Trouble,2,FALSE,Phone Resolution,,Point Douglas East,D3 North,2024-08-16
@@ -37667,7 +37667,7 @@ CFS0037665,2024-08-16 16:54:29,Noise,5,TRUE,Advised,35.8,Exchange Quarter,D1 Dow
 CFS0037666,2024-08-16 17:18:21,Missing Person,2,TRUE,Arrest,22,Point Douglas East,D3 North,2024-08-16
 CFS0037667,2024-08-16 17:20:57,Mental Health,2,TRUE,Report Taken,7.8,Portage Centre,D1 Downtown,2024-08-16
 CFS0037668,2024-08-16 18:30:16,Mental Health,2,TRUE,Assisted,18.5,Kildonan Shores,D4 East,2024-08-16
-CFS0037669,2024-08-16 18:35:55,Weapons,1,TRUE,Arrest,-5.8,Exchange Quarter,D1 Downtown,2024-08-16
+CFS0037669,2024-08-16 18:35:55,Weapons,1,TRUE,Arrest,5.8,Exchange Quarter,D1 Downtown,2024-08-16
 CFS0037670,2024-08-16 18:47:56,Alarm,4,TRUE,Advised,28.1,Inkster Gardens,D3 North,2024-08-16
 CFS0037671,2024-08-16 20:01:49,Disturbance,3,TRUE,Advised,36.8,Sturgeon Creek,D2 West,2024-08-16
 CFS0037672,2024-08-16 20:26:49,Missing Person,2,FALSE,Phone Resolution,,Portage Centre,D1 Downtown,2024-08-16
@@ -37817,7 +37817,7 @@ CFS0037815,2024-08-18 13:51:50,Suspicious Person,3,TRUE,Advised,37.3,Westwood Fl
 CFS0037816,2024-08-18 14:35:21,Mental Health,2,TRUE,Advised,5.2,Luxton Ridge,D3 North,2024-08-18
 CFS0037817,2024-08-18 15:10:37,Mental Health,2,TRUE,Report Taken,15.4,Broadway West,D1 Downtown,2024-08-18
 CFS0037818,2024-08-18 15:52:35,Suspicious Person,3,TRUE,Advised,15.4,Luxton Ridge,D3 North,2024-08-18
-CFS0037819,2024-08-18 16:10:00,Mental Health,2,TRUE,Assisted,-8.5,Exchange Quarter,D1 Downtown,2024-08-18
+CFS0037819,2024-08-18 16:10:00,Mental Health,2,TRUE,Assisted,8.5,Exchange Quarter,D1 Downtown,2024-08-18
 CFS0037820,2024-08-18 16:38:17,Suspicious Person,3,TRUE,Report Taken,20.2,Burrows Central,D3 North,2024-08-18
 CFS0037821,2024-08-18 17:31:00,Unknown Trouble,2,TRUE,Report Taken,10.6,Linden Woods East,D5 South,2024-08-18
 CFS0037822,2024-08-18 17:37:47,Unknown Trouble,2,TRUE,Arrest,44.1,St Corbin,D4 East,2024-08-18
@@ -38229,7 +38229,7 @@ CFS0038227,2024-08-24 20:55:38,Disturbance,3,TRUE,Advised,17.6,Tuxford Heights,D
 CFS0038228,2024-08-24 21:23:50,Missing Person,2,TRUE,Assisted,11.3,Burrows Central,D3 North,2024-08-24
 CFS0038229,2024-08-24 21:31:05,Mental Health,2,TRUE,Report Taken,17.6,Broadway West,D1 Downtown,2024-08-24
 CFS0038230,2024-08-24 21:34:53,Alarm,4,TRUE,Report Taken,60.3,Burrows Central,D3 North,2024-08-24
-CFS0038231,2024-08-24 23:01:56,Theft,4,TRUE,Advised,-78.4,Exchange Quarter,D1 Downtown,2024-08-24
+CFS0038231,2024-08-24 23:01:56,Theft,4,TRUE,Advised,78.4,Exchange Quarter,D1 Downtown,2024-08-24
 CFS0038232,2024-08-24 23:55:37,Theft,4,TRUE,Arrest,21.7,Portage Centre,D1 Downtown,2024-08-24
 CFS0038233,2024-08-25 00:07:22,Suspicious Person,3,TRUE,Assisted,4.3,Point Douglas East,D3 North,2024-08-25
 CFS0038234,2024-08-25 00:41:52,Alarm,4,TRUE,Arrest,23,Selkirk Mews,D3 North,2024-08-25
@@ -38545,7 +38545,7 @@ CFS0038543,2024-08-29 21:04:49,Suspicious Person,3,TRUE,Report Taken,9.7,Westwoo
 CFS0038544,2024-08-29 21:09:41,Noise,5,TRUE,Report Taken,86.7,Portage Centre,D1 Downtown,2024-08-29
 CFS0038545,2024-08-29 21:11:59,Domestic,2,TRUE,Arrest,7.2,Transcona Village,D4 East,2024-08-29
 CFS0038546,2024-08-29 21:54:20,Noise,5,FALSE,Phone Resolution,,Point Douglas East,D3 North,2024-08-29
-CFS0038547,2024-08-29 22:21:33,Domestic,2,TRUE,Arrest,-15.5,Exchange Quarter,D1 Downtown,2024-08-29
+CFS0038547,2024-08-29 22:21:33,Domestic,2,TRUE,Arrest,15.5,Exchange Quarter,D1 Downtown,2024-08-29
 CFS0038548,2024-08-29 22:27:20,Domestic,2,TRUE,Assisted,20.3,Central Park North,D1 Downtown,2024-08-29
 CFS0038549,2024-08-29 22:51:27,Traffic Complaint,4,TRUE,Advised,38,Portage Centre,D1 Downtown,2024-08-29
 CFS0038550,2024-08-29 22:56:51,Suspicious Person,3,TRUE,Report Taken,24.5,Luxton Ridge,D3 North,2024-08-29
@@ -38667,7 +38667,7 @@ CFS0038665,2024-08-31 20:17:28,Suspicious Person,3,FALSE,Phone Resolution,,St Br
 CFS0038666,2024-08-31 20:25:09,Disturbance,3,TRUE,Report Taken,24.9,Exchange Quarter,D1 Downtown,2024-08-31
 CFS0038667,2024-08-31 20:50:33,Unknown Trouble,2,FALSE,Phone Resolution,,Pembina Strip,D5 South,2024-08-31
 CFS0038668,2024-08-31 21:22:47,Assault,1,TRUE,Advised,23.7,Bridgwater Trails,D5 South,2024-08-31
-CFS0038669,2024-08-31 21:56:09,Assault,1,TRUE,Assisted,-9.9,Portage Centre,D1 Downtown,2024-08-31
+CFS0038669,2024-08-31 21:56:09,Assault,1,TRUE,Assisted,9.9,Portage Centre,D1 Downtown,2024-08-31
 CFS0038670,2024-08-31 22:39:59,Traffic Complaint,4,TRUE,Arrest,37,Point Douglas East,D3 North,2024-08-31
 CFS0038671,2024-08-31 23:00:00,Unknown Trouble,2,TRUE,Assisted,6.9,Elmwood South,D4 East,2024-08-31
 CFS0038672,2024-08-31 23:42:45,Domestic,2,TRUE,Arrest,13.5,Transcona Village,D4 East,2024-08-31
@@ -39510,7 +39510,7 @@ CFS0039508,2024-09-13 08:02:36,Mental Health,2,TRUE,Advised,10.2,Exchange Quarte
 CFS0039509,2024-09-13 09:24:15,Suspicious Person,3,TRUE,Report Taken,41.3,Point Douglas East,D3 North,2024-09-13
 CFS0039510,2024-09-13 09:41:50,Traffic Complaint,4,TRUE,Report Taken,13.2,Portage Centre,D1 Downtown,2024-09-13
 CFS0039511,2024-09-13 09:45:10,Weapons,1,TRUE,Report Taken,3.7,Point Douglas East,D3 North,2024-09-13
-CFS0039512,2024-09-13 10:03:19,Mental Health,2,TRUE,Report Taken,-15.3,Assiniboine Bend,D2 West,2024-09-13
+CFS0039512,2024-09-13 10:03:19,Mental Health,2,TRUE,Report Taken,15.3,Assiniboine Bend,D2 West,2024-09-13
 CFS0039513,2024-09-13 10:37:28,Noise,5,FALSE,Phone Resolution,,Assiniboine Bend,D2 West,2024-09-13
 CFS0039514,2024-09-13 10:56:24,Disturbance,3,TRUE,Advised,20,Fort Rouge Flats,D5 South,2024-09-13
 CFS0039515,2024-09-13 10:57:00,Domestic,2,TRUE,Gone on Arrival,6.7,St Corbin,D4 East,2024-09-13
@@ -39534,7 +39534,7 @@ CFS0039532,2024-09-13 17:11:28,Disturbance,3,TRUE,Advised,27.5,Inkster Gardens,D
 CFS0039533,2024-09-13 17:52:53,Weapons,1,TRUE,Advised,11,St Corbin,D4 East,2024-09-13
 CFS0039534,2024-09-13 17:55:00,Unknown Trouble,2,TRUE,Report Taken,16.9,Broadway West,D1 Downtown,2024-09-13
 CFS0039535,2024-09-13 18:28:05,Disturbance,3,TRUE,Advised,36.4,Central Park North,D1 Downtown,2024-09-13
-CFS0039536,2024-09-13 19:22:30,Assault,1,TRUE,Advised,-3.7,Kildonan Shores,D4 East,2024-09-13
+CFS0039536,2024-09-13 19:22:30,Assault,1,TRUE,Advised,3.7,Kildonan Shores,D4 East,2024-09-13
 CFS0039537,2024-09-13 19:37:39,Alarm,4,FALSE,Phone Resolution,,Portage Centre,D1 Downtown,2024-09-13
 CFS0039538,2024-09-13 19:41:14,Disturbance,3,TRUE,Report Taken,35.6,Point Douglas East,D3 North,2024-09-13
 CFS0039539,2024-09-13 19:55:14,Theft,4,TRUE,Advised,20.1,Luxton Ridge,D3 North,2024-09-13
@@ -39831,7 +39831,7 @@ CFS0039829,2024-09-18 06:09:49,Mental Health,2,TRUE,Gone on Arrival,10.9,Selkirk
 CFS0039830,2024-09-18 06:24:43,Mental Health,2,TRUE,Report Taken,2.5,Broadway West,D1 Downtown,2024-09-18
 CFS0039831,2024-09-18 06:38:00,Noise,5,TRUE,Report Taken,47.6,Portage Centre,D1 Downtown,2024-09-18
 CFS0039832,2024-09-18 07:04:00,Unknown Trouble,2,TRUE,Arrest,5.1,Rail Yards,D1 Downtown,2024-09-18
-CFS0039833,2024-09-18 07:41:11,Theft,4,TRUE,Assisted,-26.9,Sturgeon Creek,D2 West,2024-09-18
+CFS0039833,2024-09-18 07:41:11,Theft,4,TRUE,Assisted,26.9,Sturgeon Creek,D2 West,2024-09-18
 CFS0039834,2024-09-18 07:49:15,Alarm,4,TRUE,Advised,20.4,Exchange Quarter,D1 Downtown,2024-09-18
 CFS0039835,2024-09-18 08:28:26,Domestic,2,TRUE,Report Taken,13.8,Broadway West,D1 Downtown,2024-09-18
 CFS0039836,2024-09-18 08:37:38,Disturbance,3,TRUE,Report Taken,17.3,Selkirk Mews,D3 North,2024-09-18
@@ -40625,7 +40625,7 @@ CFS0040623,2024-09-29 21:46:29,Disturbance,3,TRUE,Advised,25.9,Sturgeon Creek,D2
 CFS0040624,2024-09-29 21:58:00,Domestic,2,TRUE,Report Taken,6.7,Point Douglas East,D3 North,2024-09-29
 CFS0040625,2024-09-29 22:01:17,Suspicious Person,3,TRUE,Gone on Arrival,38.7,Pembina Strip,D5 South,2024-09-29
 CFS0040626,2024-09-29 22:08:21,Alarm,4,TRUE,Report Taken,72.2,Broadway West,D1 Downtown,2024-09-29
-CFS0040627,2024-09-29 22:17:26,Domestic,2,TRUE,Report Taken,-24.4,Richmond Lakes,D5 South,2024-09-29
+CFS0040627,2024-09-29 22:17:26,Domestic,2,TRUE,Report Taken,24.4,Richmond Lakes,D5 South,2024-09-29
 CFS0040628,2024-09-29 22:34:05,Missing Person,2,TRUE,Report Taken,8.3,Portage Centre,D1 Downtown,2024-09-29
 CFS0040629,2024-09-29 22:34:55,Disturbance,3,TRUE,Report Taken,12.4,Selkirk Mews,D3 North,2024-09-29
 CFS0040630,2024-09-29 22:47:37,Alarm,4,TRUE,Report Taken,57.2,Burrows Central,D3 North,2024-09-29
@@ -40747,7 +40747,7 @@ CFS0040745,2024-10-01 19:37:31,Disturbance,3,TRUE,Advised,53.2,Inkster Gardens,D
 CFS0040746,2024-10-01 20:07:40,Domestic,2,TRUE,Report Taken,7.7,Kirkfield Park,D2 West,2024-10-01
 CFS0040747,2024-10-01 20:12:02,Noise,5,FALSE,Phone Resolution,,Point Douglas East,D3 North,2024-10-01
 CFS0040748,2024-10-01 20:19:33,Noise,5,FALSE,Phone Resolution,,Fort Rouge Flats,D5 South,2024-10-01
-CFS0040749,2024-10-01 20:20:48,Suspicious Person,3,TRUE,Gone on Arrival,-33.2,Point Douglas East,D3 North,2024-10-01
+CFS0040749,2024-10-01 20:20:48,Suspicious Person,3,TRUE,Gone on Arrival,33.2,Point Douglas East,D3 North,2024-10-01
 CFS0040750,2024-10-01 20:37:42,Disturbance,3,TRUE,Report Taken,21.6,Mission Gardens,D4 East,2024-10-01
 CFS0040751,2024-10-01 21:19:52,Suspicious Person,3,TRUE,Report Taken,31.4,Elmwood South,D4 East,2024-10-01
 CFS0040752,2024-10-01 22:06:42,Disturbance,3,TRUE,Arrest,8.3,Exchange Quarter,D1 Downtown,2024-10-01
@@ -41103,7 +41103,7 @@ CFS0041101,2024-10-07 04:42:31,Domestic,2,TRUE,Assisted,5.8,St Corbin,D4 East,20
 CFS0041102,2024-10-07 05:17:21,Unknown Trouble,2,TRUE,Advised,10.8,Sturgeon Creek,D2 West,2024-10-07
 CFS0041103,2024-10-07 05:56:49,Disturbance,3,TRUE,Arrest,20.6,Linden Woods East,D5 South,2024-10-07
 CFS0041104,2024-10-07 06:30:26,Alarm,4,TRUE,Advised,53.7,Luxton Ridge,D3 North,2024-10-07
-CFS0041105,2024-10-07 07:03:30,Traffic Complaint,4,TRUE,Advised,-79.2,Portage Centre,D1 Downtown,2024-10-07
+CFS0041105,2024-10-07 07:03:30,Traffic Complaint,4,TRUE,Advised,79.2,Portage Centre,D1 Downtown,2024-10-07
 CFS0041106,2024-10-07 07:15:50,Noise,5,TRUE,Report Taken,99.6,Elmwood South,D4 East,2024-10-07
 CFS0041107,2024-10-07 07:52:43,Traffic Complaint,4,FALSE,Phone Resolution,,Burrows Central,D3 North,2024-10-07
 CFS0041108,2024-10-07 08:03:58,Traffic Complaint,4,TRUE,Advised,34.7,Westwood Flats,D2 West,2024-10-07
@@ -41799,7 +41799,7 @@ CFS0041797,2024-10-17 18:30:47,Noise,5,FALSE,Phone Resolution,,Waverley Heights,
 CFS0041798,2024-10-17 19:00:02,Disturbance,3,TRUE,Advised,31.6,Luxton Ridge,D3 North,2024-10-17
 CFS0041799,2024-10-17 19:25:06,Theft,4,FALSE,Phone Resolution,,Portage Centre,D1 Downtown,2024-10-17
 CFS0041800,2024-10-17 19:49:48,Traffic Complaint,4,TRUE,Report Taken,67,St Brenna,D3 North,2024-10-17
-CFS0041801,2024-10-17 20:19:00,Suspicious Person,3,TRUE,Report Taken,-23,Sturgeon Creek,D2 West,2024-10-17
+CFS0041801,2024-10-17 20:19:00,Suspicious Person,3,TRUE,Report Taken,23,Sturgeon Creek,D2 West,2024-10-17
 CFS0041802,2024-10-17 20:21:32,Assault,1,TRUE,Report Taken,8,Elmwood South,D4 East,2024-10-17
 CFS0041803,2024-10-17 20:43:32,Assault,1,TRUE,Gone on Arrival,8.9,Bridgwater Trails,D5 South,2024-10-17
 CFS0041804,2024-10-17 20:55:40,Missing Person,2,TRUE,Assisted,11.3,Tuxford Heights,D2 West,2024-10-17
@@ -41991,7 +41991,7 @@ CFS0041989,2024-10-20 20:12:06,Theft,4,TRUE,Assisted,59.4,Selkirk Mews,D3 North,
 CFS0041990,2024-10-20 20:45:49,Traffic Complaint,4,FALSE,Phone Resolution,,Point Douglas East,D3 North,2024-10-20
 CFS0041991,2024-10-20 20:55:09,Suspicious Person,3,TRUE,Advised,20.5,Point Douglas East,D3 North,2024-10-20
 CFS0041992,2024-10-20 20:55:00,Domestic,2,TRUE,Report Taken,7,Portage Centre,D1 Downtown,2024-10-20
-CFS0041993,2024-10-20 21:38:46,Disturbance,3,TRUE,Report Taken,-19.6,Richmond Lakes,D5 South,2024-10-20
+CFS0041993,2024-10-20 21:38:46,Disturbance,3,TRUE,Report Taken,19.6,Richmond Lakes,D5 South,2024-10-20
 CFS0041994,2024-10-20 21:47:54,Missing Person,2,TRUE,Report Taken,11.4,Portage Centre,D1 Downtown,2024-10-20
 CFS0041995,2024-10-20 21:49:27,Missing Person,2,TRUE,Advised,19.5,Portage Centre,D1 Downtown,2024-10-20
 CFS0041996,2024-10-20 22:03:00,Disturbance,3,TRUE,Report Taken,7.9,Mynarski North,D3 North,2024-10-20
@@ -42005,7 +42005,7 @@ CFS0042003,2024-10-20 23:54:40,Suspicious Person,3,TRUE,Report Taken,27.8,Inkste
 CFS0042004,2024-10-21 00:26:19,Assault,1,TRUE,Arrest,5.4,Sturgeon Creek,D2 West,2024-10-21
 CFS0042005,2024-10-21 00:34:20,Suspicious Person,3,TRUE,Gone on Arrival,40.2,Point Douglas East,D3 North,2024-10-21
 CFS0042006,2024-10-21 00:55:59,Traffic Complaint,4,FALSE,Phone Resolution,,Point Douglas East,D3 North,2024-10-21
-CFS0042007,2024-10-21 01:01:00,Disturbance,3,TRUE,Advised,-76.3,Portage Centre,D1 Downtown,2024-10-21
+CFS0042007,2024-10-21 01:01:00,Disturbance,3,TRUE,Advised,76.3,Portage Centre,D1 Downtown,2024-10-21
 CFS0042008,2024-10-21 02:03:11,Disturbance,3,TRUE,Advised,19.7,Mission Gardens,D4 East,2024-10-21
 CFS0042009,2024-10-21 02:45:42,Assault,1,TRUE,Advised,3.9,Point Douglas East,D3 North,2024-10-21
 CFS0042010,2024-10-21 03:10:00,Weapons,1,TRUE,Report Taken,2.7,Central Park North,D1 Downtown,2024-10-21
@@ -42767,7 +42767,7 @@ CFS0042765,2024-11-02 18:48:43,Alarm,4,TRUE,Arrest,33.7,Point Douglas East,D3 No
 CFS0042766,2024-11-02 19:34:37,Theft,4,TRUE,Report Taken,29.9,Central Park North,D1 Downtown,2024-11-02
 CFS0042767,2024-11-02 19:42:58,Domestic,2,TRUE,Report Taken,4.7,Portage Centre,D1 Downtown,2024-11-02
 CFS0042768,2024-11-02 20:37:07,Noise,5,FALSE,Phone Resolution,,Elmwood South,D4 East,2024-11-02
-CFS0042769,2024-11-02 20:54:16,Suspicious Person,3,TRUE,Report Taken,-22.1,Sturgeon Creek,D2 West,2024-11-02
+CFS0042769,2024-11-02 20:54:16,Suspicious Person,3,TRUE,Report Taken,22.1,Sturgeon Creek,D2 West,2024-11-02
 CFS0042770,2024-11-02 21:01:13,Suspicious Person,3,TRUE,Advised,28.1,St Brenna,D3 North,2024-11-02
 CFS0042771,2024-11-02 21:29:00,Mental Health,2,TRUE,Advised,17.5,Linden Woods East,D5 South,2024-11-02
 CFS0042772,2024-11-02 21:39:20,Disturbance,3,TRUE,Gone on Arrival,9,Tuxford Heights,D2 West,2024-11-02
@@ -43537,7 +43537,7 @@ CFS0043535,2024-11-16 06:48:20,Unknown Trouble,2,TRUE,Advised,20.5,Inkster Garde
 CFS0043536,2024-11-16 07:05:22,Traffic Complaint,4,FALSE,Phone Resolution,,St Aldric,D2 West,2024-11-16
 CFS0043537,2024-11-16 07:25:35,Disturbance,3,TRUE,Assisted,37.7,Point Douglas East,D3 North,2024-11-16
 CFS0043538,2024-11-16 07:50:54,Assault,1,TRUE,Assisted,14.4,Mission Gardens,D4 East,2024-11-16
-CFS0043539,2024-11-16 08:03:43,Mental Health,2,TRUE,Assisted,-23.9,Exchange Quarter,D1 Downtown,2024-11-16
+CFS0043539,2024-11-16 08:03:43,Mental Health,2,TRUE,Assisted,23.9,Exchange Quarter,D1 Downtown,2024-11-16
 CFS0043540,2024-11-16 08:36:42,Theft,4,TRUE,Report Taken,21.7,Burrows Central,D3 North,2024-11-16
 CFS0043541,2024-11-16 09:13:07,Mental Health,2,TRUE,Report Taken,12.9,St Aldric,D2 West,2024-11-16
 CFS0043542,2024-11-16 10:08:08,Unknown Trouble,2,FALSE,Phone Resolution,,Pembina Strip,D5 South,2024-11-16
@@ -43668,7 +43668,7 @@ CFS0043666,2024-11-18 16:48:20,Mental Health,2,TRUE,Arrest,9.9,Portage Centre,D1
 CFS0043667,2024-11-18 16:58:02,Assault,1,TRUE,Report Taken,8.8,Richmond Lakes,D5 South,2024-11-18
 CFS0043668,2024-11-18 16:59:57,Mental Health,2,TRUE,Gone on Arrival,16.5,Bridgwater Trails,D5 South,2024-11-18
 CFS0043669,2024-11-18 17:11:59,Assault,1,TRUE,Arrest,6.5,Broadway West,D1 Downtown,2024-11-18
-CFS0043670,2024-11-18 17:15:57,Alarm,4,TRUE,Report Taken,-27.9,Central Park North,D1 Downtown,2024-11-18
+CFS0043670,2024-11-18 17:15:57,Alarm,4,TRUE,Report Taken,27.9,Central Park North,D1 Downtown,2024-11-18
 CFS0043671,2024-11-18 17:53:04,Mental Health,2,TRUE,Report Taken,4.4,Westwood Flats,D2 West,2024-11-18
 CFS0043672,2024-11-18 18:11:29,Mental Health,2,TRUE,Advised,21,Luxton Ridge,D3 North,2024-11-18
 CFS0043673,2024-11-18 18:40:42,Suspicious Person,3,TRUE,Advised,16.5,Burrows Central,D3 North,2024-11-18
@@ -43858,7 +43858,7 @@ CFS0043856,2024-11-22 02:06:33,Suspicious Person,3,TRUE,Gone on Arrival,25.4,Bro
 CFS0043857,2024-11-22 02:22:05,Disturbance,3,TRUE,Gone on Arrival,22.7,Mynarski North,D3 North,2024-11-22
 CFS0043858,2024-11-22 02:29:36,Weapons,1,TRUE,Report Taken,11.2,Point Douglas East,D3 North,2024-11-22
 CFS0043859,2024-11-22 02:35:30,Alarm,4,TRUE,Assisted,49.9,Broadway West,D1 Downtown,2024-11-22
-CFS0043860,2024-11-22 03:30:12,Missing Person,2,TRUE,Assisted,-14.4,St Aldric,D2 West,2024-11-22
+CFS0043860,2024-11-22 03:30:12,Missing Person,2,TRUE,Assisted,14.4,St Aldric,D2 West,2024-11-22
 CFS0043861,2024-11-22 03:35:57,Domestic,2,TRUE,Gone on Arrival,8,Portage Centre,D1 Downtown,2024-11-22
 CFS0043862,2024-11-22 03:46:14,Theft,4,TRUE,Advised,15,Inkster Gardens,D3 North,2024-11-22
 CFS0043863,2024-11-22 04:27:13,Suspicious Person,3,TRUE,Advised,84.1,Fort Rouge Flats,D5 South,2024-11-22
@@ -44107,7 +44107,7 @@ CFS0044105,2024-11-26 09:58:56,Assault,1,TRUE,Advised,7.1,Selkirk Mews,D3 North,
 CFS0044106,2024-11-26 11:08:39,Unknown Trouble,2,TRUE,Advised,19.9,Richmond Lakes,D5 South,2024-11-26
 CFS0044107,2024-11-26 11:24:56,Domestic,2,TRUE,Advised,14.4,Kildonan Shores,D4 East,2024-11-26
 CFS0044108,2024-11-26 11:46:44,Suspicious Person,3,FALSE,Phone Resolution,,Westwood Flats,D2 West,2024-11-26
-CFS0044109,2024-11-26 11:52:00,Disturbance,3,TRUE,Gone on Arrival,-39.6,Rail Yards,D1 Downtown,2024-11-26
+CFS0044109,2024-11-26 11:52:00,Disturbance,3,TRUE,Gone on Arrival,39.6,Rail Yards,D1 Downtown,2024-11-26
 CFS0044110,2024-11-26 12:53:19,Unknown Trouble,2,TRUE,Arrest,10.3,Point Douglas East,D3 North,2024-11-26
 CFS0044111,2024-11-26 13:03:54,Traffic Complaint,4,TRUE,Advised,109.4,Point Douglas East,D3 North,2024-11-26
 CFS0044112,2024-11-26 13:05:36,Suspicious Person,3,FALSE,Phone Resolution,,Exchange Quarter,D1 Downtown,2024-11-26
@@ -44876,7 +44876,7 @@ CFS0044874,2024-12-10 12:06:00,Mental Health,2,TRUE,Gone on Arrival,17,Portage C
 CFS0044875,2024-12-10 12:20:03,Traffic Complaint,4,TRUE,Report Taken,21.7,Luxton Ridge,D3 North,2024-12-10
 CFS0044876,2024-12-10 12:37:19,Suspicious Person,3,TRUE,Advised,12.2,Rail Yards,D1 Downtown,2024-12-10
 CFS0044877,2024-12-10 13:59:22,Traffic Complaint,4,FALSE,Phone Resolution,,Broadway West,D1 Downtown,2024-12-10
-CFS0044878,2024-12-10 14:10:00,Theft,4,TRUE,Report Taken,-91.7,Fort Rouge Flats,D5 South,2024-12-10
+CFS0044878,2024-12-10 14:10:00,Theft,4,TRUE,Report Taken,91.7,Fort Rouge Flats,D5 South,2024-12-10
 CFS0044879,2024-12-10 15:41:12,Traffic Complaint,4,TRUE,Report Taken,84.2,Portage Centre,D1 Downtown,2024-12-10
 CFS0044880,2024-12-10 15:43:00,Mental Health,2,TRUE,Assisted,29.1,Elmwood South,D4 East,2024-12-10
 CFS0044881,2024-12-10 16:11:14,Traffic Complaint,4,FALSE,Phone Resolution,,Westwood Flats,D2 West,2024-12-10
@@ -45631,7 +45631,7 @@ CFS0045629,2024-12-24 23:10:10,Alarm,4,TRUE,Report Taken,23.7,Portage Centre,D1 
 CFS0045630,2024-12-24 23:28:25,Traffic Complaint,4,TRUE,Arrest,31.1,Central Park North,D1 Downtown,2024-12-24
 CFS0045631,2024-12-24 23:43:28,Noise,5,TRUE,Gone on Arrival,72.6,Exchange Quarter,D1 Downtown,2024-12-24
 CFS0045632,2024-12-25 00:35:19,Noise,5,TRUE,Advised,56.1,Assiniboine Bend,D2 West,2024-12-25
-CFS0045633,2024-12-25 00:40:25,Unknown Trouble,2,TRUE,Report Taken,-18.9,Portage Centre,D1 Downtown,2024-12-25
+CFS0045633,2024-12-25 00:40:25,Unknown Trouble,2,TRUE,Report Taken,18.9,Portage Centre,D1 Downtown,2024-12-25
 CFS0045634,2024-12-25 01:38:15,Missing Person,2,FALSE,Phone Resolution,,Burrows Central,D3 North,2024-12-25
 CFS0045635,2024-12-25 01:44:36,Noise,5,TRUE,Gone on Arrival,113.1,Waverley Heights,D5 South,2024-12-25
 CFS0045636,2024-12-25 02:09:35,Domestic,2,TRUE,Report Taken,6.1,Transcona Village,D4 East,2024-12-25
@@ -45800,7 +45800,7 @@ CFS0045798,2024-12-27 21:15:36,Traffic Complaint,4,TRUE,Report Taken,53.8,Elmwoo
 CFS0045799,2024-12-27 21:22:00,Assault,1,TRUE,Report Taken,6.6,Broadway West,D1 Downtown,2024-12-27
 CFS0045800,2024-12-27 22:09:00,Traffic Complaint,4,TRUE,Assisted,47,Inkster Gardens,D3 North,2024-12-27
 CFS0045801,2024-12-27 22:57:41,Theft,4,FALSE,Phone Resolution,,Portage Centre,D1 Downtown,2024-12-27
-CFS0045802,2024-12-27 23:09:26,Traffic Complaint,4,TRUE,Report Taken,-34.6,Fort Rouge Flats,D5 South,2024-12-27
+CFS0045802,2024-12-27 23:09:26,Traffic Complaint,4,TRUE,Report Taken,34.6,Fort Rouge Flats,D5 South,2024-12-27
 CFS0045803,2024-12-27 23:24:10,Alarm,4,TRUE,Gone on Arrival,28,Point Douglas East,D3 North,2024-12-27
 CFS0045804,2024-12-27 23:43:51,Suspicious Person,3,TRUE,Advised,7.5,Broadway West,D1 Downtown,2024-12-27
 CFS0045805,2024-12-27 23:56:59,Assault,1,TRUE,Advised,6,Burrows Central,D3 North,2024-12-27
@@ -46195,7 +46195,7 @@ CFS0046193,2025-01-03 23:48:16,Traffic Complaint,4,TRUE,Assisted,35.4,Luxton Rid
 CFS0046194,2025-01-03 23:55:03,Domestic,2,FALSE,Phone Resolution,,Burrows Central,D3 North,2025-01-03
 CFS0046195,2025-01-04 00:45:36,Domestic,2,TRUE,Arrest,19.5,Exchange Quarter,D1 Downtown,2025-01-04
 CFS0046196,2025-01-04 00:53:20,Suspicious Person,3,TRUE,Report Taken,70.3,Exchange Quarter,D1 Downtown,2025-01-04
-CFS0046197,2025-01-04 02:05:59,Unknown Trouble,2,TRUE,Report Taken,-12.3,Central Park North,D1 Downtown,2025-01-04
+CFS0046197,2025-01-04 02:05:59,Unknown Trouble,2,TRUE,Report Taken,12.3,Central Park North,D1 Downtown,2025-01-04
 CFS0046198,2025-01-04 02:21:00,Mental Health,2,TRUE,Advised,6.3,Mission Gardens,D4 East,2025-01-04
 CFS0046199,2025-01-04 02:22:28,Domestic,2,TRUE,Report Taken,7.6,Bridgwater Trails,D5 South,2025-01-04
 CFS0046200,2025-01-04 02:26:51,Disturbance,3,TRUE,Report Taken,33.1,Inkster Gardens,D3 North,2025-01-04
@@ -46209,7 +46209,7 @@ CFS0046207,2025-01-04 07:20:26,Assault,1,FALSE,Phone Resolution,,Sturgeon Creek,
 CFS0046208,2025-01-04 07:22:54,Suspicious Person,3,TRUE,Gone on Arrival,25.5,Portage Centre,D1 Downtown,2025-01-04
 CFS0046209,2025-01-04 07:41:53,Theft,4,TRUE,Advised,45.8,Inkster Gardens,D3 North,2025-01-04
 CFS0046210,2025-01-04 07:58:10,Suspicious Person,3,TRUE,Report Taken,27.9,Assiniboine Bend,D2 West,2025-01-04
-CFS0046211,2025-01-04 08:02:13,Disturbance,3,TRUE,Gone on Arrival,-55.9,Central Park North,D1 Downtown,2025-01-04
+CFS0046211,2025-01-04 08:02:13,Disturbance,3,TRUE,Gone on Arrival,55.9,Central Park North,D1 Downtown,2025-01-04
 CFS0046212,2025-01-04 09:27:03,Mental Health,2,TRUE,Advised,21,Luxton Ridge,D3 North,2025-01-04
 CFS0046213,2025-01-04 09:41:00,Traffic Complaint,4,TRUE,Assisted,95.5,Fort Rouge Flats,D5 South,2025-01-04
 CFS0046214,2025-01-04 09:52:50,Domestic,2,TRUE,Report Taken,24.1,Central Park North,D1 Downtown,2025-01-04
@@ -46241,7 +46241,7 @@ CFS0046239,2025-01-04 21:24:00,Alarm,4,TRUE,Assisted,36.8,Sturgeon Creek,D2 West
 CFS0046240,2025-01-04 22:47:03,Traffic Complaint,4,TRUE,Arrest,38.3,Central Park North,D1 Downtown,2025-01-04
 CFS0046241,2025-01-04 23:39:16,Disturbance,3,TRUE,Gone on Arrival,22.1,Richmond Lakes,D5 South,2025-01-04
 CFS0046242,2025-01-05 00:02:09,Disturbance,3,TRUE,Assisted,22.3,Portage Centre,D1 Downtown,2025-01-05
-CFS0046243,2025-01-05 00:06:04,Disturbance,3,TRUE,Advised,-30,Westwood Flats,D2 West,2025-01-05
+CFS0046243,2025-01-05 00:06:04,Disturbance,3,TRUE,Advised,30,Westwood Flats,D2 West,2025-01-05
 CFS0046244,2025-01-05 00:06:16,Unknown Trouble,2,TRUE,Report Taken,14.4,Portage Centre,D1 Downtown,2025-01-05
 CFS0046245,2025-01-05 00:46:55,Missing Person,2,TRUE,Report Taken,6.4,Transcona Village,D4 East,2025-01-05
 CFS0046246,2025-01-05 00:51:17,Alarm,4,TRUE,Advised,62.9,Fort Rouge Flats,D5 South,2025-01-05
@@ -46561,7 +46561,7 @@ CFS0046559,2025-01-10 16:43:44,Domestic,2,TRUE,Assisted,10.2,Broadway West,D1 Do
 CFS0046560,2025-01-10 16:57:52,Unknown Trouble,2,TRUE,Arrest,13.6,Broadway West,D1 Downtown,2025-01-10
 CFS0046561,2025-01-10 17:02:33,Missing Person,2,TRUE,Report Taken,11.5,Central Park North,D1 Downtown,2025-01-10
 CFS0046562,2025-01-10 17:08:48,Alarm,4,FALSE,Phone Resolution,,St Corbin,D4 East,2025-01-10
-CFS0046563,2025-01-10 17:41:00,Unknown Trouble,2,TRUE,Arrest,-10.8,Inkster Gardens,D3 North,2025-01-10
+CFS0046563,2025-01-10 17:41:00,Unknown Trouble,2,TRUE,Arrest,10.8,Inkster Gardens,D3 North,2025-01-10
 CFS0046564,2025-01-10 17:45:50,Suspicious Person,3,TRUE,Advised,16,Point Douglas East,D3 North,2025-01-10
 CFS0046565,2025-01-10 17:58:55,Disturbance,3,TRUE,Report Taken,60.9,Kildonan Shores,D4 East,2025-01-10
 CFS0046566,2025-01-10 18:06:29,Noise,5,FALSE,Phone Resolution,,Inkster Gardens,D3 North,2025-01-10
@@ -47382,7 +47382,7 @@ CFS0047380,2025-01-25 18:13:42,Missing Person,2,TRUE,Arrest,14.2,Richmond Lakes,
 CFS0047381,2025-01-25 18:30:08,Alarm,4,TRUE,Report Taken,62.2,Portage Centre,D1 Downtown,2025-01-25
 CFS0047382,2025-01-25 18:40:43,Traffic Complaint,4,TRUE,Assisted,66.3,Elmwood South,D4 East,2025-01-25
 CFS0047383,2025-01-25 18:57:00,Traffic Complaint,4,FALSE,Phone Resolution,,Exchange Quarter,D1 Downtown,2025-01-25
-CFS0047384,2025-01-25 19:29:29,Suspicious Person,3,TRUE,Advised,-10.6,Portage Centre,D1 Downtown,2025-01-25
+CFS0047384,2025-01-25 19:29:29,Suspicious Person,3,TRUE,Advised,10.6,Portage Centre,D1 Downtown,2025-01-25
 CFS0047385,2025-01-25 20:25:59,Disturbance,3,TRUE,Assisted,6.4,Exchange Quarter,D1 Downtown,2025-01-25
 CFS0047386,2025-01-25 20:35:28,Theft,4,TRUE,Report Taken,44.5,Elmwood South,D4 East,2025-01-25
 CFS0047387,2025-01-25 20:35:56,Suspicious Person,3,TRUE,Advised,39.6,Central Park North,D1 Downtown,2025-01-25
@@ -47775,7 +47775,7 @@ CFS0047773,2025-02-01 12:25:55,Missing Person,2,TRUE,Assisted,8.9,Central Park N
 CFS0047774,2025-02-01 12:51:47,Unknown Trouble,2,FALSE,Phone Resolution,,Transcona Village,D4 East,2025-02-01
 CFS0047775,2025-02-01 13:05:47,Mental Health,2,TRUE,Gone on Arrival,9,Exchange Quarter,D1 Downtown,2025-02-01
 CFS0047776,2025-02-01 13:40:52,Domestic,2,TRUE,Advised,21,Point Douglas East,D3 North,2025-02-01
-CFS0047777,2025-02-01 14:49:01,Theft,4,TRUE,Advised,-96.6,Pembina Strip,D5 South,2025-02-01
+CFS0047777,2025-02-01 14:49:01,Theft,4,TRUE,Advised,96.6,Pembina Strip,D5 South,2025-02-01
 CFS0047778,2025-02-01 15:08:55,Suspicious Person,3,TRUE,Advised,13.7,St Brenna,D3 North,2025-02-01
 CFS0047779,2025-02-01 15:10:00,Disturbance,3,TRUE,Assisted,43.3,Burrows Central,D3 North,2025-02-01
 CFS0047780,2025-02-01 15:53:50,Disturbance,3,TRUE,Report Taken,24.4,Westwood Flats,D2 West,2025-02-01
@@ -48768,7 +48768,7 @@ CFS0048766,2025-02-19 02:25:36,Traffic Complaint,4,FALSE,Phone Resolution,,Excha
 CFS0048767,2025-02-19 02:49:36,Suspicious Person,3,TRUE,Report Taken,12.7,Pembina Strip,D5 South,2025-02-19
 CFS0048768,2025-02-19 03:28:38,Noise,5,TRUE,Gone on Arrival,73.4,Point Douglas East,D3 North,2025-02-19
 CFS0048769,2025-02-19 03:39:16,Traffic Complaint,4,TRUE,Advised,39,Inkster Gardens,D3 North,2025-02-19
-CFS0048770,2025-02-19 03:40:10,Theft,4,TRUE,Report Taken,-63.9,Point Douglas East,D3 North,2025-02-19
+CFS0048770,2025-02-19 03:40:10,Theft,4,TRUE,Report Taken,63.9,Point Douglas East,D3 North,2025-02-19
 CFS0048771,2025-02-19 04:49:00,Disturbance,3,TRUE,Assisted,16.3,Inkster Gardens,D3 North,2025-02-19
 CFS0048772,2025-02-19 04:50:54,Mental Health,2,TRUE,Gone on Arrival,12.2,Pembina Strip,D5 South,2025-02-19
 CFS0048773,2025-02-19 04:53:45,Disturbance,3,FALSE,Phone Resolution,,Broadway West,D1 Downtown,2025-02-19
@@ -49006,7 +49006,7 @@ CFS0049004,2025-02-23 15:04:38,Unknown Trouble,2,TRUE,Assisted,18.4,Waverley Hei
 CFS0049005,2025-02-23 15:27:01,Domestic,2,TRUE,Advised,5.1,Pembina Strip,D5 South,2025-02-23
 CFS0049006,2025-02-23 16:30:24,Alarm,4,TRUE,Advised,18.9,Pembina Strip,D5 South,2025-02-23
 CFS0049007,2025-02-23 16:35:50,Unknown Trouble,2,TRUE,Arrest,30.1,Westwood Flats,D2 West,2025-02-23
-CFS0049008,2025-02-23 17:11:40,Unknown Trouble,2,TRUE,Gone on Arrival,-11.5,Burrows Central,D3 North,2025-02-23
+CFS0049008,2025-02-23 17:11:40,Unknown Trouble,2,TRUE,Gone on Arrival,11.5,Burrows Central,D3 North,2025-02-23
 CFS0049009,2025-02-23 17:12:00,Suspicious Person,3,FALSE,Phone Resolution,,Pembina Strip,D5 South,2025-02-23
 CFS0049010,2025-02-23 17:23:25,Suspicious Person,3,TRUE,Advised,61.1,Point Douglas East,D3 North,2025-02-23
 CFS0049011,2025-02-23 17:50:00,Theft,4,TRUE,Advised,64.1,Mission Gardens,D4 East,2025-02-23
@@ -49415,7 +49415,7 @@ CFS0049413,2025-03-03 00:10:28,Traffic Complaint,4,FALSE,Phone Resolution,,Bridg
 CFS0049414,2025-03-03 00:50:00,Suspicious Person,3,TRUE,Gone on Arrival,9.6,Fort Rouge Flats,D5 South,2025-03-03
 CFS0049415,2025-03-03 01:25:30,Theft,4,FALSE,Phone Resolution,,Broadway West,D1 Downtown,2025-03-03
 CFS0049416,2025-03-03 01:29:23,Alarm,4,TRUE,Report Taken,67.3,Mission Gardens,D4 East,2025-03-03
-CFS0049417,2025-03-03 01:34:57,Traffic Complaint,4,TRUE,Advised,-81.2,Luxton Ridge,D3 North,2025-03-03
+CFS0049417,2025-03-03 01:34:57,Traffic Complaint,4,TRUE,Advised,81.2,Luxton Ridge,D3 North,2025-03-03
 CFS0049418,2025-03-03 03:08:06,Domestic,2,TRUE,Report Taken,14.4,Portage Centre,D1 Downtown,2025-03-03
 CFS0049419,2025-03-03 03:13:01,Disturbance,3,TRUE,Gone on Arrival,15,Broadway West,D1 Downtown,2025-03-03
 CFS0049420,2025-03-03 03:14:00,Domestic,2,TRUE,Report Taken,12.2,St Vital Park,D5 South,2025-03-03
@@ -49555,7 +49555,7 @@ CFS0049553,2025-03-05 15:42:38,Disturbance,3,TRUE,Report Taken,53.5,Burrows Cent
 CFS0049554,2025-03-05 16:11:56,Mental Health,2,TRUE,Gone on Arrival,6.7,Broadway West,D1 Downtown,2025-03-05
 CFS0049555,2025-03-05 17:13:37,Alarm,4,TRUE,Gone on Arrival,44.3,Elmwood South,D4 East,2025-03-05
 CFS0049556,2025-03-05 17:15:40,Suspicious Person,3,TRUE,Assisted,55.2,St Corbin,D4 East,2025-03-05
-CFS0049557,2025-03-05 17:22:12,Disturbance,3,TRUE,Assisted,-31.9,Point Douglas East,D3 North,2025-03-05
+CFS0049557,2025-03-05 17:22:12,Disturbance,3,TRUE,Assisted,31.9,Point Douglas East,D3 North,2025-03-05
 CFS0049558,2025-03-05 17:25:36,Alarm,4,TRUE,Arrest,28.6,St Corbin,D4 East,2025-03-05
 CFS0049559,2025-03-05 17:37:49,Noise,5,FALSE,Phone Resolution,,St Vital Park,D5 South,2025-03-05
 CFS0049560,2025-03-05 18:11:39,Traffic Complaint,4,TRUE,Arrest,17.5,St Vital Park,D5 South,2025-03-05
@@ -49827,7 +49827,7 @@ CFS0049825,2025-03-10 13:09:50,Disturbance,3,TRUE,Gone on Arrival,21.5,Pembina S
 CFS0049826,2025-03-10 13:15:29,Suspicious Person,3,TRUE,Advised,37.8,Portage Centre,D1 Downtown,2025-03-10
 CFS0049827,2025-03-10 13:35:00,Disturbance,3,TRUE,Report Taken,39.4,Burrows Central,D3 North,2025-03-10
 CFS0049828,2025-03-10 13:52:10,Disturbance,3,TRUE,Advised,19.1,Exchange Quarter,D1 Downtown,2025-03-10
-CFS0049829,2025-03-10 14:03:09,Suspicious Person,3,TRUE,Assisted,-28.1,Regent Park,D4 East,2025-03-10
+CFS0049829,2025-03-10 14:03:09,Suspicious Person,3,TRUE,Assisted,28.1,Regent Park,D4 East,2025-03-10
 CFS0049830,2025-03-10 14:08:39,Disturbance,3,TRUE,Report Taken,27.8,St Aldric,D2 West,2025-03-10
 CFS0049831,2025-03-10 15:24:44,Disturbance,3,TRUE,Report Taken,11.4,Central Park North,D1 Downtown,2025-03-10
 CFS0049832,2025-03-10 15:26:37,Suspicious Person,3,TRUE,Report Taken,19.8,Westwood Flats,D2 West,2025-03-10
@@ -49975,7 +49975,7 @@ CFS0049973,2025-03-13 05:20:15,Missing Person,2,TRUE,Report Taken,19.1,St Corbin
 CFS0049974,2025-03-13 05:34:49,Mental Health,2,TRUE,Report Taken,11,Mission Gardens,D4 East,2025-03-13
 CFS0049975,2025-03-13 05:58:35,Suspicious Person,3,TRUE,Report Taken,40.7,Regent Park,D4 East,2025-03-13
 CFS0049976,2025-03-13 06:11:02,Assault,1,TRUE,Assisted,11.3,St Corbin,D4 East,2025-03-13
-CFS0049977,2025-03-13 06:21:19,Assault,1,TRUE,Report Taken,-6.2,Portage Centre,D1 Downtown,2025-03-13
+CFS0049977,2025-03-13 06:21:19,Assault,1,TRUE,Report Taken,6.2,Portage Centre,D1 Downtown,2025-03-13
 CFS0049978,2025-03-13 06:48:32,Domestic,2,TRUE,Advised,8.3,St Aldric,D2 West,2025-03-13
 CFS0049979,2025-03-13 06:52:50,Disturbance,3,TRUE,Report Taken,15.8,Broadway West,D1 Downtown,2025-03-13
 CFS0049980,2025-03-13 06:59:24,Missing Person,2,TRUE,Advised,13.5,Burrows Central,D3 North,2025-03-13
@@ -50479,7 +50479,7 @@ CFS0050477,2025-03-21 19:45:00,Disturbance,3,TRUE,Arrest,22.2,Luxton Ridge,D3 No
 CFS0050478,2025-03-21 19:48:36,Theft,4,TRUE,Advised,64.6,Portage Centre,D1 Downtown,2025-03-21
 CFS0050479,2025-03-21 20:23:53,Noise,5,TRUE,Arrest,141.6,Linden Woods East,D5 South,2025-03-21
 CFS0050480,2025-03-21 20:44:07,Suspicious Person,3,TRUE,Assisted,15.5,Point Douglas East,D3 North,2025-03-21
-CFS0050481,2025-03-21 20:53:41,Assault,1,TRUE,Advised,-9.3,Point Douglas East,D3 North,2025-03-21
+CFS0050481,2025-03-21 20:53:41,Assault,1,TRUE,Advised,9.3,Point Douglas East,D3 North,2025-03-21
 CFS0050482,2025-03-21 21:16:28,Alarm,4,TRUE,Advised,33.1,Selkirk Mews,D3 North,2025-03-21
 CFS0050483,2025-03-21 21:17:22,Theft,4,TRUE,Report Taken,64.4,Sturgeon Creek,D2 West,2025-03-21
 CFS0050484,2025-03-21 21:41:05,Mental Health,2,TRUE,Assisted,12,Point Douglas East,D3 North,2025-03-21
@@ -51141,7 +51141,7 @@ CFS0051139,2025-04-02 05:36:57,Assault,1,TRUE,Report Taken,3.6,Point Douglas Eas
 CFS0051140,2025-04-02 05:40:06,Disturbance,3,TRUE,Advised,16.1,Portage Centre,D1 Downtown,2025-04-02
 CFS0051141,2025-04-02 06:13:18,Traffic Complaint,4,TRUE,Gone on Arrival,184.5,Exchange Quarter,D1 Downtown,2025-04-02
 CFS0051142,2025-04-02 06:33:49,Theft,4,FALSE,Phone Resolution,,Burrows Central,D3 North,2025-04-02
-CFS0051143,2025-04-02 06:36:13,Suspicious Person,3,TRUE,Report Taken,-47.2,Point Douglas East,D3 North,2025-04-02
+CFS0051143,2025-04-02 06:36:13,Suspicious Person,3,TRUE,Report Taken,47.2,Point Douglas East,D3 North,2025-04-02
 CFS0051144,2025-04-02 07:19:25,Suspicious Person,3,TRUE,Advised,30.2,Pembina Strip,D5 South,2025-04-02
 CFS0051145,2025-04-02 07:35:35,Theft,4,TRUE,Assisted,60.4,Burrows Central,D3 North,2025-04-02
 CFS0051146,2025-04-02 07:44:28,Mental Health,2,TRUE,Report Taken,4.4,Exchange Quarter,D1 Downtown,2025-04-02
@@ -51177,7 +51177,7 @@ CFS0051175,2025-04-02 16:30:00,Theft,4,FALSE,Phone Resolution,,Westwood Flats,D2
 CFS0051176,2025-04-02 16:52:06,Theft,4,FALSE,Phone Resolution,,Sturgeon Creek,D2 West,2025-04-02
 CFS0051177,2025-04-02 17:46:57,Mental Health,2,TRUE,Report Taken,9,Burrows Central,D3 North,2025-04-02
 CFS0051178,2025-04-02 17:59:36,Domestic,2,TRUE,Advised,24.5,Sturgeon Creek,D2 West,2025-04-02
-CFS0051179,2025-04-02 18:58:19,Suspicious Person,3,TRUE,Report Taken,-41.2,Broadway West,D1 Downtown,2025-04-02
+CFS0051179,2025-04-02 18:58:19,Suspicious Person,3,TRUE,Report Taken,41.2,Broadway West,D1 Downtown,2025-04-02
 CFS0051180,2025-04-02 19:21:00,Wellness Check,3,TRUE,Gone on Arrival,31.5,Inkster Gardens,D3 North,2025-04-02
 CFS0051181,2025-04-02 19:51:14,Theft,4,FALSE,Phone Resolution,,Point Douglas East,D3 North,2025-04-02
 CFS0051182,2025-04-02 20:51:22,Mental Health,2,TRUE,Report Taken,25,Point Douglas East,D3 North,2025-04-02
@@ -51449,7 +51449,7 @@ CFS0051447,2025-04-07 04:51:33,Missing Person,2,TRUE,Gone on Arrival,11.8,Centra
 CFS0051448,2025-04-07 05:13:43,Disturbance,3,TRUE,Gone on Arrival,17.9,Exchange Quarter,D1 Downtown,2025-04-07
 CFS0051449,2025-04-07 06:03:08,Domestic,2,TRUE,Report Taken,17.8,Pembina Strip,D5 South,2025-04-07
 CFS0051450,2025-04-07 06:10:35,Theft,4,TRUE,Gone on Arrival,147.5,Richmond Lakes,D5 South,2025-04-07
-CFS0051451,2025-04-07 06:25:01,Domestic,2,TRUE,Report Taken,-30.5,Exchange Quarter,D1 Downtown,2025-04-07
+CFS0051451,2025-04-07 06:25:01,Domestic,2,TRUE,Report Taken,30.5,Exchange Quarter,D1 Downtown,2025-04-07
 CFS0051452,2025-04-07 06:32:53,Suspicious Person,3,TRUE,Report Taken,29.3,St Vital Park,D5 South,2025-04-07
 CFS0051453,2025-04-07 06:48:36,Wellness Check,3,TRUE,Gone on Arrival,6.8,Central Park North,D1 Downtown,2025-04-07
 CFS0051454,2025-04-07 06:58:15,Assault,1,TRUE,Report Taken,2.3,Assiniboine Bend,D2 West,2025-04-07
@@ -51491,7 +51491,7 @@ CFS0051489,2025-04-07 23:46:20,Disturbance,3,TRUE,Assisted,42.2,Fort Rouge Flats
 CFS0051490,2025-04-07 23:56:58,Disturbance,3,TRUE,Report Taken,30.3,Point Douglas East,D3 North,2025-04-07
 CFS0051491,2025-04-07 23:58:49,Disturbance,3,TRUE,Report Taken,48.4,St Vital Park,D5 South,2025-04-07
 CFS0051492,2025-04-07 23:59:34,Unknown Trouble,2,TRUE,Report Taken,13,Selkirk Mews,D3 North,2025-04-07
-CFS0051493,2025-04-08 00:32:54,Assault,1,TRUE,Advised,-7.1,Waverley Heights,D5 South,2025-04-08
+CFS0051493,2025-04-08 00:32:54,Assault,1,TRUE,Advised,7.1,Waverley Heights,D5 South,2025-04-08
 CFS0051494,2025-04-08 01:16:30,Domestic,2,TRUE,Arrest,11.1,Point Douglas East,D3 North,2025-04-08
 CFS0051495,2025-04-08 01:24:00,Missing Person,2,TRUE,Arrest,9.8,Portage Centre,D1 Downtown,2025-04-08
 CFS0051496,2025-04-08 01:28:45,Traffic Complaint,4,TRUE,Advised,39.4,Broadway West,D1 Downtown,2025-04-08
@@ -51690,7 +51690,7 @@ CFS0051688,2025-04-11 07:10:54,Alarm,4,FALSE,Phone Resolution,,Linden Woods East
 CFS0051689,2025-04-11 07:32:31,Noise,5,TRUE,Gone on Arrival,40.4,Point Douglas East,D3 North,2025-04-11
 CFS0051690,2025-04-11 07:43:38,Unknown Trouble,2,TRUE,Report Taken,13.8,St Corbin,D4 East,2025-04-11
 CFS0051691,2025-04-11 08:13:14,Alarm,4,TRUE,Advised,65.5,Bridgwater Trails,D5 South,2025-04-11
-CFS0051692,2025-04-11 08:45:05,Domestic,2,TRUE,Assisted,-13.2,Mission Gardens,D4 East,2025-04-11
+CFS0051692,2025-04-11 08:45:05,Domestic,2,TRUE,Assisted,13.2,Mission Gardens,D4 East,2025-04-11
 CFS0051693,2025-04-11 08:45:00,Theft,4,TRUE,Advised,24.8,Kildonan Shores,D4 East,2025-04-11
 CFS0051694,2025-04-11 08:53:00,Noise,5,FALSE,Phone Resolution,,Mission Gardens,D4 East,2025-04-11
 CFS0051695,2025-04-11 10:06:22,Mental Health,2,TRUE,Report Taken,13.9,Inkster Gardens,D3 North,2025-04-11
@@ -52789,7 +52789,7 @@ CFS0052787,2025-04-28 21:19:55,Suspicious Person,3,TRUE,Report Taken,27.6,Fort R
 CFS0052788,2025-04-28 22:12:22,Domestic,2,TRUE,Report Taken,8.3,Luxton Ridge,D3 North,2025-04-28
 CFS0052789,2025-04-28 22:19:42,Domestic,2,FALSE,Phone Resolution,,Bridgwater Trails,D5 South,2025-04-28
 CFS0052790,2025-04-28 22:37:39,Alarm,4,TRUE,Report Taken,38.3,St Aldric,D2 West,2025-04-28
-CFS0052791,2025-04-28 22:42:54,Theft,4,TRUE,Assisted,-16.7,Portage Centre,D1 Downtown,2025-04-28
+CFS0052791,2025-04-28 22:42:54,Theft,4,TRUE,Assisted,16.7,Portage Centre,D1 Downtown,2025-04-28
 CFS0052792,2025-04-28 23:03:30,Domestic,2,TRUE,Report Taken,18.1,Luxton Ridge,D3 North,2025-04-28
 CFS0052793,2025-04-28 23:07:29,Suspicious Person,3,TRUE,Report Taken,26.3,Mynarski North,D3 North,2025-04-28
 CFS0052794,2025-04-28 23:49:00,Alarm,4,TRUE,Advised,78.4,St Aldric,D2 West,2025-04-28
@@ -52838,7 +52838,7 @@ CFS0052836,2025-04-29 15:03:39,Assault,1,TRUE,Advised,7.8,Elmwood South,D4 East,
 CFS0052837,2025-04-29 15:20:02,Theft,4,TRUE,Advised,47.7,Mission Gardens,D4 East,2025-04-29
 CFS0052838,2025-04-29 15:37:51,Domestic,2,TRUE,Report Taken,8.3,St Corbin,D4 East,2025-04-29
 CFS0052839,2025-04-29 15:47:57,Traffic Complaint,4,FALSE,Phone Resolution,,Broadway West,D1 Downtown,2025-04-29
-CFS0052840,2025-04-29 16:16:56,Mental Health,2,TRUE,Report Taken,-15.9,Inkster Gardens,D3 North,2025-04-29
+CFS0052840,2025-04-29 16:16:56,Mental Health,2,TRUE,Report Taken,15.9,Inkster Gardens,D3 North,2025-04-29
 CFS0052841,2025-04-29 16:44:25,Alarm,4,TRUE,Assisted,51.8,Elmwood South,D4 East,2025-04-29
 CFS0052842,2025-04-29 17:42:22,Assault,1,TRUE,Report Taken,8,Central Park North,D1 Downtown,2025-04-29
 CFS0052843,2025-04-29 18:01:41,Disturbance,3,TRUE,Arrest,28.5,Burrows Central,D3 North,2025-04-29
@@ -53125,7 +53125,7 @@ CFS0053123,2025-05-04 06:58:35,Noise,5,TRUE,Assisted,118.9,Mission Gardens,D4 Ea
 CFS0053124,2025-05-04 07:32:02,Domestic,2,TRUE,Report Taken,15.2,Fort Rouge Flats,D5 South,2025-05-04
 CFS0053125,2025-05-04 07:38:19,Theft,4,TRUE,Report Taken,30,Elmwood South,D4 East,2025-05-04
 CFS0053126,2025-05-04 07:49:00,Wellness Check,3,TRUE,Advised,10.6,St Vital Park,D5 South,2025-05-04
-CFS0053127,2025-05-04 08:20:48,Disturbance,3,TRUE,Report Taken,-28.2,Broadway West,D1 Downtown,2025-05-04
+CFS0053127,2025-05-04 08:20:48,Disturbance,3,TRUE,Report Taken,28.2,Broadway West,D1 Downtown,2025-05-04
 CFS0053128,2025-05-04 09:03:58,Mental Health,2,TRUE,Assisted,12,Regent Park,D4 East,2025-05-04
 CFS0053129,2025-05-04 09:11:51,Noise,5,FALSE,Phone Resolution,,Portage Centre,D1 Downtown,2025-05-04
 CFS0053130,2025-05-04 09:26:53,Alarm,4,TRUE,Assisted,43.6,Central Park North,D1 Downtown,2025-05-04
@@ -54404,7 +54404,7 @@ CFS0054402,2025-05-23 08:37:24,Traffic Complaint,4,FALSE,Phone Resolution,,Porta
 CFS0054403,2025-05-23 09:10:45,Traffic Complaint,4,TRUE,Advised,35.1,Portage Centre,D1 Downtown,2025-05-23
 CFS0054404,2025-05-23 09:22:40,Suspicious Person,3,TRUE,Report Taken,14.5,Rail Yards,D1 Downtown,2025-05-23
 CFS0054405,2025-05-23 10:14:15,Theft,4,TRUE,Assisted,217.4,Portage Centre,D1 Downtown,2025-05-23
-CFS0054406,2025-05-23 10:15:57,Assault,1,TRUE,Arrest,-11.9,Portage Centre,D1 Downtown,2025-05-23
+CFS0054406,2025-05-23 10:15:57,Assault,1,TRUE,Arrest,11.9,Portage Centre,D1 Downtown,2025-05-23
 CFS0054407,2025-05-23 10:48:04,Noise,5,FALSE,Phone Resolution,,Sturgeon Creek,D2 West,2025-05-23
 CFS0054408,2025-05-23 10:57:08,Domestic,2,FALSE,Phone Resolution,,Pembina Strip,D5 South,2025-05-23
 CFS0054409,2025-05-23 11:58:07,Suspicious Person,3,TRUE,Arrest,26.1,Pembina Strip,D5 South,2025-05-23
@@ -54838,7 +54838,7 @@ CFS0054836,2025-05-29 21:57:50,Unknown Trouble,2,TRUE,Assisted,7.9,St Aldric,D2 
 CFS0054837,2025-05-29 22:03:23,Weapons,1,TRUE,Assisted,5.8,Pembina Strip,D5 South,2025-05-29
 CFS0054838,2025-05-29 22:21:37,Domestic,2,TRUE,Report Taken,9.2,Portage Centre,D1 Downtown,2025-05-29
 CFS0054839,2025-05-29 22:59:13,Domestic,2,TRUE,Arrest,10,St Aldric,D2 West,2025-05-29
-CFS0054840,2025-05-29 23:08:56,Domestic,2,TRUE,Arrest,-6.9,Point Douglas East,D3 North,2025-05-29
+CFS0054840,2025-05-29 23:08:56,Domestic,2,TRUE,Arrest,6.9,Point Douglas East,D3 North,2025-05-29
 CFS0054841,2025-05-29 23:21:09,Traffic Complaint,4,TRUE,Report Taken,41.7,Inkster Gardens,D3 North,2025-05-29
 CFS0054842,2025-05-30 00:24:18,Mental Health,2,TRUE,Report Taken,31.6,Kildonan Shores,D4 East,2025-05-30
 CFS0054843,2025-05-30 00:40:13,Alarm,4,TRUE,Advised,108.8,Inkster Gardens,D3 North,2025-05-30
@@ -55286,7 +55286,7 @@ CFS0055284,2025-06-05 04:30:42,Disturbance,3,TRUE,Arrest,58.6,Sturgeon Creek,D2 
 CFS0055285,2025-06-05 05:00:02,Theft,4,TRUE,Assisted,39.5,Exchange Quarter,D1 Downtown,2025-06-05
 CFS0055286,2025-06-05 05:29:49,Noise,5,TRUE,Gone on Arrival,218.3,Kirkfield Park,D2 West,2025-06-05
 CFS0055287,2025-06-05 06:19:56,Alarm,4,TRUE,Report Taken,285.6,Linden Woods East,D5 South,2025-06-05
-CFS0055288,2025-06-05 06:43:00,Domestic,2,TRUE,Advised,-13.9,Point Douglas East,D3 North,2025-06-05
+CFS0055288,2025-06-05 06:43:00,Domestic,2,TRUE,Advised,13.9,Point Douglas East,D3 North,2025-06-05
 CFS0055289,2025-06-05 06:44:41,Traffic Complaint,4,FALSE,Phone Resolution,,Pembina Strip,D5 South,2025-06-05
 CFS0055290,2025-06-05 07:24:27,Alarm,4,TRUE,Report Taken,31.4,Inkster Gardens,D3 North,2025-06-05
 CFS0055291,2025-06-05 07:37:57,Disturbance,3,TRUE,Advised,12.9,Burrows Central,D3 North,2025-06-05
@@ -55503,7 +55503,7 @@ CFS0055501,2025-06-08 00:47:10,Suspicious Person,3,TRUE,Gone on Arrival,37.6,Ink
 CFS0055502,2025-06-08 01:10:34,Mental Health,2,FALSE,Referred - Crisis Line,,St Vital Park,D5 South,2025-06-08
 CFS0055503,2025-06-08 01:40:43,Assault,1,TRUE,Gone on Arrival,7.3,Assiniboine Bend,D2 West,2025-06-08
 CFS0055504,2025-06-08 01:43:55,Theft,4,TRUE,Report Taken,33.8,Burrows Central,D3 North,2025-06-08
-CFS0055505,2025-06-08 01:50:05,Disturbance,3,TRUE,Report Taken,-39.3,Tuxford Heights,D2 West,2025-06-08
+CFS0055505,2025-06-08 01:50:05,Disturbance,3,TRUE,Report Taken,39.3,Tuxford Heights,D2 West,2025-06-08
 CFS0055506,2025-06-08 02:10:34,Suspicious Person,3,TRUE,Report Taken,32.4,Waverley Heights,D5 South,2025-06-08
 CFS0055507,2025-06-08 03:30:07,Assault,1,TRUE,Report Taken,18.3,St Vital Park,D5 South,2025-06-08
 CFS0055508,2025-06-08 03:40:38,Domestic,2,TRUE,Report Taken,32.3,Elmwood South,D4 East,2025-06-08
@@ -56035,7 +56035,7 @@ CFS0056033,2025-06-15 14:24:13,Assault,1,TRUE,Report Taken,9.2,Pembina Strip,D5 
 CFS0056034,2025-06-15 14:39:35,Disturbance,3,TRUE,Advised,17.9,Transcona Village,D4 East,2025-06-15
 CFS0056035,2025-06-15 15:04:49,Wellness Check,3,FALSE,Phone Resolution,,Broadway West,D1 Downtown,2025-06-15
 CFS0056036,2025-06-15 15:16:36,Domestic,2,FALSE,Phone Resolution,,Fort Rouge Flats,D5 South,2025-06-15
-CFS0056037,2025-06-15 15:16:54,Alarm,4,TRUE,Assisted,-42.7,St Brenna,D3 North,2025-06-15
+CFS0056037,2025-06-15 15:16:54,Alarm,4,TRUE,Assisted,42.7,St Brenna,D3 North,2025-06-15
 CFS0056038,2025-06-15 15:29:59,Mental Health,2,FALSE,Referred - Crisis Line,,Point Douglas East,D3 North,2025-06-15
 CFS0056039,2025-06-15 15:59:54,Noise,5,TRUE,Report Taken,50.5,St Corbin,D4 East,2025-06-15
 CFS0056040,2025-06-15 16:26:12,Traffic Complaint,4,FALSE,Phone Resolution,,Mission Gardens,D4 East,2025-06-15
@@ -56141,7 +56141,7 @@ CFS0056139,2025-06-16 22:47:22,Theft,4,TRUE,Arrest,49.4,Transcona Village,D4 Eas
 CFS0056140,2025-06-16 23:36:07,Suspicious Person,3,TRUE,Report Taken,14.4,Elmwood South,D4 East,2025-06-16
 CFS0056141,2025-06-16 23:42:51,Wellness Check,3,TRUE,Assisted,20.9,Burrows Central,D3 North,2025-06-16
 CFS0056142,2025-06-16 23:54:40,Alarm,4,FALSE,Phone Resolution,,Fort Rouge Flats,D5 South,2025-06-16
-CFS0056143,2025-06-17 00:01:47,Noise,5,TRUE,Report Taken,-191.6,Point Douglas East,D3 North,2025-06-17
+CFS0056143,2025-06-17 00:01:47,Noise,5,TRUE,Report Taken,191.6,Point Douglas East,D3 North,2025-06-17
 CFS0056144,2025-06-17 00:28:24,Suspicious Person,3,TRUE,Report Taken,38,Burrows Central,D3 North,2025-06-17
 CFS0056145,2025-06-17 00:35:30,Noise,5,FALSE,Phone Resolution,,Exchange Quarter,D1 Downtown,2025-06-17
 CFS0056146,2025-06-17 00:40:29,Disturbance,3,TRUE,Report Taken,25.2,St Vital Park,D5 South,2025-06-17
@@ -56448,14 +56448,14 @@ CFS0056446,2025-06-21 12:11:33,Missing Person,2,TRUE,Report Taken,35.2,Broadway 
 CFS0056447,2025-06-21 12:20:55,Theft,4,TRUE,Report Taken,60.7,Inkster Gardens,D3 North,2025-06-21
 CFS0056448,2025-06-21 12:23:11,Weapons,1,TRUE,Report Taken,4.7,Broadway West,D1 Downtown,2025-06-21
 CFS0056449,2025-06-21 12:23:18,Mental Health,2,FALSE,Referred - Crisis Line,,Burrows Central,D3 North,2025-06-21
-CFS0056450,2025-06-21 12:25:22,Wellness Check,3,TRUE,Assisted,-54.6,Inkster Gardens,D3 North,2025-06-21
+CFS0056450,2025-06-21 12:25:22,Wellness Check,3,TRUE,Assisted,54.6,Inkster Gardens,D3 North,2025-06-21
 CFS0056451,2025-06-21 12:25:55,Domestic,2,TRUE,Gone on Arrival,10.2,Mission Gardens,D4 East,2025-06-21
 CFS0056452,2025-06-21 13:11:26,Disturbance,3,TRUE,Assisted,41.3,Elmwood South,D4 East,2025-06-21
 CFS0056453,2025-06-21 13:30:47,Disturbance,3,TRUE,Report Taken,24.6,Kildonan Shores,D4 East,2025-06-21
 CFS0056454,2025-06-21 14:05:45,Suspicious Person,3,TRUE,Report Taken,11.4,Kirkfield Park,D2 West,2025-06-21
 CFS0056455,2025-06-21 14:50:55,Unknown Trouble,2,TRUE,Advised,27.3,Luxton Ridge,D3 North,2025-06-21
 CFS0056456,2025-06-21 14:59:21,Traffic Complaint,4,FALSE,Phone Resolution,,Broadway West,D1 Downtown,2025-06-21
-CFS0056457,2025-06-21 15:31:30,Suspicious Person,3,TRUE,Arrest,-42.4,Elmwood South,D4 East,2025-06-21
+CFS0056457,2025-06-21 15:31:30,Suspicious Person,3,TRUE,Arrest,42.4,Elmwood South,D4 East,2025-06-21
 CFS0056458,2025-06-21 15:46:47,Alarm,4,FALSE,Phone Resolution,,Fort Rouge Flats,D5 South,2025-06-21
 CFS0056459,2025-06-21 15:48:00,Assault,1,TRUE,Advised,5.3,St Aldric,D2 West,2025-06-21
 CFS0056460,2025-06-21 15:51:33,Noise,5,TRUE,Report Taken,85.8,Point Douglas East,D3 North,2025-06-21
@@ -57017,7 +57017,7 @@ CFS0057015,2025-06-28 22:53:08,Mental Health,2,FALSE,Referred - Crisis Line,,Poi
 CFS0057016,2025-06-28 23:46:48,Alarm,4,TRUE,Assisted,68.7,Burrows Central,D3 North,2025-06-28
 CFS0057017,2025-06-29 00:01:07,Disturbance,3,TRUE,Advised,26.2,Burrows Central,D3 North,2025-06-29
 CFS0057018,2025-06-29 00:07:03,Traffic Complaint,4,TRUE,Advised,48.6,Burrows Central,D3 North,2025-06-29
-CFS0057019,2025-06-29 00:15:00,Noise,5,TRUE,Advised,-43.2,Point Douglas East,D3 North,2025-06-29
+CFS0057019,2025-06-29 00:15:00,Noise,5,TRUE,Advised,43.2,Point Douglas East,D3 North,2025-06-29
 CFS0057020,2025-06-29 00:28:20,Traffic Complaint,4,TRUE,Advised,15.3,Portage Centre,D1 Downtown,2025-06-29
 CFS0057021,2025-06-29 00:36:33,Traffic Complaint,4,TRUE,Advised,125.2,St Aldric,D2 West,2025-06-29
 CFS0057022,2025-06-29 00:39:08,Traffic Complaint,4,FALSE,Phone Resolution,,Point Douglas East,D3 North,2025-06-29
@@ -57205,7 +57205,7 @@ CFS0057203,2025-07-01 22:44:33,Suspicious Person,3,TRUE,Assisted,48.6,Transcona 
 CFS0057204,2025-07-01 22:57:45,Traffic Complaint,4,TRUE,Report Taken,28,Inkster Gardens,D3 North,2025-07-01
 CFS0057205,2025-07-01 23:12:17,Noise,5,FALSE,Phone Resolution,,Inkster Gardens,D3 North,2025-07-01
 CFS0057206,2025-07-01 23:13:17,Disturbance,3,TRUE,Report Taken,6.9,St Aldric,D2 West,2025-07-01
-CFS0057207,2025-07-01 23:48:37,Theft,4,TRUE,Gone on Arrival,-16.8,Exchange Quarter,D1 Downtown,2025-07-01
+CFS0057207,2025-07-01 23:48:37,Theft,4,TRUE,Gone on Arrival,16.8,Exchange Quarter,D1 Downtown,2025-07-01
 CFS0057208,2025-07-01 23:55:33,Suspicious Person,3,TRUE,Advised,54.8,Assiniboine Bend,D2 West,2025-07-01
 CFS0057209,2025-07-02 00:03:44,Suspicious Person,3,TRUE,Advised,11.8,Portage Centre,D1 Downtown,2025-07-02
 CFS0057210,2025-07-02 00:32:25,Disturbance,3,TRUE,Report Taken,15.7,Burrows Central,D3 North,2025-07-02
@@ -57301,7 +57301,7 @@ CFS0057299,2025-07-03 11:34:53,Theft,4,TRUE,Advised,36.2,Regent Park,D4 East,202
 CFS0057300,2025-07-03 11:38:55,Unknown Trouble,2,TRUE,Advised,14.2,Point Douglas East,D3 North,2025-07-03
 CFS0057301,2025-07-03 12:20:00,Traffic Complaint,4,TRUE,Report Taken,95.7,Linden Woods East,D5 South,2025-07-03
 CFS0057302,2025-07-03 12:20:24,Domestic,2,TRUE,Assisted,15.6,Pembina Strip,D5 South,2025-07-03
-CFS0057303,2025-07-03 13:04:50,Weapons,1,TRUE,Report Taken,-8.7,St Vital Park,D5 South,2025-07-03
+CFS0057303,2025-07-03 13:04:50,Weapons,1,TRUE,Report Taken,8.7,St Vital Park,D5 South,2025-07-03
 CFS0057304,2025-07-03 13:14:54,Domestic,2,TRUE,Arrest,19.4,Waverley Heights,D5 South,2025-07-03
 CFS0057305,2025-07-03 13:40:06,Alarm,4,TRUE,Advised,127.9,Assiniboine Bend,D2 West,2025-07-03
 CFS0057306,2025-07-03 14:06:39,Unknown Trouble,2,TRUE,Report Taken,9.7,Portage Centre,D1 Downtown,2025-07-03
@@ -58057,7 +58057,7 @@ CFS0058055,2025-07-13 13:11:03,Traffic Complaint,4,FALSE,Phone Resolution,,Excha
 CFS0058056,2025-07-13 13:36:45,Assault,1,TRUE,Report Taken,3.8,Exchange Quarter,D1 Downtown,2025-07-13
 CFS0058057,2025-07-13 13:55:31,Noise,5,TRUE,Assisted,91.6,Assiniboine Bend,D2 West,2025-07-13
 CFS0058058,2025-07-13 14:12:19,Noise,5,TRUE,Assisted,29.7,Rail Yards,D1 Downtown,2025-07-13
-CFS0058059,2025-07-13 14:23:25,Alarm,4,TRUE,Assisted,-51.2,Burrows Central,D3 North,2025-07-13
+CFS0058059,2025-07-13 14:23:25,Alarm,4,TRUE,Assisted,51.2,Burrows Central,D3 North,2025-07-13
 CFS0058060,2025-07-13 14:30:08,Disturbance,3,TRUE,Report Taken,28.1,Exchange Quarter,D1 Downtown,2025-07-13
 CFS0058061,2025-07-13 15:49:36,Theft,4,TRUE,Report Taken,43.5,Portage Centre,D1 Downtown,2025-07-13
 CFS0058062,2025-07-13 16:10:41,Noise,5,FALSE,Phone Resolution,,Burrows Central,D3 North,2025-07-13
@@ -58082,7 +58082,7 @@ CFS0058080,2025-07-13 21:48:00,Traffic Complaint,4,TRUE,Report Taken,71.5,Linden
 CFS0058081,2025-07-13 22:53:21,Domestic,2,TRUE,Assisted,4.6,Portage Centre,D1 Downtown,2025-07-13
 CFS0058082,2025-07-13 23:52:00,Suspicious Person,3,TRUE,Report Taken,35.3,Westwood Flats,D2 West,2025-07-13
 CFS0058083,2025-07-14 00:05:13,Unknown Trouble,2,TRUE,Advised,8.6,Point Douglas East,D3 North,2025-07-14
-CFS0058084,2025-07-14 00:21:52,Missing Person,2,TRUE,Advised,-7,Point Douglas East,D3 North,2025-07-14
+CFS0058084,2025-07-14 00:21:52,Missing Person,2,TRUE,Advised,7,Point Douglas East,D3 North,2025-07-14
 CFS0058085,2025-07-14 00:24:25,Traffic Complaint,4,TRUE,Report Taken,36.6,Central Park North,D1 Downtown,2025-07-14
 CFS0058086,2025-07-14 00:48:35,Disturbance,3,FALSE,Phone Resolution,,Central Park North,D1 Downtown,2025-07-14
 CFS0058087,2025-07-14 00:49:11,Missing Person,2,TRUE,Arrest,6.4,Inkster Gardens,D3 North,2025-07-14
@@ -58752,7 +58752,7 @@ CFS0058750,2025-07-23 16:44:14,Wellness Check,3,TRUE,Assisted,16.9,Tuxford Heigh
 CFS0058751,2025-07-23 16:50:34,Unknown Trouble,2,TRUE,Report Taken,12.8,St Brenna,D3 North,2025-07-23
 CFS0058752,2025-07-23 17:02:20,Mental Health,2,FALSE,Referred - Crisis Line,,Richmond Lakes,D5 South,2025-07-23
 CFS0058753,2025-07-23 17:02:25,Domestic,2,TRUE,Assisted,4.4,Broadway West,D1 Downtown,2025-07-23
-CFS0058754,2025-07-23 17:09:20,Domestic,2,TRUE,Report Taken,-13.4,Broadway West,D1 Downtown,2025-07-23
+CFS0058754,2025-07-23 17:09:20,Domestic,2,TRUE,Report Taken,13.4,Broadway West,D1 Downtown,2025-07-23
 CFS0058755,2025-07-23 17:22:00,Disturbance,3,TRUE,Advised,24.3,Broadway West,D1 Downtown,2025-07-23
 CFS0058756,2025-07-23 17:45:00,Suspicious Person,3,TRUE,Gone on Arrival,61.3,Westwood Flats,D2 West,2025-07-23
 CFS0058757,2025-07-23 17:47:31,Disturbance,3,TRUE,Advised,39.4,Regent Park,D4 East,2025-07-23
@@ -58891,7 +58891,7 @@ CFS0058889,2025-07-25 13:26:18,Mental Health,2,TRUE,Advised,17,Burrows Central,D
 CFS0058890,2025-07-25 13:34:00,Domestic,2,TRUE,Gone on Arrival,4.8,Broadway West,D1 Downtown,2025-07-25
 CFS0058891,2025-07-25 13:50:43,Mental Health,2,TRUE,Advised,13.9,Central Park North,D1 Downtown,2025-07-25
 CFS0058892,2025-07-25 14:12:15,Domestic,2,TRUE,Report Taken,27.1,Point Douglas East,D3 North,2025-07-25
-CFS0058893,2025-07-25 14:34:47,Noise,5,TRUE,Gone on Arrival,-42.9,Central Park North,D1 Downtown,2025-07-25
+CFS0058893,2025-07-25 14:34:47,Noise,5,TRUE,Gone on Arrival,42.9,Central Park North,D1 Downtown,2025-07-25
 CFS0058894,2025-07-25 14:36:08,Domestic,2,TRUE,Report Taken,20.9,St Aldric,D2 West,2025-07-25
 CFS0058895,2025-07-25 14:37:01,Wellness Check,3,TRUE,Assisted,27.7,Inkster Gardens,D3 North,2025-07-25
 CFS0058896,2025-07-25 14:54:38,Unknown Trouble,2,FALSE,Phone Resolution,,Pembina Strip,D5 South,2025-07-25
@@ -59166,7 +59166,7 @@ CFS0059164,2025-07-29 17:07:11,Disturbance,3,TRUE,Assisted,24.5,Point Douglas Ea
 CFS0059165,2025-07-29 17:38:49,Traffic Complaint,4,TRUE,Advised,58.7,Point Douglas East,D3 North,2025-07-29
 CFS0059166,2025-07-29 17:54:07,Disturbance,3,TRUE,Advised,5.5,St Aldric,D2 West,2025-07-29
 CFS0059167,2025-07-29 19:12:00,Suspicious Person,3,TRUE,Assisted,24.7,Broadway West,D1 Downtown,2025-07-29
-CFS0059168,2025-07-29 19:14:34,Disturbance,3,TRUE,Advised,-39.4,Point Douglas East,D3 North,2025-07-29
+CFS0059168,2025-07-29 19:14:34,Disturbance,3,TRUE,Advised,39.4,Point Douglas East,D3 North,2025-07-29
 CFS0059169,2025-07-29 19:26:00,Disturbance,3,TRUE,Advised,16.7,Broadway West,D1 Downtown,2025-07-29
 CFS0059170,2025-07-29 19:38:27,Traffic Complaint,4,TRUE,Gone on Arrival,41.3,Burrows Central,D3 North,2025-07-29
 CFS0059171,2025-07-29 20:02:26,Assault,1,FALSE,Phone Resolution,,Pembina Strip,D5 South,2025-07-29
@@ -59209,7 +59209,7 @@ CFS0059207,2025-07-30 07:14:26,Unknown Trouble,2,TRUE,Report Taken,6.9,Central P
 CFS0059208,2025-07-30 07:33:45,Unknown Trouble,2,TRUE,Arrest,4.1,Luxton Ridge,D3 North,2025-07-30
 CFS0059209,2025-07-30 08:49:32,Traffic Complaint,4,TRUE,Arrest,80.4,Inkster Gardens,D3 North,2025-07-30
 CFS0059210,2025-07-30 09:06:11,Mental Health,2,TRUE,Advised,3.7,Central Park North,D1 Downtown,2025-07-30
-CFS0059211,2025-07-30 09:15:17,Traffic Complaint,4,TRUE,Gone on Arrival,-38.2,St Aldric,D2 West,2025-07-30
+CFS0059211,2025-07-30 09:15:17,Traffic Complaint,4,TRUE,Gone on Arrival,38.2,St Aldric,D2 West,2025-07-30
 CFS0059212,2025-07-30 09:25:00,Disturbance,3,TRUE,Report Taken,62.5,Portage Centre,D1 Downtown,2025-07-30
 CFS0059213,2025-07-30 09:33:11,Disturbance,3,FALSE,Phone Resolution,,Mission Gardens,D4 East,2025-07-30
 CFS0059214,2025-07-30 09:41:21,Unknown Trouble,2,TRUE,Advised,8.4,Inkster Gardens,D3 North,2025-07-30
@@ -60410,7 +60410,7 @@ CFS0060408,2025-08-17 03:42:45,Alarm,4,TRUE,Report Taken,26.6,Transcona Village,
 CFS0060409,2025-08-17 03:49:01,Missing Person,2,TRUE,Report Taken,6.5,Broadway West,D1 Downtown,2025-08-17
 CFS0060410,2025-08-17 04:16:17,Traffic Complaint,4,TRUE,Assisted,17,Portage Centre,D1 Downtown,2025-08-17
 CFS0060411,2025-08-17 04:18:00,Mental Health,2,TRUE,Arrest,15.5,Linden Woods East,D5 South,2025-08-17
-CFS0060412,2025-08-17 04:59:25,Suspicious Person,3,TRUE,Report Taken,-12.1,Burrows Central,D3 North,2025-08-17
+CFS0060412,2025-08-17 04:59:25,Suspicious Person,3,TRUE,Report Taken,12.1,Burrows Central,D3 North,2025-08-17
 CFS0060413,2025-08-17 05:08:40,Traffic Complaint,4,TRUE,Report Taken,93.8,Westwood Flats,D2 West,2025-08-17
 CFS0060414,2025-08-17 06:09:48,Mental Health,2,TRUE,Assisted,14.8,Tuxford Heights,D2 West,2025-08-17
 CFS0060415,2025-08-17 06:12:58,Disturbance,3,TRUE,Report Taken,52.2,St Corbin,D4 East,2025-08-17
@@ -60631,7 +60631,7 @@ CFS0060629,2025-08-20 03:51:56,Domestic,2,TRUE,Advised,13.5,Mission Gardens,D4 E
 CFS0060630,2025-08-20 03:54:09,Traffic Complaint,4,TRUE,Assisted,48.8,Richmond Lakes,D5 South,2025-08-20
 CFS0060631,2025-08-20 04:40:52,Wellness Check,3,TRUE,Gone on Arrival,22.8,Portage Centre,D1 Downtown,2025-08-20
 CFS0060632,2025-08-20 05:00:51,Assault,1,TRUE,Report Taken,10.9,Kirkfield Park,D2 West,2025-08-20
-CFS0060633,2025-08-20 05:37:32,Suspicious Person,3,TRUE,Advised,-23.8,Portage Centre,D1 Downtown,2025-08-20
+CFS0060633,2025-08-20 05:37:32,Suspicious Person,3,TRUE,Advised,23.8,Portage Centre,D1 Downtown,2025-08-20
 CFS0060634,2025-08-20 05:38:47,Mental Health,2,FALSE,Referred - Crisis Line,,Burrows Central,D3 North,2025-08-20
 CFS0060635,2025-08-20 06:01:42,Alarm,4,TRUE,Gone on Arrival,31.6,St Aldric,D2 West,2025-08-20
 CFS0060636,2025-08-20 06:32:29,Assault,1,TRUE,Assisted,4.5,Burrows Central,D3 North,2025-08-20
@@ -60841,7 +60841,7 @@ CFS0060839,2025-08-23 07:09:36,Theft,4,TRUE,Advised,55.6,Point Douglas East,D3 N
 CFS0060840,2025-08-23 07:10:19,Assault,1,TRUE,Arrest,31.4,Pembina Strip,D5 South,2025-08-23
 CFS0060841,2025-08-23 07:33:53,Traffic Complaint,4,FALSE,Phone Resolution,,Regent Park,D4 East,2025-08-23
 CFS0060842,2025-08-23 08:45:50,Wellness Check,3,TRUE,Arrest,26.8,Pembina Strip,D5 South,2025-08-23
-CFS0060843,2025-08-23 08:48:36,Weapons,1,TRUE,Report Taken,-4.5,Burrows Central,D3 North,2025-08-23
+CFS0060843,2025-08-23 08:48:36,Weapons,1,TRUE,Report Taken,4.5,Burrows Central,D3 North,2025-08-23
 CFS0060844,2025-08-23 09:55:20,Suspicious Person,3,TRUE,Report Taken,63.7,Pembina Strip,D5 South,2025-08-23
 CFS0060845,2025-08-23 10:09:50,Noise,5,TRUE,Advised,160.8,Central Park North,D1 Downtown,2025-08-23
 CFS0060846,2025-08-23 10:14:32,Disturbance,3,TRUE,Gone on Arrival,26.2,Broadway West,D1 Downtown,2025-08-23
@@ -62374,7 +62374,7 @@ CFS0062372,2025-09-14 07:52:07,Theft,4,FALSE,Phone Resolution,,Kildonan Shores,D
 CFS0062373,2025-09-14 07:53:53,Theft,4,TRUE,Arrest,41.3,Central Park North,D1 Downtown,2025-09-14
 CFS0062374,2025-09-14 08:02:37,Suspicious Person,3,TRUE,Arrest,42.7,Portage Centre,D1 Downtown,2025-09-14
 CFS0062375,2025-09-14 08:21:31,Noise,5,FALSE,Phone Resolution,,Point Douglas East,D3 North,2025-09-14
-CFS0062376,2025-09-14 08:23:01,Noise,5,TRUE,Assisted,-105.2,Elmwood South,D4 East,2025-09-14
+CFS0062376,2025-09-14 08:23:01,Noise,5,TRUE,Assisted,105.2,Elmwood South,D4 East,2025-09-14
 CFS0062377,2025-09-14 08:24:35,Domestic,2,TRUE,Advised,7.4,Elmwood South,D4 East,2025-09-14
 CFS0062378,2025-09-14 08:59:40,Weapons,1,TRUE,Advised,12.4,Mynarski North,D3 North,2025-09-14
 CFS0062379,2025-09-14 09:13:00,Theft,4,TRUE,Advised,68.2,Portage Centre,D1 Downtown,2025-09-14
@@ -62512,7 +62512,7 @@ CFS0062510,2025-09-16 07:03:45,Mental Health,2,TRUE,Advised,25.5,Luxton Ridge,D3
 CFS0062511,2025-09-16 07:09:30,Disturbance,3,FALSE,Phone Resolution,,Mission Gardens,D4 East,2025-09-16
 CFS0062512,2025-09-16 07:46:48,Wellness Check,3,TRUE,Assisted,34.7,St Corbin,D4 East,2025-09-16
 CFS0062513,2025-09-16 08:33:46,Missing Person,2,TRUE,Report Taken,6.5,Portage Centre,D1 Downtown,2025-09-16
-CFS0062514,2025-09-16 08:46:21,Theft,4,TRUE,Report Taken,-70.4,Burrows Central,D3 North,2025-09-16
+CFS0062514,2025-09-16 08:46:21,Theft,4,TRUE,Report Taken,70.4,Burrows Central,D3 North,2025-09-16
 CFS0062515,2025-09-16 09:11:51,Alarm,4,TRUE,Assisted,77.2,St Vital Park,D5 South,2025-09-16
 CFS0062516,2025-09-16 09:12:00,Assault,1,TRUE,Gone on Arrival,11.5,Pembina Strip,D5 South,2025-09-16
 CFS0062517,2025-09-16 09:33:10,Domestic,2,TRUE,Assisted,27.2,St Vital Park,D5 South,2025-09-16
@@ -63251,7 +63251,7 @@ CFS0063249,2025-09-26 23:40:30,Theft,4,FALSE,Phone Resolution,,Elmwood South,D4 
 CFS0063250,2025-09-26 23:53:01,Disturbance,3,TRUE,Advised,26.2,Assiniboine Bend,D2 West,2025-09-26
 CFS0063251,2025-09-27 00:11:29,Traffic Complaint,4,TRUE,Gone on Arrival,54.6,Inkster Gardens,D3 North,2025-09-27
 CFS0063252,2025-09-27 00:33:36,Theft,4,FALSE,Phone Resolution,,Elmwood South,D4 East,2025-09-27
-CFS0063253,2025-09-27 01:34:53,Disturbance,3,TRUE,Report Taken,-80.4,Point Douglas East,D3 North,2025-09-27
+CFS0063253,2025-09-27 01:34:53,Disturbance,3,TRUE,Report Taken,80.4,Point Douglas East,D3 North,2025-09-27
 CFS0063254,2025-09-27 01:54:41,Assault,1,TRUE,Arrest,8.1,Broadway West,D1 Downtown,2025-09-27
 CFS0063255,2025-09-27 02:06:24,Mental Health,2,TRUE,Advised,9,St Vital Park,D5 South,2025-09-27
 CFS0063256,2025-09-27 02:36:00,Domestic,2,TRUE,Advised,5.4,Exchange Quarter,D1 Downtown,2025-09-27
@@ -63383,7 +63383,7 @@ CFS0063381,2025-09-29 03:41:32,Traffic Complaint,4,TRUE,Gone on Arrival,109.8,St
 CFS0063382,2025-09-29 03:47:27,Theft,4,TRUE,Report Taken,63.2,Pembina Strip,D5 South,2025-09-29
 CFS0063383,2025-09-29 03:48:39,Missing Person,2,TRUE,Arrest,4.4,Burrows Central,D3 North,2025-09-29
 CFS0063384,2025-09-29 03:49:31,Weapons,1,TRUE,Assisted,10.1,Point Douglas East,D3 North,2025-09-29
-CFS0063385,2025-09-29 03:53:37,Alarm,4,TRUE,Report Taken,-58.1,St Aldric,D2 West,2025-09-29
+CFS0063385,2025-09-29 03:53:37,Alarm,4,TRUE,Report Taken,58.1,St Aldric,D2 West,2025-09-29
 CFS0063386,2025-09-29 04:40:00,Alarm,4,TRUE,Advised,57.6,Central Park North,D1 Downtown,2025-09-29
 CFS0063387,2025-09-29 05:38:28,Traffic Complaint,4,TRUE,Assisted,51.5,St Brenna,D3 North,2025-09-29
 CFS0063388,2025-09-29 05:45:02,Disturbance,3,TRUE,Assisted,42.1,Westwood Flats,D2 West,2025-09-29
@@ -63979,7 +63979,7 @@ CFS0063977,2025-10-08 09:44:58,Assault,1,TRUE,Gone on Arrival,10.5,Pembina Strip
 CFS0063978,2025-10-08 09:45:36,Noise,5,FALSE,Phone Resolution,,Waverley Heights,D5 South,2025-10-08
 CFS0063979,2025-10-08 09:59:51,Traffic Complaint,4,TRUE,Advised,23.1,Portage Centre,D1 Downtown,2025-10-08
 CFS0063980,2025-10-08 10:07:00,Theft,4,FALSE,Phone Resolution,,Point Douglas East,D3 North,2025-10-08
-CFS0063981,2025-10-08 10:28:05,Assault,1,TRUE,Report Taken,-5.1,Burrows Central,D3 North,2025-10-08
+CFS0063981,2025-10-08 10:28:05,Assault,1,TRUE,Report Taken,5.1,Burrows Central,D3 North,2025-10-08
 CFS0063982,2025-10-08 10:45:47,Noise,5,TRUE,Report Taken,152.1,Pembina Strip,D5 South,2025-10-08
 CFS0063983,2025-10-08 11:55:00,Unknown Trouble,2,TRUE,Advised,17.3,St Vital Park,D5 South,2025-10-08
 CFS0063984,2025-10-08 12:03:40,Domestic,2,TRUE,Gone on Arrival,11.1,Pembina Strip,D5 South,2025-10-08
@@ -65545,7 +65545,7 @@ CFS0065543,2025-11-02 16:42:00,Suspicious Person,3,FALSE,Phone Resolution,,Excha
 CFS0065544,2025-11-02 16:54:59,Disturbance,3,TRUE,Report Taken,30.2,Inkster Gardens,D3 North,2025-11-02
 CFS0065545,2025-11-02 17:09:00,Theft,4,TRUE,Report Taken,120.4,St Corbin,D4 East,2025-11-02
 CFS0065546,2025-11-02 17:15:45,Traffic Complaint,4,FALSE,Phone Resolution,,Assiniboine Bend,D2 West,2025-11-02
-CFS0065547,2025-11-02 18:22:34,Domestic,2,TRUE,Report Taken,-8.2,Elmwood South,D4 East,2025-11-02
+CFS0065547,2025-11-02 18:22:34,Domestic,2,TRUE,Report Taken,8.2,Elmwood South,D4 East,2025-11-02
 CFS0065548,2025-11-02 18:23:15,Suspicious Person,3,TRUE,Advised,31.9,Fort Rouge Flats,D5 South,2025-11-02
 CFS0065549,2025-11-02 18:34:29,Mental Health,2,TRUE,Report Taken,10.8,Transcona Village,D4 East,2025-11-02
 CFS0065550,2025-11-02 18:36:14,Disturbance,3,TRUE,Arrest,23.8,Portage Centre,D1 Downtown,2025-11-02
@@ -65716,7 +65716,7 @@ CFS0065714,2025-11-05 11:58:50,Mental Health,2,FALSE,Referred - Crisis Line,,St 
 CFS0065715,2025-11-05 12:48:26,Disturbance,3,TRUE,Advised,15.5,Portage Centre,D1 Downtown,2025-11-05
 CFS0065716,2025-11-05 12:57:57,Suspicious Person,3,TRUE,Assisted,17.4,St Aldric,D2 West,2025-11-05
 CFS0065717,2025-11-05 13:03:02,Unknown Trouble,2,FALSE,Phone Resolution,,Inkster Gardens,D3 North,2025-11-05
-CFS0065718,2025-11-05 13:15:00,Disturbance,3,TRUE,Report Taken,-42.4,Broadway West,D1 Downtown,2025-11-05
+CFS0065718,2025-11-05 13:15:00,Disturbance,3,TRUE,Report Taken,42.4,Broadway West,D1 Downtown,2025-11-05
 CFS0065719,2025-11-05 13:20:35,Wellness Check,3,TRUE,Gone on Arrival,14.9,Mynarski North,D3 North,2025-11-05
 CFS0065720,2025-11-05 13:26:00,Traffic Complaint,4,TRUE,Advised,50.6,Fort Rouge Flats,D5 South,2025-11-05
 CFS0065721,2025-11-05 15:13:48,Traffic Complaint,4,FALSE,Phone Resolution,,Kildonan Shores,D4 East,2025-11-05
@@ -66018,7 +66018,7 @@ CFS0066016,2025-11-10 12:45:00,Traffic Complaint,4,FALSE,Phone Resolution,,Kildo
 CFS0066017,2025-11-10 12:55:57,Domestic,2,TRUE,Arrest,16.2,Pembina Strip,D5 South,2025-11-10
 CFS0066018,2025-11-10 13:01:02,Theft,4,TRUE,Advised,40.3,Portage Centre,D1 Downtown,2025-11-10
 CFS0066019,2025-11-10 13:39:06,Assault,1,TRUE,Report Taken,3.1,St Vital Park,D5 South,2025-11-10
-CFS0066020,2025-11-10 14:37:59,Disturbance,3,TRUE,Report Taken,-43.6,Inkster Gardens,D3 North,2025-11-10
+CFS0066020,2025-11-10 14:37:59,Disturbance,3,TRUE,Report Taken,43.6,Inkster Gardens,D3 North,2025-11-10
 CFS0066021,2025-11-10 15:06:00,Alarm,4,TRUE,Report Taken,99.7,Sturgeon Creek,D2 West,2025-11-10
 CFS0066022,2025-11-10 15:30:12,Suspicious Person,3,TRUE,Report Taken,21.8,Point Douglas East,D3 North,2025-11-10
 CFS0066023,2025-11-10 15:47:01,Disturbance,3,TRUE,Report Taken,21.8,Fort Rouge Flats,D5 South,2025-11-10
@@ -66232,7 +66232,7 @@ CFS0066230,2025-11-14 05:10:10,Domestic,2,TRUE,Assisted,8.8,Kirkfield Park,D2 We
 CFS0066231,2025-11-14 05:52:14,Missing Person,2,FALSE,Phone Resolution,,Selkirk Mews,D3 North,2025-11-14
 CFS0066232,2025-11-14 05:58:56,Missing Person,2,TRUE,Assisted,12,Central Park North,D1 Downtown,2025-11-14
 CFS0066233,2025-11-14 06:41:00,Traffic Complaint,4,TRUE,Assisted,42.7,Exchange Quarter,D1 Downtown,2025-11-14
-CFS0066234,2025-11-14 07:04:29,Disturbance,3,TRUE,Advised,-51.5,St Vital Park,D5 South,2025-11-14
+CFS0066234,2025-11-14 07:04:29,Disturbance,3,TRUE,Advised,51.5,St Vital Park,D5 South,2025-11-14
 CFS0066235,2025-11-14 07:55:10,Traffic Complaint,4,FALSE,Phone Resolution,,Portage Centre,D1 Downtown,2025-11-14
 CFS0066236,2025-11-14 08:11:48,Assault,1,TRUE,Advised,8,Transcona Village,D4 East,2025-11-14
 CFS0066237,2025-11-14 08:39:27,Disturbance,3,TRUE,Advised,40.9,Inkster Gardens,D3 North,2025-11-14
@@ -66829,7 +66829,7 @@ CFS0066827,2025-11-25 01:07:04,Unknown Trouble,2,TRUE,Advised,39.3,Fort Rouge Fl
 CFS0066828,2025-11-25 01:07:36,Disturbance,3,TRUE,Report Taken,34,Central Park North,D1 Downtown,2025-11-25
 CFS0066829,2025-11-25 01:30:28,Mental Health,2,FALSE,Referred - Crisis Line,,Pembina Strip,D5 South,2025-11-25
 CFS0066830,2025-11-25 02:02:00,Mental Health,2,TRUE,Report Taken,18.1,Elmwood South,D4 East,2025-11-25
-CFS0066831,2025-11-25 02:45:50,Mental Health,2,TRUE,Gone on Arrival,-8.5,Elmwood South,D4 East,2025-11-25
+CFS0066831,2025-11-25 02:45:50,Mental Health,2,TRUE,Gone on Arrival,8.5,Elmwood South,D4 East,2025-11-25
 CFS0066832,2025-11-25 03:30:32,Suspicious Person,3,TRUE,Advised,16.5,Transcona Village,D4 East,2025-11-25
 CFS0066833,2025-11-25 03:55:00,Alarm,4,FALSE,Phone Resolution,,Tuxford Heights,D2 West,2025-11-25
 CFS0066834,2025-11-25 04:14:40,Traffic Complaint,4,FALSE,Phone Resolution,,Point Douglas East,D3 North,2025-11-25
@@ -66942,7 +66942,7 @@ CFS0066940,2025-11-27 03:38:13,Domestic,2,TRUE,Gone on Arrival,9.7,Pembina Strip
 CFS0066941,2025-11-27 03:52:22,Domestic,2,TRUE,Advised,7.8,Portage Centre,D1 Downtown,2025-11-27
 CFS0066942,2025-11-27 04:04:00,Disturbance,3,TRUE,Report Taken,22.9,Fort Rouge Flats,D5 South,2025-11-27
 CFS0066943,2025-11-27 04:08:14,Traffic Complaint,4,TRUE,Gone on Arrival,118.9,Regent Park,D4 East,2025-11-27
-CFS0066944,2025-11-27 04:19:05,Suspicious Person,3,TRUE,Assisted,-33,Elmwood South,D4 East,2025-11-27
+CFS0066944,2025-11-27 04:19:05,Suspicious Person,3,TRUE,Assisted,33,Elmwood South,D4 East,2025-11-27
 CFS0066945,2025-11-27 04:58:43,Disturbance,3,TRUE,Gone on Arrival,71.2,Exchange Quarter,D1 Downtown,2025-11-27
 CFS0066946,2025-11-27 05:50:59,Domestic,2,TRUE,Advised,12.3,Pembina Strip,D5 South,2025-11-27
 CFS0066947,2025-11-27 05:52:00,Weapons,1,TRUE,Advised,12.5,Assiniboine Bend,D2 West,2025-11-27
@@ -67020,7 +67020,7 @@ CFS0067018,2025-11-28 13:20:28,Mental Health,2,TRUE,Advised,8.8,Exchange Quarter
 CFS0067019,2025-11-28 14:04:41,Theft,4,TRUE,Assisted,31.5,Exchange Quarter,D1 Downtown,2025-11-28
 CFS0067020,2025-11-28 14:45:23,Alarm,4,TRUE,Report Taken,63.2,Pembina Strip,D5 South,2025-11-28
 CFS0067021,2025-11-28 15:19:14,Theft,4,TRUE,Report Taken,101.6,Point Douglas East,D3 North,2025-11-28
-CFS0067022,2025-11-28 15:51:13,Mental Health,2,TRUE,Arrest,-29.2,Inkster Gardens,D3 North,2025-11-28
+CFS0067022,2025-11-28 15:51:13,Mental Health,2,TRUE,Arrest,29.2,Inkster Gardens,D3 North,2025-11-28
 CFS0067023,2025-11-28 15:58:04,Noise,5,FALSE,Phone Resolution,,Burrows Central,D3 North,2025-11-28
 CFS0067024,2025-11-28 16:17:54,Disturbance,3,TRUE,Advised,81.7,Elmwood South,D4 East,2025-11-28
 CFS0067025,2025-11-28 17:20:15,Noise,5,TRUE,Report Taken,67.1,Transcona Village,D4 East,2025-11-28
@@ -67294,7 +67294,7 @@ CFS0067292,2025-12-03 09:11:00,Unknown Trouble,2,TRUE,Report Taken,13.4,Portage 
 CFS0067293,2025-12-03 09:22:34,Noise,5,TRUE,Report Taken,26.2,Westwood Flats,D2 West,2025-12-03
 CFS0067294,2025-12-03 10:24:02,Disturbance,3,TRUE,Report Taken,27.7,Bridgwater Trails,D5 South,2025-12-03
 CFS0067295,2025-12-03 10:31:55,Traffic Complaint,4,TRUE,Report Taken,85.1,Central Park North,D1 Downtown,2025-12-03
-CFS0067296,2025-12-03 10:49:32,Alarm,4,TRUE,Arrest,-70.2,Point Douglas East,D3 North,2025-12-03
+CFS0067296,2025-12-03 10:49:32,Alarm,4,TRUE,Arrest,70.2,Point Douglas East,D3 North,2025-12-03
 CFS0067297,2025-12-03 11:26:48,Suspicious Person,3,TRUE,Assisted,57,Mission Gardens,D4 East,2025-12-03
 CFS0067298,2025-12-03 12:12:38,Alarm,4,FALSE,Phone Resolution,,Portage Centre,D1 Downtown,2025-12-03
 CFS0067299,2025-12-03 14:45:02,Suspicious Person,3,TRUE,Report Taken,12.2,Mission Gardens,D4 East,2025-12-03
@@ -67700,7 +67700,7 @@ CFS0067698,2025-12-10 07:35:01,Disturbance,3,TRUE,Report Taken,24.4,Mission Gard
 CFS0067699,2025-12-10 08:14:40,Disturbance,3,TRUE,Advised,12.1,Broadway West,D1 Downtown,2025-12-10
 CFS0067700,2025-12-10 08:22:21,Disturbance,3,TRUE,Report Taken,11.9,Point Douglas East,D3 North,2025-12-10
 CFS0067701,2025-12-10 08:22:46,Missing Person,2,TRUE,Advised,15.1,Portage Centre,D1 Downtown,2025-12-10
-CFS0067702,2025-12-10 08:51:22,Mental Health,2,TRUE,Report Taken,-20.5,Selkirk Mews,D3 North,2025-12-10
+CFS0067702,2025-12-10 08:51:22,Mental Health,2,TRUE,Report Taken,20.5,Selkirk Mews,D3 North,2025-12-10
 CFS0067703,2025-12-10 09:30:32,Mental Health,2,TRUE,Advised,8.1,Point Douglas East,D3 North,2025-12-10
 CFS0067704,2025-12-10 09:30:34,Disturbance,3,TRUE,Gone on Arrival,9,St Brenna,D3 North,2025-12-10
 CFS0067705,2025-12-10 09:41:04,Wellness Check,3,TRUE,Advised,14.8,Elmwood South,D4 East,2025-12-10
@@ -68260,7 +68260,7 @@ CFS0068258,2025-12-20 04:44:56,Disturbance,3,FALSE,Phone Resolution,,Pembina Str
 CFS0068259,2025-12-20 05:22:15,Mental Health,2,TRUE,Report Taken,14.8,Portage Centre,D1 Downtown,2025-12-20
 CFS0068260,2025-12-20 05:26:59,Theft,4,TRUE,Advised,21.5,Exchange Quarter,D1 Downtown,2025-12-20
 CFS0068261,2025-12-20 06:31:01,Noise,5,TRUE,Advised,73.5,Transcona Village,D4 East,2025-12-20
-CFS0068262,2025-12-20 06:39:57,Unknown Trouble,2,TRUE,Advised,-7.5,Broadway West,D1 Downtown,2025-12-20
+CFS0068262,2025-12-20 06:39:57,Unknown Trouble,2,TRUE,Advised,7.5,Broadway West,D1 Downtown,2025-12-20
 CFS0068263,2025-12-20 06:59:00,Assault,1,FALSE,Phone Resolution,,Pembina Strip,D5 South,2025-12-20
 CFS0068264,2025-12-20 07:10:16,Wellness Check,3,FALSE,Phone Resolution,,Pembina Strip,D5 South,2025-12-20
 CFS0068265,2025-12-20 07:58:34,Disturbance,3,TRUE,Advised,22.3,St Corbin,D4 East,2025-12-20
@@ -68298,7 +68298,7 @@ CFS0068296,2025-12-21 00:40:03,Unknown Trouble,2,TRUE,Report Taken,10.5,Portage 
 CFS0068297,2025-12-21 00:51:31,Disturbance,3,TRUE,Advised,18.2,Mynarski North,D3 North,2025-12-21
 CFS0068298,2025-12-21 00:59:56,Disturbance,3,TRUE,Assisted,24.4,Central Park North,D1 Downtown,2025-12-21
 CFS0068299,2025-12-21 01:40:25,Disturbance,3,TRUE,Advised,23.3,Selkirk Mews,D3 North,2025-12-21
-CFS0068300,2025-12-21 01:43:41,Theft,4,TRUE,Gone on Arrival,-69.8,Transcona Village,D4 East,2025-12-21
+CFS0068300,2025-12-21 01:43:41,Theft,4,TRUE,Gone on Arrival,69.8,Transcona Village,D4 East,2025-12-21
 CFS0068301,2025-12-21 01:47:39,Mental Health,2,TRUE,Report Taken,25.6,Kildonan Shores,D4 East,2025-12-21
 CFS0068302,2025-12-21 01:48:21,Weapons,1,TRUE,Assisted,10.2,Fort Rouge Flats,D5 South,2025-12-21
 CFS0068303,2025-12-21 02:13:27,Mental Health,2,TRUE,Advised,5,Elmwood South,D4 East,2025-12-21
@@ -68649,7 +68649,7 @@ CFS0068647,2025-12-27 06:38:38,Weapons,1,TRUE,Advised,11.7,Inkster Gardens,D3 No
 CFS0068648,2025-12-27 07:28:35,Mental Health,2,TRUE,Gone on Arrival,36.3,St Vital Park,D5 South,2025-12-27
 CFS0068649,2025-12-27 08:49:29,Traffic Complaint,4,FALSE,Phone Resolution,,Burrows Central,D3 North,2025-12-27
 CFS0068650,2025-12-27 09:10:53,Noise,5,TRUE,Assisted,73.6,Portage Centre,D1 Downtown,2025-12-27
-CFS0068651,2025-12-27 09:43:04,Disturbance,3,TRUE,Advised,-55.7,Point Douglas East,D3 North,2025-12-27
+CFS0068651,2025-12-27 09:43:04,Disturbance,3,TRUE,Advised,55.7,Point Douglas East,D3 North,2025-12-27
 CFS0068652,2025-12-27 10:39:03,Traffic Complaint,4,TRUE,Assisted,36.3,Selkirk Mews,D3 North,2025-12-27
 CFS0068653,2025-12-27 10:47:40,Alarm,4,TRUE,Assisted,32.8,Burrows Central,D3 North,2025-12-27
 CFS0068654,2025-12-27 11:18:23,Suspicious Person,3,TRUE,Assisted,15,St Corbin,D4 East,2025-12-27
