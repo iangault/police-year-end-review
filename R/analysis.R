@@ -325,6 +325,18 @@ integrity <- run_sql(con, "sql/03_integrity_checks.sql")
 print(integrity)
 assert_checks_pass(integrity)
 
+# 2d. Cross-checks (SQL) -------------------------------------------------
+# Values Power BI also calculates, written out so the DAX results can be
+# checked against an independent calculation. Not loaded into Power BI.
+dir.create("outputs/sql_checks", showWarnings = FALSE)
+for (f in list.files("sql/checks", pattern = "\\.sql$", full.names = TRUE)) {
+  out <- file.path("outputs/sql_checks",
+                   paste0(tools::file_path_sans_ext(basename(f)), ".csv"))
+  write_csv(run_sql(con, f), out, na = "")
+}
+
+dbDisconnect(con, shutdown = TRUE)
+
 # 3. Export ---------------------------------------------------------------
 str(calls_for_service_work)
 

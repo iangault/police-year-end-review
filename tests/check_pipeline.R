@@ -67,5 +67,15 @@ stopifnot(tryCatch(
   error = function(e) grepl("dup_ids", conditionMessage(e))
 ))
 
+# Task 5: cross-check outputs, for comparing with the DAX measures
+chk_dir <- "outputs/sql_checks"
+stopifnot(file.exists(file.path(chk_dir, c("incidents_by_category_year.csv",
+                                           "median_response_by_priority_year.csv",
+                                           "rate_per_100k_2025.csv"))))
+by_cat <- read_csv(file.path(chk_dir, "incidents_by_category_year.csv"), show_col_types = FALSE)
+stopifnot(sum(by_cat$incidents[by_cat$year == 2025]) == sum(year(ci$occurrence_date) == 2025))
+rates <- read_csv(file.path(chk_dir, "rate_per_100k_2025.csv"), show_col_types = FALSE)
+stopifnot(nrow(rates) == nrow(hoods))
+
 dbDisconnect(con, shutdown = TRUE)
 cat("All checks passed\n")
