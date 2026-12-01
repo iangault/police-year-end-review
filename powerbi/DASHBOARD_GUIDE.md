@@ -62,6 +62,27 @@ Build Year from `'Date'[Year]` and District from `neighbourhoods[district]`. Bot
 - **B4:** month × year matrix with conditional-format shading for seasonality, plus cards for Q4 2025 vs Q4 2024 and vs the Q4 3-year average.
 - **B5b:** Mental Health dispatched calls for June to December in each year, side by side.
 
+### Page 4: Data quality
+
+Shows the data quality log from the R/SQL pipeline, so a reader can see what was found in the raw data and how it was handled.
+
+**Load the table**
+
+1. Home > Transform data. In Power Query, duplicate one of the existing CSV queries (right-click > Duplicate) so it reuses the `DataFolder` parameter.
+2. In the duplicate, change the file name in the Source step to `data_quality_log.csv`. Rename the query `data_quality_log`.
+3. Check the column types: `issue`, `table`, `action_taken` as Text and `rows_affected` as Whole Number. Close & Apply.
+4. In Model view, leave it unconnected. It is a standalone reference table, so it needs no relationships, and slicers on other pages won't filter it.
+
+**Build the page**
+
+1. Add a page named "Data quality" and copy the header band from another page.
+2. Add a **table visual** with all four columns. Sort by `table`, then by `rows_affected` descending. Rename the headers to "Issue", "Table", "Rows affected" and "Action taken". Format `rows_affected` with a thousands separator.
+3. Optional: add a data bar to `rows_affected` (conditional formatting > Data bars) in the theme's main colour, so the larger issues stand out.
+4. Add a short text box above the table, for example: "Problems found in the raw extracts, how many rows each affected, and what the cleaning did. Counts are recalculated each time the pipeline runs."
+5. Don't sync the Year, Offence Category or District slicers to this page.
+
+**After a pipeline run:** refresh the report (Home > Refresh) to pick up the new counts. The 2026-12-01 change also filled in 141 incident neighbourhoods from `block_id`, so neighbourhood rates on pages 1 and 3 shift slightly after the refresh.
+
 ## How to build it
 
 ### 1. Model (do this first)
