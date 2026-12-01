@@ -19,3 +19,28 @@ assert_checks_pass <- function(results) {
   }
   invisible(TRUE)
 }
+
+# Write the data quality log into README.md as a markdown table, replacing
+# whatever sits between the two marker lines. Running it again replaces the
+# table rather than adding a second one.
+update_readme_dq <- function(dq_log, readme_path = "README.md") {
+  start_marker <- "<!-- DQ_LOG_START -->"
+  end_marker   <- "<!-- DQ_LOG_END -->"
+  lines <- readLines(readme_path)
+  start <- which(lines == start_marker)
+  end   <- which(lines == end_marker)
+  if (length(start) != 1 || length(end) != 1 || end < start) {
+    stop("README needs one ", start_marker, " line followed by one ",
+         end_marker, " line", call. = FALSE)
+  }
+  table_lines <- c(
+    "| Issue | Table | Rows affected | Action taken |",
+    "|---|---|---:|---|",
+    paste0("| ", dq_log$issue, " | ", dq_log$table, " | ",
+           format(dq_log$rows_affected, big.mark = ",", trim = TRUE), " | ",
+           dq_log$action_taken, " |")
+  )
+  writeLines(c(lines[seq_len(start)], table_lines, lines[end:length(lines)]),
+             readme_path)
+  invisible(readme_path)
+}

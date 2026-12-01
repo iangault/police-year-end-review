@@ -77,5 +77,25 @@ stopifnot(sum(by_cat$incidents[by_cat$year == 2025]) == sum(year(ci$occurrence_d
 rates <- read_csv(file.path(chk_dir, "rate_per_100k_2025.csv"), show_col_types = FALSE)
 stopifnot(nrow(rates) == nrow(hoods))
 
+# Task 6: update_readme_dq() fills the table between the markers, and
+# running it twice gives the same file
+tmp_md <- tempfile(fileext = ".md")
+writeLines(c("# Title", "<!-- DQ_LOG_START -->", "old", "<!-- DQ_LOG_END -->", "end"), tmp_md)
+update_readme_dq(dq, tmp_md)
+first <- readLines(tmp_md)
+update_readme_dq(dq, tmp_md)
+stopifnot(identical(first, readLines(tmp_md)))
+block <- first[(which(first == "<!-- DQ_LOG_START -->") + 1):(which(first == "<!-- DQ_LOG_END -->") - 1)]
+stopifnot(length(block) == nrow(dq) + 2)  # header, separator, one line per issue
+stopifnot(first[1] == "# Title", tail(first, 1) == "end")
+
+no_markers <- tempfile(fileext = ".md")
+writeLines("# No markers here", no_markers)
+stopifnot(tryCatch({ update_readme_dq(dq, no_markers); FALSE }, error = function(e) TRUE))
+
+# The real README carries the current log
+readme <- readLines("README.md")
+stopifnot(all(vapply(dq$issue, \(i) any(startsWith(readme, paste0("| ", i, " |"))), logical(1))))
+
 dbDisconnect(con, shutdown = TRUE)
 cat("All checks passed\n")

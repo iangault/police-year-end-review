@@ -359,6 +359,9 @@ severity_weights |>
   write_csv("data/processed/severity_weights.csv", na = "")
 write_csv(dq_log, "data/processed/data_quality_log.csv", na = "")
 
+# Refresh the data quality table in README.md
+update_readme_dq(dq_log, "README.md")
+
 # 4. Reproducibility ------------------------------------------------------
 
 writeLines(capture.output(sessionInfo()), "outputs/session_info.txt")
