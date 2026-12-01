@@ -44,11 +44,11 @@ FROM (
     SELECT 1 AS ord,
            'Received time in a second format (YYYY/MM/DD h:mm AM/PM)' AS issue,
            'calls_for_service' AS "table",
-           -- regexp_full_match is TRUE when the whole text fits the
-           -- pattern; \d means one digit. NOT keeps the rows that don't fit.
            CAST(COUNT(*) AS INTEGER) AS rows_affected,
            'Both formats parsed to one datetime in Winnipeg local time' AS action_taken
     FROM calls_raw
+    -- regexp_full_match is TRUE when the whole text fits the pattern;
+    -- \d means one digit. NOT keeps the rows that don't fit.
     WHERE NOT regexp_full_match(received_datetime, '\d{4}-\d{2}-\d{2} \d{2}:\d{2}:\d{2}')
 
     UNION ALL

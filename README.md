@@ -36,14 +36,14 @@ Power BI  (powerbi/)         star-schema model; every metric is a DAX measure
 ### Why each tool does its part
 
 - **R** handles the messy text work: several date formats, time zones and daylight saving, inconsistent codes and spellings. Packages like lubridate and stringr suit this well.
-- **SQL** handles the set-based rules: keeping the latest version of each incident, counting every data quality issue, and checking that every row joins to its lookup table. These read naturally as queries, and DuckDB runs them inside R with no database server. The `.sql` files are commented line by line.
+- **SQL** handles the set-based rules: keeping the latest version of each incident, counting every data quality issue, and checking that every row joins to its lookup table. These read naturally as queries, and DuckDB runs them inside R with no database server. The `.sql` files include plain-language comments on each step.
 - **Power BI** does the analysis. Rates per 100,000, the Severity Index, year-over-year change, clearance rate and median response time are all DAX measures, so they respond to slicers. Nothing is pre-aggregated upstream.
 
 The SQL also produces a few cross-check tables in [`outputs/sql_checks/`](outputs/sql_checks/), calculated separately from DAX, to confirm the dashboard figures.
 
 ## Data quality log
 
-Every problem found in the raw extracts, how many rows it affected, and what the cleaning did. The counts are calculated by [`sql/02_data_quality_log.sql`](sql/02_data_quality_log.sql) on each run, and this table is regenerated from [`data/processed/data_quality_log.csv`](data/processed/data_quality_log.csv). The same log appears on a page of the Power BI report.
+Every problem found in the raw extracts, how many rows it affected, and what the cleaning did. The counts are calculated by [`sql/02_data_quality_log.sql`](sql/02_data_quality_log.sql) on each run, and this table is regenerated from [`data/processed/data_quality_log.csv`](data/processed/data_quality_log.csv). A matching Power BI page is planned; the steps to build it are in [`powerbi/DASHBOARD_GUIDE.md`](powerbi/DASHBOARD_GUIDE.md) (Page 4).
 
 <!-- DQ_LOG_START -->
 | Issue | Table | Rows affected | Action taken |
@@ -73,7 +73,7 @@ Before export, [`sql/03_integrity_checks.sql`](sql/03_integrity_checks.sql) conf
 
 ## How to run
 
-Requirements: R (4.x) and Power BI Desktop (Windows).
+Requirements: R 4.1 or later, and Power BI Desktop (Windows).
 
 1. Open `practice.Rproj` in RStudio.
 2. Run `R/analysis.R`. It installs any missing packages (`R/install_packages.R`), cleans the data, runs the SQL, and writes `data/processed/`, `outputs/sql_checks/` and the table above.

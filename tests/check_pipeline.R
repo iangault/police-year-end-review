@@ -97,5 +97,19 @@ stopifnot(tryCatch({ update_readme_dq(dq, no_markers); FALSE }, error = function
 readme <- readLines("README.md")
 stopifnot(all(vapply(dq$issue, \(i) any(startsWith(readme, paste0("| ", i, " |"))), logical(1))))
 
+# Final review fixes
+readme_txt <- paste(readme, collapse = "\n")
+# The Power BI page is built by hand; the README must not say it exists yet
+stopifnot(!grepl("appears on a page of the Power BI report", readme_txt, fixed = TRUE))
+stopifnot(grepl("DASHBOARD_GUIDE.md", readme_txt, fixed = TRUE))
+# No overstated claims; correct minimum R version (\(x) lambdas need 4.1)
+stopifnot(!grepl("line by line", readme_txt, fixed = TRUE))
+stopifnot(grepl("R 4.1 or later", readme_txt, fixed = TRUE))
+# The regexp comment sits directly above the WHERE line it explains
+dq_sql <- readLines("sql/02_data_quality_log.sql")
+comment_at <- grep("regexp_full_match is TRUE", dq_sql, fixed = TRUE)
+where_at   <- grep("WHERE NOT regexp_full_match", dq_sql, fixed = TRUE)[1]
+stopifnot(length(comment_at) == 1, (where_at - comment_at) %in% 1:3)
+
 dbDisconnect(con, shutdown = TRUE)
 cat("All checks passed\n")
