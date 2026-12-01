@@ -33,6 +33,8 @@ powerbi/          star-schema model; all metrics are DAX measures
 - **SQL** does the rules that read naturally as queries: keep the latest version of each incident, count each data quality issue, and confirm nothing will fail to join in Power BI.
 - **Power BI** does the analysis. Rates per 100,000, the Severity Index, year-over-year change, clearance rate and median response time are DAX measures, so they respond to slicers.
 
+At this size R could do it all; the SQL steps show how the same rules would run against a production database.
+
 ## Data quality log
 
 Problems found in the raw extracts, counted by [`sql/02_data_quality_log.sql`](sql/02_data_quality_log.sql) and saved to [`data/processed/data_quality_log.csv`](data/processed/data_quality_log.csv).
