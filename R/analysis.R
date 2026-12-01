@@ -328,5 +328,21 @@ write_csv(neighbourhoods, "data/processed/neighbourhoods.csv", na = "")
 write_csv(severity_weights, "data/processed/severity_weights.csv", na = "")
 write_csv(dq_log, "data/processed/data_quality_log.csv", na = "")
 
+# Refresh the data quality table in README.md. The table sits between two
+# marker lines, and each run replaces whatever is between them.
+readme <- readLines("README.md")
+start  <- which(readme == "<!-- DQ_LOG_START -->")
+end    <- which(readme == "<!-- DQ_LOG_END -->")
+
+dq_table <- c(
+  "| Issue | Table | Rows | Action taken |",
+  "|---|---|---:|---|",
+  paste("|", dq_log$issue, "|", dq_log$table, "|",
+        format(dq_log$rows_affected, big.mark = ",", trim = TRUE), "|",
+        dq_log$action_taken, "|")
+)
+
+writeLines(c(readme[1:start], dq_table, readme[end:length(readme)]), "README.md")
+
 # Record package versions for reproducibility
 writeLines(capture.output(sessionInfo()), "outputs/session_info.txt")
