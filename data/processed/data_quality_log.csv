@@ -1,0 +1,19 @@
+issue,table,rows_affected,action_taken
+Received time in a second format (YYYY/MM/DD h:mm AM/PM),calls_for_service,6859,Both formats parsed to one datetime in Winnipeg local time
+Received time falls in the skipped spring-forward hour,calls_for_service,2,Moved 1 hour ahead to the first valid time
+Negative response time,calls_for_service,178,Sign flipped; medians by priority matched the positive values
+Priority written with a P prefix (P1 instead of 1),calls_for_service,4945,Prefix removed; stored as priority 1 to 5
+Dispatched coded 1/0 instead of Y/N,calls_for_service,20688,Both codings converted to TRUE/FALSE
+Call type with inconsistent case or spacing,calls_for_service,2066,Extra spaces removed; title case
+Neighbourhood name not matching the lookup spelling,calls_for_service,8547,Extra spaces and periods removed; title case; Saint to St
+"Occurrence time in another format (ISO with T/Z, or day-first)",crime_incidents,4619,Parsed to one datetime; Z times treated as local time
+Occurrence time missing or unreadable,crime_incidents,3,Row removed
+Occurrence date outside 2023 to 2025,crime_incidents,3,Row removed
+Occurrence time falls in the skipped spring-forward hour,crime_incidents,1,Moved 1 hour ahead to the first valid time
+"Offence type spelling or case variant (e.g. B&E, Assualt)",crime_incidents,605,Mapped to one standard label
+Cleared coded Y/N instead of Yes/No,crime_incidents,11578,Both codings converted to TRUE/FALSE
+Cleared left blank,crime_incidents,224,Treated as not cleared (assumption)
+Neighbourhood name not matching the lookup spelling,crime_incidents,2756,Extra spaces and periods removed; title case; Saint to St
+Exact duplicate rows,crime_incidents,274,Removed; one copy kept
+Several versions of the same incident,crime_incidents,109,Kept the version with the latest record_updated
+"Neighbourhood name with inconsistent case, spacing or Saint/St",neighbourhoods,3,Same cleaning as the other tables so names join

@@ -58,6 +58,9 @@ calls_for_service_work <- calls_for_service |>
          # Raw times are Winnipeg local. Assign the zone after parsing so the
          # 2 times in the skipped DST hour (2-3 AM spring forward) roll ahead
          # 1 hour instead of becoming NA.
+         # dst_shifted records which rows that applied to (data quality log).
+         dst_shifted = !is.na(received_datetime) &
+           is.na(force_tz(received_datetime, "America/Winnipeg", roll_dst = c("NA", "post"))),
          received_datetime = force_tz(received_datetime, "America/Winnipeg",
                                       roll_dst = "post"),
          # Date-only key for the Power BI Date table relationship
@@ -213,6 +216,8 @@ crime_incidents_work <- crime_incidents_work |>
       str_remove(occurrence_datetime, "Z$"),   # Z values are local time, so drop the Z
       orders = c("Ymd HMS", "dmY HM")          # day-first only, no mdY
     ),
+    dst_shifted = !is.na(occurrence_clean) &
+      is.na(force_tz(occurrence_clean, "America/Winnipeg", roll_dst = c("NA", "post"))),
     occurrence_clean = force_tz(occurrence_clean, "America/Winnipeg",
                                 roll_dst = "post"),
     occurrence_flag = case_when(
@@ -284,6 +289,18 @@ glimpse(crime_incidents_work)
 summary(severity_weights)
 glimpse(severity_weights)
 
+# 2b. Data quality log (SQL) ---------------------------------------------
+# Register the raw and cleaned tables with DuckDB, then count each issue
+# in SQL (see sql/02_data_quality_log.sql).
+duckdb_register(con, "calls_raw", raw$calls_for_service)
+duckdb_register(con, "crimes_raw", raw$crime_incidents)
+duckdb_register(con, "neighbourhoods_raw", raw$neighbourhoods)
+duckdb_register(con, "calls_clean", calls_for_service_work)
+duckdb_register(con, "neighbourhoods_clean", neighbourhoods)
+
+dq_log <- run_sql(con, "sql/02_data_quality_log.sql")
+print(dq_log)
+
 # 3. Export ---------------------------------------------------------------
 str(calls_for_service_work)
 
@@ -291,11 +308,11 @@ str(calls_for_service_work)
 # (no "Z") so Power BI doesn't shift them to UTC.
 # na = "" so Power Query reads missing values as null, not the text "NA".
 calls_for_service_work |>
-  select(-row_id) |>
+  select(-row_id, -dst_shifted) |>
   mutate(received_datetime = format(received_datetime, "%Y-%m-%d %H:%M:%S")) |>
   write_csv("data/processed/calls_for_service.csv", na = "")
 crime_incidents_work |>
-  select(-row_id) |>
+  select(-row_id, -dst_shifted) |>
   mutate(occurrence_datetime = format(occurrence_datetime, "%Y-%m-%d %H:%M:%S")) |>
   write_csv("data/processed/crime_incidents.csv", na = "")
 neighbourhoods |>
@@ -304,6 +321,7 @@ neighbourhoods |>
 severity_weights |>
   select(-row_id) |>
   write_csv("data/processed/severity_weights.csv", na = "")
+write_csv(dq_log, "data/processed/data_quality_log.csv", na = "")
 
 # 4. Reproducibility ------------------------------------------------------
 

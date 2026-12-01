@@ -27,5 +27,30 @@ ci <- read_csv("data/processed/crime_incidents.csv", show_col_types = FALSE)
 stopifnot(!anyDuplicated(ci$incident_id))
 stopifnot(!"row_id" %in% names(ci))
 
+# Task 3: data quality log built in SQL
+dq <- read_csv("data/processed/data_quality_log.csv", show_col_types = FALSE)
+stopifnot(identical(names(dq), c("issue", "table", "rows_affected", "action_taken")))
+stopifnot(all(dq$rows_affected >= 0))
+
+# Recount three issues straight from the raw files, separately from the SQL
+raw_calls  <- read_csv("data/raw/calls_for_service.csv", show_col_types = FALSE)
+raw_crimes <- read_csv("data/raw/crime_incidents.csv", show_col_types = FALSE)
+dq_count <- function(pattern) {
+  hit <- dq$rows_affected[str_detect(dq$issue, regex(pattern, ignore_case = TRUE))]
+  stopifnot(length(hit) == 1)  # exactly one log row matches
+  hit
+}
+stopifnot(dq_count("negative response") == sum(raw_calls$response_minutes < 0, na.rm = TRUE))
+stopifnot(dq_count("exact duplicate") == nrow(raw_crimes) - nrow(distinct(raw_crimes)))
+stopifnot(dq_count("cleared.*blank") == sum(is.na(raw_crimes$cleared)))
+
+# Spring-forward hour: 2:00-2:59 AM on the DST start dates. The repeated
+# fall-back hour is a valid time and must not be counted.
+dst_start <- as_date(c("2023-03-12", "2024-03-10", "2025-03-09"))
+raw_received <- parse_date_time(raw_calls$received_datetime,
+                                orders = c("Ymd HMS", "Ymd IMp"), quiet = TRUE)
+stopifnot(dq_count("received.*spring-forward") ==
+            sum(as_date(raw_received) %in% dst_start & hour(raw_received) == 2, na.rm = TRUE))
+
 dbDisconnect(con, shutdown = TRUE)
 cat("All checks passed\n")
