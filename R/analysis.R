@@ -8,8 +8,14 @@ source("R/install_packages.R")
 library(tidyverse)
 library(janitor)
 library(DataExplorer)
+library(DBI)
+library(duckdb)
 
 rm(list = ls())
+
+# SQL helpers, and an in-memory DuckDB database for the queries in sql/
+source("R/sql_helpers.R")
+con <- dbConnect(duckdb())
 
 raw_dir <- "data/raw"
 
@@ -23,6 +29,10 @@ names(raw) <- basename(files) |>
   janitor::make_clean_names()
 
 raw <- purrr::map(raw, janitor::clean_names)
+
+# Number each raw row so a cleaned row can be matched back to its raw
+# version in SQL (data quality log). Dropped before export.
+raw <- purrr::map(raw, \(df) mutate(df, row_id = row_number(), .before = 1))
 
 purrr::walk(raw, dplyr::glimpse)
 
@@ -111,6 +121,7 @@ hist(calls_for_service_work$response_minutes, breaks = 100)
 names(calls_for_service_work)
 
 calls_for_service_work |>
+  select(-row_id) |> 
   group_by(across(-response_minutes)) |> 
   duplicated() |> 
   sum()
@@ -219,6 +230,10 @@ crime_incidents_work |>
   filter(occurrence_flag != "ok") |>
   select(incident_id, occurrence_datetime, occurrence_clean, occurrence_flag)
 
+# Keep the flagged table (before filtering) for the SQL steps
+crimes_flagged <- crime_incidents_work
+duckdb_register(con, "crimes_flagged", crimes_flagged)
+
 # Keep usable rows; replace the raw text column with the cleaned datetime
 # (original values stay in crime_incidents)
 crime_incidents_work <- crime_incidents_work |>
@@ -239,12 +254,13 @@ crime_incidents_work |>
   pull(n) |> 
   table() 
 
+# Keep the latest version of each incident. The rule lives in SQL
+# (see sql/01_dedupe_incidents.sql); it returns the row_ids to keep.
+keep_rows <- run_sql(con, "sql/01_dedupe_incidents.sql")$row_id
+
 crime_incidents_work <- crime_incidents_work |> 
-  distinct() |> 
-  group_by(incident_id) |> 
-  arrange(desc(record_updated), .by_group = TRUE) |>
-  slice(1) |> 
-  ungroup()
+  filter(row_id %in% keep_rows) |> 
+  arrange(incident_id)
 
 # Categories
 
@@ -275,13 +291,19 @@ str(calls_for_service_work)
 # (no "Z") so Power BI doesn't shift them to UTC.
 # na = "" so Power Query reads missing values as null, not the text "NA".
 calls_for_service_work |>
+  select(-row_id) |>
   mutate(received_datetime = format(received_datetime, "%Y-%m-%d %H:%M:%S")) |>
   write_csv("data/processed/calls_for_service.csv", na = "")
 crime_incidents_work |>
+  select(-row_id) |>
   mutate(occurrence_datetime = format(occurrence_datetime, "%Y-%m-%d %H:%M:%S")) |>
   write_csv("data/processed/crime_incidents.csv", na = "")
-write_csv(neighbourhoods, "data/processed/neighbourhoods.csv", na = "")
-write_csv(severity_weights, "data/processed/severity_weights.csv", na = "")
+neighbourhoods |>
+  select(-row_id) |>
+  write_csv("data/processed/neighbourhoods.csv", na = "")
+severity_weights |>
+  select(-row_id) |>
+  write_csv("data/processed/severity_weights.csv", na = "")
 
 # 4. Reproducibility ------------------------------------------------------
 

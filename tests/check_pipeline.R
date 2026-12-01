@@ -21,5 +21,11 @@ stopifnot(run_sql(con, tmp_sql)$x == 42)
 # Power BI file keeps working
 stopifnot(system("git diff --quiet data/processed/") == 0)
 
+# Task 2: incidents deduplicated in SQL
+stopifnot(file.exists("sql/01_dedupe_incidents.sql"))
+ci <- read_csv("data/processed/crime_incidents.csv", show_col_types = FALSE)
+stopifnot(!anyDuplicated(ci$incident_id))
+stopifnot(!"row_id" %in% names(ci))
+
 dbDisconnect(con, shutdown = TRUE)
 cat("All checks passed\n")
