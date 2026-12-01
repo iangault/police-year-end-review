@@ -52,5 +52,20 @@ raw_received <- parse_date_time(raw_calls$received_datetime,
 stopifnot(dq_count("received.*spring-forward") ==
             sum(as_date(raw_received) %in% dst_start & hour(raw_received) == 2, na.rm = TRUE))
 
+# Task 4 (owner decision A): missing or "Unknown" incident neighbourhoods
+# are recovered from the block_id prefix, and the log reports how many
+raw_missing_hood <- is.na(raw_crimes$neighbourhood) |
+  str_to_title(str_squish(raw_crimes$neighbourhood)) == "Unknown"
+stopifnot(dq_count("neighbourhood missing") == sum(raw_missing_hood))
+hoods <- read_csv("data/processed/neighbourhoods.csv", show_col_types = FALSE)
+stopifnot(all(ci$neighbourhood %in% hoods$neighbourhood))
+
+# Task 4: assert_checks_pass() passes clean results and names failures
+stopifnot(isTRUE(assert_checks_pass(data.frame(check_name = "a", failures = 0L))))
+stopifnot(tryCatch(
+  assert_checks_pass(data.frame(check_name = "dup_ids", failures = 2L)),
+  error = function(e) grepl("dup_ids", conditionMessage(e))
+))
+
 dbDisconnect(con, shutdown = TRUE)
 cat("All checks passed\n")

@@ -13,7 +13,8 @@ Occurrence time falls in the skipped spring-forward hour,crime_incidents,1,Moved
 "Offence type spelling or case variant (e.g. B&E, Assualt)",crime_incidents,605,Mapped to one standard label
 Cleared coded Y/N instead of Yes/No,crime_incidents,11578,Both codings converted to TRUE/FALSE
 Cleared left blank,crime_incidents,224,Treated as not cleared (assumption)
-Neighbourhood name not matching the lookup spelling,crime_incidents,2756,Extra spaces and periods removed; title case; Saint to St
+Neighbourhood name not matching the lookup spelling,crime_incidents,2689,Extra spaces and periods removed; title case; Saint to St
+Neighbourhood missing or Unknown,crime_incidents,141,Filled in from the block_id prefix (the neighbourhood_id); coordinates left blank
 Exact duplicate rows,crime_incidents,274,Removed; one copy kept
 Several versions of the same incident,crime_incidents,109,Kept the version with the latest record_updated
 "Neighbourhood name with inconsistent case, spacing or Saint/St",neighbourhoods,3,Same cleaning as the other tables so names join

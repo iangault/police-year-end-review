@@ -190,6 +190,18 @@ glimpse(crime_incidents)
 crime_incidents_work <- crime_incidents |> 
   rename(centroid_lat = lat, centroid_lon = lon) |> 
   mutate(neighbourhood = clean_neighbourhood(neighbourhood),
+         # Some incidents have a blank or "Unknown" neighbourhood. The
+         # block_id starts with the neighbourhood_id (N31-B015 is in N31),
+         # which matched on every incident with a known neighbourhood, so
+         # use it to fill these in. Coordinates stay blank: they are
+         # incident locations and can't be recovered.
+         neighbourhood_recovered = is.na(neighbourhood) | neighbourhood == "Unknown",
+         neighbourhood = if_else(
+           neighbourhood_recovered,
+           neighbourhoods$neighbourhood[match(str_extract(block_id, "^N\\d+"),
+                                              neighbourhoods$neighbourhood_id)],
+           neighbourhood
+         ),
          cleared = case_when(
            cleared %in% c("N", "No") | is.na(cleared) ~ FALSE,
            cleared %in% c("Y", "Yes") ~ TRUE
@@ -301,6 +313,18 @@ duckdb_register(con, "neighbourhoods_clean", neighbourhoods)
 dq_log <- run_sql(con, "sql/02_data_quality_log.sql")
 print(dq_log)
 
+# 2c. Integrity checks (SQL) ---------------------------------------------
+# Stop before export if any ID repeats or any key fails to match its
+# lookup table (see sql/03_integrity_checks.sql).
+duckdb_register(con, "calls_final", calls_for_service_work)
+duckdb_register(con, "crimes_final", crime_incidents_work)
+duckdb_register(con, "neighbourhoods_final", neighbourhoods)
+duckdb_register(con, "severity_final", severity_weights)
+
+integrity <- run_sql(con, "sql/03_integrity_checks.sql")
+print(integrity)
+assert_checks_pass(integrity)
+
 # 3. Export ---------------------------------------------------------------
 str(calls_for_service_work)
 
@@ -312,7 +336,7 @@ calls_for_service_work |>
   mutate(received_datetime = format(received_datetime, "%Y-%m-%d %H:%M:%S")) |>
   write_csv("data/processed/calls_for_service.csv", na = "")
 crime_incidents_work |>
-  select(-row_id, -dst_shifted) |>
+  select(-row_id, -dst_shifted, -neighbourhood_recovered) |>
   mutate(occurrence_datetime = format(occurrence_datetime, "%Y-%m-%d %H:%M:%S")) |>
   write_csv("data/processed/crime_incidents.csv", na = "")
 neighbourhoods |>

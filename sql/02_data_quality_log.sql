@@ -155,13 +155,22 @@ FROM (
     FROM crimes_raw AS r
     JOIN crimes_flagged AS c USING (row_id)
     WHERE r.neighbourhood IS DISTINCT FROM c.neighbourhood
+      -- rows filled in from block_id are counted separately (ord 16)
+      AND NOT c.neighbourhood_recovered
+
+    UNION ALL
+    SELECT 16, 'Neighbourhood missing or Unknown', 'crime_incidents',
+           CAST(COUNT(*) AS INTEGER),
+           'Filled in from the block_id prefix (the neighbourhood_id); coordinates left blank'
+    FROM crimes_flagged
+    WHERE neighbourhood_recovered
 
     UNION ALL
     -- Exact duplicates: total rows minus the number of different rows.
     -- SELECT DISTINCT keeps one copy of each different row.
     -- * EXCLUDE (row_id) means "every column except row_id"; row_id is
     -- unique on every row, so including it would hide the duplicates.
-    SELECT 16, 'Exact duplicate rows', 'crime_incidents',
+    SELECT 17, 'Exact duplicate rows', 'crime_incidents',
            CAST(COUNT(*) - (SELECT COUNT(*)
                             FROM (SELECT DISTINCT * EXCLUDE (row_id)
                                   FROM crimes_raw)) AS INTEGER),
@@ -171,7 +180,7 @@ FROM (
     UNION ALL
     -- Extra versions: among usable rows (exact duplicates set aside), the
     -- number of rows minus the number of different incident IDs.
-    SELECT 17, 'Several versions of the same incident', 'crime_incidents',
+    SELECT 18, 'Several versions of the same incident', 'crime_incidents',
            CAST((SELECT COUNT(*)
                  FROM (SELECT DISTINCT * EXCLUDE (row_id)
                        FROM crimes_flagged
@@ -183,7 +192,7 @@ FROM (
 
     ------------------------------------------------------- neighbourhoods
     UNION ALL
-    SELECT 18, 'Neighbourhood name with inconsistent case, spacing or Saint/St',
+    SELECT 19, 'Neighbourhood name with inconsistent case, spacing or Saint/St',
            'neighbourhoods', CAST(COUNT(*) AS INTEGER),
            'Same cleaning as the other tables so names join'
     FROM neighbourhoods_raw AS r
