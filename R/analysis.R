@@ -280,11 +280,13 @@ glimpse(severity_weights)
 
 
 # 6. Data quality log (SQL) -----------------------------------------------
-# Hand the raw and final tables to DuckDB, then count each issue
+# Raw tables: the issues are counted in the data as it arrived
+# (crimes_flagged was registered in 4.3)
 duckdb_register(con, "calls_raw", calls_for_service)
 duckdb_register(con, "crimes_raw", crime_incidents)
-duckdb_register(con, "calls", calls_for_service_work)
-duckdb_register(con, "crimes", crime_incidents_work)
+
+# Lookups: lists of the correct neighbourhood names and offence types
+# (also used by the integrity checks in section 7)
 duckdb_register(con, "neighbourhoods", neighbourhoods)
 duckdb_register(con, "severity_weights", severity_weights)
 
@@ -295,6 +297,11 @@ dq_log
 # 7. Integrity checks (SQL) -----------------------------------------------
 # One row per call and incident, and every key matches its lookup.
 # Stop here rather than export tables that would break the Power BI model.
+
+# Final cleaned tables, checked against the lookups registered in section 6
+duckdb_register(con, "calls", calls_for_service_work)
+duckdb_register(con, "crimes", crime_incidents_work)
+
 integrity <- dbGetQuery(con, read_file("sql/03_integrity_checks.sql"))
 integrity
 
