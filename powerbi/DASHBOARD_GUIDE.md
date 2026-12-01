@@ -1,8 +1,8 @@
 # Power BI Dashboard Guide
 
-Planning notes for the Part B analysis page and the Part C dashboard. Layout ideas come from the structure of the WPS 2025 Statistical Report (text only; colours and exact layout not reviewed).
+Planning notes for the Part B analysis page and the Part C dashboard. Layout ideas come from the structure of a published police annual statistical report (text only; colours and exact layout not reviewed).
 
-## What to take from the WPS report
+## What to take from the reference report
 
 - **Each number has two comparisons.** Most figures appear as the 2025 value with "% vs 2024" and "% vs 3 Year average" underneath. The task sheet asks for both comparisons (B1), so use this on the KPI cards.
 - **A repeating table layout:** Crime Type | 2025 | 2024 | % Change (2024) | % Change (3 Year) | Clearance %. Easy to rebuild as a matrix.
@@ -10,9 +10,9 @@ Planning notes for the Part B analysis page and the Part C dashboard. Layout ide
 - **District pages:** % change by crime category, a crime density map, and the crime type table.
 - **Plain header band:** section name on the left, report name and page number on the right.
 
-Copy the structure, not the branding. Leave out the crest, logo and report name. This is synthetic data, and the dashboard should not look like an official WPS product.
+Copy the structure, not the branding. Leave out the crest, logo and report name. This is synthetic data, and the dashboard should not look like an official police product.
 
-One difference: WPS titles describe the chart ("Traffic Stops: 2019 - 2025"). The task asks for **takeaway titles** ("Violent incidents fell 5% in 2025"), so use takeaway titles.
+One difference: the reference report's titles describe the chart ("Traffic Stops: 2019 - 2025"). The task asks for **takeaway titles** ("Violent incidents fell 5% in 2025"), so use takeaway titles.
 
 ## Pages
 
@@ -27,7 +27,7 @@ Two dashboard pages for the Executive, plus a third "Analysis" page holding the 
 
 Build Year from `'Date'[Year]` and District from `neighbourhoods[district]`. Both are shared tables, so sync them to the other pages (View > Sync slicers).
 
-**KPI cards** (top row, 4 cards, WPS style with a big number and a comparison line under it):
+**KPI cards** (top row, 4 cards, report style with a big number and a comparison line under it):
 
 | Card | Value | Line under it |
 |---|---|---|
@@ -39,8 +39,8 @@ Build Year from `'Date'[Year]` and District from `neighbourhoods[district]`. Bot
 **Visuals:**
 1. **Monthly trend line by offence category** (required). Line chart with Month on the x-axis and 3 lines.
 2. **Rate per 100k by neighbourhood** (required). There are only centroids, not boundary shapes, so a filled map won't work. Use a **bubble map** (Map or Azure Map) at the neighbourhood centroid, coloured by rate. As a backup, add a **ranked bar chart** of the top 15 neighbourhoods by rate. That works without a map and also supports B2.
-3. **% change by offence type** (like WPS page 9): horizontal bars, one series vs 2024 and one vs the 3-year average.
-4. **WPS-style table**: Offence Type | 2025 | 2024 | % Chg | % Chg 3-yr | Clearance %.
+3. **% change by offence type** (like page 9 of the reference report): horizontal bars, one series vs 2024 and one vs the 3-year average.
+4. **Report-style table**: Offence Type | 2025 | 2024 | % Chg | % Chg 3-yr | Clearance %.
 
 ### Page 2: Calls for service
 

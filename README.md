@@ -4,7 +4,7 @@ By Ian Gault
 
 A practice project: a 2025 year-end crime and calls-for-service review for a police executive. R cleans the data, SQL (DuckDB) removes duplicates and checks data quality, and Power BI does the analysis and dashboard.
 
-> **About the data.** The scenario, neighbourhoods and numbers are synthetic practice material. This project is not affiliated with or produced by the Winnipeg Police Service.
+> **About the data.** The scenario, neighbourhoods and numbers are synthetic practice material. This project is not affiliated with or produced by any police service.
 
 ## The question
 
@@ -79,7 +79,7 @@ Requirements: R 4.1 or later, and Power BI Desktop (Windows).
 
 1. Open `practice.Rproj` in RStudio.
 2. Run `R/analysis.R`. It installs any missing packages, cleans the data, runs the SQL and writes `data/processed/`.
-3. Open `powerbi/WPS_dashboard.pbix`. To refresh from your copy of the data, set the `DataFolder` parameter in Power Query to your local `data/processed/` folder.
+3. Open `powerbi/dashboard.pbix`. To refresh from your copy of the data, set the `DataFolder` parameter in Power Query to your local `data/processed/` folder.
 
 `outputs/session_info.txt` records the R and package versions used.
 
@@ -92,4 +92,4 @@ Requirements: R 4.1 or later, and Power BI Desktop (Windows).
 | `data/raw/` | Raw extracts |
 | `data/processed/` | Cleaned tables loaded by Power BI, plus the data quality log |
 | `powerbi/` | Power BI report and dashboard notes |
-| `outputs/` | Briefing note and session info |
+| `outputs/` | Briefing note (`briefing_note.docx`) and session info |

@@ -58,7 +58,7 @@ list2env(raw, envir = .GlobalEnv)
 calls_for_service_work <- calls_for_service |>
   mutate(received_datetime = parse_date_time(received_datetime,
                                              orders = c("Ymd HMS", "Ymd IMp")),
-         # Raw times are Winnipeg local. Assign the zone after parsing so the
+         # Raw times are local time. Assign the zone after parsing so the
          # 2 times in the skipped DST hour (2-3 AM spring forward) roll ahead
          # 1 hour instead of becoming NA.
          received_datetime = force_tz(received_datetime, "America/Winnipeg",
@@ -247,7 +247,7 @@ duckdb_register(con, "crimes_flagged", crimes_flagged)
 # version of each incident
 crime_incidents_work <- dbGetQuery(con, read_file("sql/01_dedupe_incidents.sql")) |>
   as_tibble() |>
-  # DuckDB hands datetimes back in UTC; show them in Winnipeg time again
+  # DuckDB hands datetimes back in UTC; show them in local time again
   mutate(occurrence_clean = with_tz(occurrence_clean, "America/Winnipeg")) |>
   # Replace the raw text column with the cleaned datetime
   # (original values stay in crime_incidents)
