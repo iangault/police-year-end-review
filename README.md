@@ -91,5 +91,5 @@ Requirements: R 4.1 or later, and Power BI Desktop (Windows).
 | `sql/` | Deduplication, data quality log and integrity checks |
 | `data/raw/` | Raw extracts |
 | `data/processed/` | Cleaned tables loaded by Power BI, plus the data quality log |
-| `powerbi/` | Power BI report and dashboard notes |
+| `powerbi/` | Power BI report |
 | `outputs/` | Briefing note (`briefing_note.docx`) and session info |

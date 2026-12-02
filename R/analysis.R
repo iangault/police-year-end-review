@@ -12,6 +12,7 @@
 #   6. Data quality log       (SQL)
 #   7. Integrity checks       (SQL)
 #   8. Export
+#   9. Data quality log       (refreshes the table in README.md)
 
 
 # 0. Setup ----------------------------------------------------------------
@@ -327,6 +328,9 @@ crime_incidents_work |>
 write_csv(neighbourhoods, "data/processed/neighbourhoods.csv", na = "")
 write_csv(severity_weights, "data/processed/severity_weights.csv", na = "")
 write_csv(dq_log, "data/processed/data_quality_log.csv", na = "")
+
+
+# 9. Data Quality Log -----------------------------------------------------
 
 # Refresh the data quality table in README.md. The table sits between two
 # marker lines, and each run replaces whatever is between them.
